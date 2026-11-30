@@ -63,27 +63,11 @@ MD011: true
 MD012:
   maximum: 1
 
-# MD013/line-length: controls the different values of line length
+# MD013/line-length: controls the different values of line length. Markdown is not hard-wrapped: each paragraph or list
+# item is written on a single line and the editor wraps it on screen, so there is no line length to enforce. The rule
+# can't limit headings alone, so their limit is in the style guide instead.
 # https://github.com/DavidAnson/markdownlint/blob/main/doc/md013.md
-MD013:
-  # Number of characters
-  line_length: 120
-  # Include code blocks
-  code_blocks: false
-  # Number of characters for code blocks. Plays no role in our
-  # configuration since we are excluding code blocks.
-  code_block_line_length: 120
-  # Include tables. We should try to keep tables short, but when it is not
-  # possible, we need to allow it.
-  tables: false
-  # Include headings
-  headings: true
-  # Number of characters for headings
-  heading_line_length: 80
-  # Strict length checking. This allows for long URLs.
-  strict: false
-  # Stern length checking
-  stern: false
+MD013: false
 
 # MD014/commands-show-output: $ signs used before commands without showing output
 # https://github.com/DavidAnson/markdownlint/blob/main/doc/md014.md

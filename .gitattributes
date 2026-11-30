@@ -20,9 +20,14 @@
 *.yml text eol=lf
 *.zsh text eol=lf
 
+*.apng binary
+*.gif binary
+*.jpeg binary
 *.jpg binary
 *.pdf binary
 *.png binary
+*.streamDeckIconPack binary
+*.webp binary
 
 *.cfg linguist-detectable
 *.ini linguist-detectable
