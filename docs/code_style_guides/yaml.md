@@ -12,4 +12,4 @@ To run YAMLlint locally use:
 yamllint -c .yamllint.yaml .
 ```
 
-[yamllint]: https://github.com/DavidAnson/markdownlint
+[yamllint]: https://github.com/adrienverge/yamllint
