@@ -1,21 +1,30 @@
 [project]
-name = "python-projects"
+name = "streamdeck-aoe2-icons"
 version = "0.1.0"
-description = "A basic template for my Python projects."
+description = "Stream Deck icon packs of Age of Empires II: the civilizations' emblems, and their unique castle units, animated."
 readme = "README.md"
-requires-python = ">=3.13"
+requires-python = "==3.15.2"
 dependencies = []
 
 [dependency-groups]
 dev = [
-    "pytest>=9.0.2,<9.1.0",
-    "ruff>=0.15.0,<0.16.0",
-    "yamllint>=1.37.1,<1.38.0",
+    "pytest==9.2.0",
+    "ruff==0.17.5",
+    "ty==0.0.104",
+    # yamllint needs PyYAML, whose first wheels for Python 3.15 (6.0.4) were published on 2026-11-20. It comes back
+    # once they're two weeks old, with its step in .github/workflows/main.yaml.
+    # "yamllint==1.38.0",
 ]
 
 
 [tool.uv]
-required-version = ">=0.11.0,<0.12.0"
+required-version = "==0.13.7"
+# The code runs from the repository and is never installed, so it needs no build backend.
+package = false
+# Every package installs from a wheel: none runs its build, which is code, to install.
+no-build = true
+# The cutoff of the last upgrade: the lockfile takes nothing published after it (see docs/contributing.md).
+exclude-newer = "2026-11-17T00:00:00Z"
 
 
 [tool.ruff]
@@ -23,7 +32,7 @@ fix = false
 indent-width = 4
 line-length = 120
 extend-exclude = []
-target-version = "py313"
+target-version = "py315"
 
 
 [tool.ruff.format]
@@ -38,23 +47,25 @@ preview = true
 select = ["ALL"]
 
 ignore = [
-    "CPY001",
-    "D202",
-    "D212",
-    "E251",
-    "EM101",
-    "EM102",
-    "FAST001",
-    "G004",
-    "INP001",
-    "PERF403",
-    "PIE790",
-    "PT003",
-    "PT013",
-    "Q003",
-    "RUF022",
-    "UP043",
-    "W293",
+    "missing-copyright-notice",
+    "blank-line-after-function",
+    "multi-line-summary-first-line",
+    "unexpected-spaces-around-keyword-parameter-equals",
+    "raw-string-in-exception",
+    "f-string-in-exception",
+    "fast-api-redundant-response-model",
+    "logging-f-string",
+    "implicit-namespace-package",
+    # Incompatible with `blank-line-before-class`, which Ruff keeps: ignoring it here silences the warning.
+    "incorrect-blank-line-before-class",
+    "manual-dict-comprehension",
+    "unnecessary-placeholder",
+    "pytest-extraneous-scope-function",
+    "pytest-incorrect-pytest-import",
+    "avoidable-escaped-quote",
+    "unsorted-dunder-all",
+    "unnecessary-default-type-args",
+    "blank-line-with-whitespace",
 ]
 
 # Typing modules
@@ -66,9 +77,9 @@ future-annotations = true
 
 [tool.ruff.lint.per-file-ignores]
 "tests/*" = [
-    "D100",
-    "D103",
-    "S101",
+    "undocumented-public-module",
+    "undocumented-public-function",
+    "assert",
 ]
 
 [tool.ruff.lint.flake8-bugbear]
