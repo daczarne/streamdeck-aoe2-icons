@@ -1,5 +1,14 @@
 # Python code style guide
 
+- [Line length](#line-length)
+- [Hanging parentheses](#hanging-parentheses)
+- [Spaces around `=` in function arguments](#spaces-around--in-function-arguments)
+- [Explicit keyword arguments](#explicit-keyword-arguments)
+- [Type Hints](#type-hints)
+- [Docstrings](#docstrings)
+- [Comments](#comments)
+- [Running Ruff and ty locally](#running-ruff-and-ty-locally)
+
 This project follows [PEP 8][pep8] as its baseline, with the deviations described below. When in doubt, PEP 8 is the authority unless it conflicts with one of these rules.
 
 Ruff enforces some of this automatically - see `pyproject.toml` for the full configuration. Ruff rules that directly contradict these style guide rules are disabled. Furthermore, the Ruff formatter is disabled because it does not allow configuring most of the changes explained here.
@@ -90,6 +99,12 @@ def deactivate_user(user_id: int) -> None:
     ...
 ```
 
+## Comments
+
+We use the [Better Comments][better-comments] extension to tell kinds of comments apart. A marker is written right after the `#`: `#*` for step and section headers, `#!` for warnings, and no marker for a comment that explains the code. Ruff's rules against a missing space after `#` (`E265`) and against a `#!` that isn't a shebang (`EXE001`, `EXE003`, `EXE005`) are ignored for that reason.
+
+Comments explain intent and stay general: they don't repeat what the code states, such as which files, values or paths, which goes stale the moment the code changes.
+
 ## Running Ruff and ty locally
 
 Ruff's docstring and annotation rules check that every module, class and function has a docstring, and that every parameter and result has a type hint. [ty][ty] checks that the hints are right. To run them locally use:
@@ -99,6 +114,7 @@ uv run ruff check .
 uv run ty check
 ```
 
+[better-comments]: https://github.com/aaron-bond/better-comments
 [pep8]: https://peps.python.org/pep-0008/
 [google-docstring]: https://google.github.io/styleguide/pyguide.html#38-comments-and-docstrings
 [ty]: https://github.com/astral-sh/ty
