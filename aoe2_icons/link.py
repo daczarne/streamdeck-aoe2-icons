@@ -16,6 +16,7 @@ import sys
 from pathlib import Path
 
 from aoe2_icons.images import REPOSITORY
+from aoe2_icons.packs import find_packs
 
 
 ICON_PACKS: Path = Path.home() / "Library" / "Application Support" / "com.elgato.StreamDeck" / "IconPacks"
@@ -25,20 +26,6 @@ class NotALinkError(Exception):
     """
     A pack's place in the icon packs folder holds something that isn't a link, such as an installed pack.
     """
-
-
-def find_packs(repository: Path) -> list[Path]:
-    """
-    Find the packs, the `*.sdIconPack` folders at the repository's root.
-
-    Args:
-        repository: The repository's root.
-
-    Returns:
-        The packs' folders, sorted.
-    """
-
-    return sorted(path for path in repository.glob("*.sdIconPack") if path.is_dir())
 
 
 def link_pack(pack: Path, icon_packs: Path, *, unlink: bool) -> str:

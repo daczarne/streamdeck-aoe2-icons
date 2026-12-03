@@ -7,6 +7,7 @@
     ".pytest_cache/**",
     ".ruff_cache/**",
     ".venv/**",
+    "release/**",
     "**/__pycache__/**",
     "**/.git/**",
     "**/*.pyc",
@@ -39,6 +40,11 @@
       "addWords": true,
     },
     {
+      "name": "shell",
+      "path": "./.cspell/shell.txt",
+      "addWords": true,
+    },
+    {
       "name": "vs_code",
       "path": "./.cspell/vs_code.txt",
       "addWords": true,
@@ -51,6 +57,7 @@
     "git",
     "python_extras",
     "python",
+    "shell",
     "vs_code",
   ],
   "words": [

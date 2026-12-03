@@ -1,5 +1,6 @@
 addfinalizer
 charsets
+compresslevel
 defaultdict
 docstrings
 dunder

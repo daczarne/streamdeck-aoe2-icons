@@ -21,14 +21,17 @@ The packs are made and checked on macOS, with a Stream Deck + XL running Stream 
 - `docs/contributing.md`: how work is done here. Changes go through pull requests and come with their checks, the game's images are copied from `aoe2cm2` and pinned, the packs' icons follow its rules for their order, names and the pack's own icon, and dependencies are pinned and upgraded under its rules.
 - `docs/code_style_guides/`: the conventions the linters don't enforce, one guide per language (see [Style](#style)).
 - `docs/icon_packs.md`: the icon pack format, and how Stream Deck loads and shows a pack, checked on the Deck. Add to it when a change finds out something new.
-- `README.md`: the notice the Game Content Usage Rules require, at its top, and in its License section, what the MIT license in `LICENSE` covers and doesn't.
+- `docs/releases.md`: how a release is made, from the branch that raises the version to the published release, and where the version is written.
+- `docs/manual_testing/`: the checks that only the Deck can prove, for the packs (`packs.md`) and for a release's files (`releases.md`). Before asking for a look at the Deck, point to them.
+- `README.md`: the notice the Game Content Usage Rules require, at its top, how the packs are installed and packed, and in its License section, what the MIT license in `LICENSE` covers and doesn't.
 
 ## Layout
 
 - `pyproject.toml` declares the development tools, pinned, and configures uv, Ruff and ty. The project is never installed (`package = false`): its code runs from the repository, through `uv run`.
-- `aoe2_icons/` holds the code, one module per command, each run with `uv run python -m`. `images.py` defines the sets of images taken from `aoe2cm2`, each with its source folder, the images it leaves out and how many it takes, and reads, writes and checks the record of where each image came from. `import_images.py` copies the sets from the clone, and `check.py` checks them against the record. `build.py` builds the packs from the images, and `link.py` links them into Stream Deck.
+- `aoe2_icons/` holds the code, one module per command, each run with `uv run python -m`. `images.py` defines the sets of images taken from `aoe2cm2`, each with its source folder, the images it leaves out and how many it takes, and reads, writes and checks the record of where each image came from. `import_images.py` copies the sets from the clone, and `check.py` checks them against the record. `build.py` builds the packs from the images, and `link.py` links them into Stream Deck. `packs.py` finds the packs and checks each one against what the Icon Library loads, at the version in `pyproject.toml`, which `check_packs.py` runs, and `pack.py` packs each one, once they pass, into `release/<id>.streamDeckIconPack`, a zip of its folder, written with `zipfile` and the same bytes every time.
 - `images/` holds the game's images, a folder per set, as the import copied them, and `sources.json`, the record: the commit of `aoe2cm2` they came from, and each image's path there and SHA-256. Only the import writes them.
 - Each `*.sdIconPack/` folder at the root is a pack. `manifest.json` and `LICENSE.txt`, which carries the notice of the Game Content Usage Rules, are written by hand. `icons.json`, `icons/` and `icon.png`, the pack's own icon, are built from `images/` and committed. The emblems pack holds every emblem in each size and color of `aoe2_icons/build.py`, cropped to its outline and centered on a transparent 144 px icon, with no tile behind it. The big size is scaled until its longer side takes 136 px, filling the key, and the small one keeps the game's 104 px, unscaled. The "The packs" section of `docs/contributing.md` holds the rules for the icons' order, their names and the pack's own icon, the Britons' emblem.
+- `.github/release-notes.md` holds the notes every release is drafted with, the notice of the Game Content Usage Rules included (see `docs/releases.md`).
 - `tests/` holds the tests, which pytest runs, as `pytest.ini` configures it, from the repository's root, so they import `aoe2_icons` as the commands do.
 - `docs/` holds the documents listed in [Read before changing things](#read-before-changing-things).
 
@@ -41,8 +44,10 @@ uv run ruff check .                                   # lint the Python, its doc
 uv run ty check                                       # check the Python's types
 uv run pytest                                         # run the tests
 uv run python -m aoe2_icons.check                     # check the game's images against their record
+uv run python -m aoe2_icons.check_packs               # check every pack: manifest complete, every icon listed, sized and present
 uv run python -m aoe2_icons.import_images ~/aoe2cm2   # copy the game's images from the clone's commit, and record them
 uv run python -m aoe2_icons.build                     # build every pack from the game's images
+uv run python -m aoe2_icons.pack                      # check the packs, then write each one's release/<id>.streamDeckIconPack
 uv run python -m aoe2_icons.link                      # link every pack into Stream Deck (macOS)
 uv run python -m aoe2_icons.link --unlink             # remove the links
 ```
@@ -69,8 +74,9 @@ Supply-chain risk is a hard requirement here. The dependencies are development t
 
 - Create branches with `git switch -c`.
 - Commit messages explain the why and end with the `Co-Authored-By` trailer for Claude. Commit only when asked.
-- `.github/workflows/main.yaml` runs Markdown lint, Ruff, ty, the images check, CSpell and the tests on every pull request and on `main`. yamllint is out until PyYAML's wheels for Python 3.15 are two weeks old, and comes back with its step. Locally, `/lint` runs the linters.
+- `.github/workflows/main.yaml` runs Markdown lint, Ruff, ty, the images check, CSpell, the tests, the packs' check, a rebuild of the packs that must change nothing, and a packing of every pack whose files must be sound zips, on every pull request and on `main`. On `main`, once every check has passed, its last job drafts a release when the version is new (see `docs/releases.md`). yamllint is out until PyYAML's wheels for Python 3.15 are two weeks old, and comes back with its step. Locally, `/lint` runs the linters and the checks of the images and the packs.
 - Write the pull request title and description with the `pr-description` skill.
+- Check the dependencies with the `dependencies-check` skill, which proposes the upgrades and changes nothing. Each upgrade is then its own pull request.
 - Draft issues with the `github-issues` skill, and post them only when asked.
 
 ## Style

@@ -1,6 +1,6 @@
 lazy from pathlib import Path
 
-from aoe2_icons.link import NotALinkError, find_packs, link_pack
+from aoe2_icons.link import NotALinkError, link_pack
 
 import pytest
 
@@ -37,13 +37,6 @@ def icon_packs(tmp_path: Path) -> Path:
     icon_packs: Path = tmp_path / "IconPacks"
     icon_packs.mkdir()
     return icon_packs
-
-
-def test_finds_the_packs_at_the_root_of_the_repository(pack: Path) -> None:
-    (pack.parent / "docs").mkdir()
-    (pack.parent / "notes.sdIconPack").write_text("not a folder", encoding = "utf-8")
-
-    assert find_packs(repository = pack.parent) == [pack]
 
 
 def test_links_a_pack(pack: Path, icon_packs: Path) -> None:
