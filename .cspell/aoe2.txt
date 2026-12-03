@@ -3,6 +3,7 @@ apng
 burgundians
 civemblems
 cumans
+grayscale
 gurjaras
 jurchens
 khitans

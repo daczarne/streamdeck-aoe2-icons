@@ -5,6 +5,7 @@
 - [Commit messages and pull request text](#commit-messages-and-pull-request-text)
 - [Changes come with their checks](#changes-come-with-their-checks)
 - [The game's images](#the-games-images)
+- [The packs](#the-packs)
 - [Dependencies](#dependencies)
 - [Unused code](#unused-code)
 - [Working with Claude](#working-with-claude)
@@ -51,6 +52,15 @@ uv run python -m aoe2_icons.import_images ~/aoe2cm2
 ```
 
 It reads them from the commit the clone is on, not from its files, so a change in the clone that isn't committed never reaches them. Each set of images, defined in `aoe2_icons/images.py`, names the folder of `aoe2cm2` it's copied from, the images it leaves out, such as the drafts' random pick, and how many it takes. The import stops before writing anything when the folder holds another number of images, or no longer holds one the set leaves out: a new civilization is taken by raising the count, in the same change as its images. It then replaces each set's folder in `images/`, and writes the record, `images/sources.json`: the commit, and each image's path in `aoe2cm2` and SHA-256. The images check holds `images/` to that record.
+
+## The packs
+
+The packs are built from `images/` by `uv run python -m aoe2_icons.build`, which writes each pack's icons, its `icons.json` and its own icon. These are committed with the change that alters them. A pack's `manifest.json`, and its `LICENSE.txt`, which carries the notice of the Game Content Usage Rules, are written by hand.
+
+- **Variants.** Each civilization has an icon per size and color. The big size fills the key, and the small one keeps the game's size, clear of the key's edges, which a Deck seen from an angle distorts.
+- **Order.** A pack lists its icons by civilization, alphabetically, then by size, big before small, then by color, in color before grayscale. The order of `SIZES` and `COLORS` in `aoe2_icons/build.py` sets it.
+- **Names.** An icon is named after its civilization, with its size and color in parentheses, such as `Britons (big - color)`, and its file after the same three, such as `britons-big-color.png`.
+- **The pack's own icon** is the Britons' emblem. It's never the game's logo or icon: the Game Content Usage Rules ask that the game's logos be no part of an item's own, and using them would take a license from Microsoft of its own.
 
 ## Dependencies
 

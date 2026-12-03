@@ -5,7 +5,10 @@ docstrings
 dunder
 falsey
 FURB
+getbbox
+getchannel
 getcwdb
+LANCZOS
 listdir
 metacharacter
 mkdirs
