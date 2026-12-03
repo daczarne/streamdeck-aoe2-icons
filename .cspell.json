@@ -12,6 +12,16 @@
   ],
   "dictionaryDefinitions": [
     {
+      "name": "claude",
+      "path": "./.cspell/claude.txt",
+      "addWords": true,
+    },
+    {
+      "name": "elgato",
+      "path": "./.cspell/elgato.txt",
+      "addWords": true,
+    },
+    {
       "name": "git",
       "path": "./.cspell/git.txt",
       "addWords": true,
@@ -28,12 +38,20 @@
     },
   ],
   "dictionaries": [
+    "claude",
+    "elgato",
     "git",
     "python_extras",
     "python",
     "vs_code",
   ],
-  "words": [ ],
+  "words": [
+    "czarnievicz",
+    "Czarnievicz",
+    "daczarne",
+    "daniel",
+    "Daniel",
+  ],
   "ignoreWords": [ ],
   "overrides": [
     {

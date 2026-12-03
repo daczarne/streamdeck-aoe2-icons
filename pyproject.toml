@@ -1,21 +1,30 @@
 [project]
-name = "python-projects"
+name = "streamdeck-aoe2-icons"
 version = "0.1.0"
-description = "A basic template for my Python projects."
+description = "Stream Deck icon packs of Age of Empires II: the civilizations' emblems, and their unique castle units, animated."
 readme = "README.md"
-requires-python = ">=3.13"
+requires-python = "==3.15.2"
 dependencies = []
 
 [dependency-groups]
 dev = [
-    "pytest>=9.0.2,<9.1.0",
-    "ruff>=0.15.0,<0.16.0",
-    "yamllint>=1.37.1,<1.38.0",
+    "pytest==9.2.0",
+    "ruff==0.17.5",
+    "ty==0.0.104",
+    # yamllint needs PyYAML, whose first wheels for Python 3.15 (6.0.4) were published on 2026-11-20. It comes back
+    # once they're two weeks old, with its step in .github/workflows/main.yaml.
+    # "yamllint==1.38.0",
 ]
 
 
 [tool.uv]
-required-version = ">=0.11.0,<0.12.0"
+required-version = "==0.13.7"
+# The code runs from the repository and is never installed, so it needs no build backend.
+package = false
+# Every package installs from a wheel: none runs its build, which is code, to install.
+no-build = true
+# The cutoff of the last upgrade: the lockfile takes nothing published after it (see docs/contributing.md).
+exclude-newer = "2026-11-17T00:00:00Z"
 
 
 [tool.ruff]
@@ -23,7 +32,7 @@ fix = false
 indent-width = 4
 line-length = 120
 extend-exclude = []
-target-version = "py313"
+target-version = "py315"
 
 
 [tool.ruff.format]
@@ -39,22 +48,39 @@ select = ["ALL"]
 
 ignore = [
     "CPY001",
-    "D202",
-    "D212",
-    "E251",
-    "EM101",
-    "EM102",
-    "FAST001",
-    "G004",
-    "INP001",
-    "PERF403",
-    "PIE790",
-    "PT003",
-    "PT013",
-    "Q003",
-    "RUF022",
-    "UP043",
-    "W293",
+    "D104", # Require docstring for public package
+    "D105", # Require docstring for dunder methods
+    "D107", # Require docstring for `__init__` methods
+    "D202", # Forbid blank lines after docstring
+    "D203", # Require a blank line before a class docstring (incompatible with D211, which Ruff keeps)
+    "D205", # Require blank line between summary and description
+    "D212", # Require summary line to be in the same line as opening `"""`
+    "D415", # Requires the first line of docstring (not sentence, line) to end with a period
+    "E251", # Forbid spaces around `=` signs
+    "E265", # Demands whitespace after comment sign `#` (this clashes with the better-comments extension)
+    "E303", # Imposes Ruff's ideas of how many blank lines should be added
+    "EM101", # Disallows strings in exceptions
+    "EM102", # Disallows f-strings in exceptions
+    "EXE001", # Takes a `#!` comment for a shebang (this clashes with the better-comments extension)
+    "EXE003", # Takes a `#!` comment for a shebang that lacks `python` (as EXE001)
+    "EXE005", # Takes a `#!` comment for a shebang that isn't on the first line (as EXE001)
+    "FAST001", # Disallows the use of `response_model` when it matches the function return type
+    "FBT001", # Accept boolean positional arguments
+    "FBT002", # Accept boolean positional arguments with default values
+    "G004", # Disallows f-strings in logs
+    "INP001", # Demands an `__init__.py` in every folder that holds Python files
+    "PERF403", # Imposes Ruff's idea of when dict-comprehension is better than a loop
+    "PIE790", # Imposes Ruff's idea of unnecessary `pass` or `...` in definitions
+    "PLR0913", # Too many arguments in function signature
+    "PLR0917", # Too many positional arguments in function signature
+    "PT003", # Disallows the use of `scope = "function"` because it's the default
+    "PT013", # Demands the use of `import pytest`
+    "Q003", # Demands changing quotes instead of using escape sequences
+    "RUF022", # Imposes Ruff's idea of when the `__all__` list is sorted
+    "RUF201", # Allows use of rule codes in Ruff selectors
+    "TRY003", # Imposes Ruff's idea of when an exception message is too long
+    "UP043", # Imposes Ruff's idea of when a `Generator` or `AsyncGenerator` type hint is unnecessary
+    "W293", # Imposes Ruff's idea of when whitespace in blank lines is good or bad
 ]
 
 # Typing modules
@@ -66,9 +92,9 @@ future-annotations = true
 
 [tool.ruff.lint.per-file-ignores]
 "tests/*" = [
-    "D100",
-    "D103",
-    "S101",
+    "undocumented-public-module",
+    "undocumented-public-function",
+    "assert",
 ]
 
 [tool.ruff.lint.flake8-bugbear]

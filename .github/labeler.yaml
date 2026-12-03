@@ -1,14 +1,16 @@
-docs:
-  - changed-files:
-      - any-glob-to-any-file:
-          - docs/**
-          - README.md
-env:
+dependencies:
   - changed-files:
       - any-glob-to-any-file:
           - .python-version
           - pyproject.toml
           - uv.lock
+docs:
+  - changed-files:
+      - any-glob-to-any-file:
+          - docs/**
+          - CLAUDE.md
+          - README.md
+          - SECURITY.md
 tests:
   - changed-files:
       - any-glob-to-any-file:
@@ -17,19 +19,17 @@ tests:
 tools:
   - changed-files:
       - any-glob-to-any-file:
+          - .claude/**
           - .cspell.json
+          - .cspell/**
           - .editorconfig
           - .gitattributes
           - .gitignore
-          - .gitmodules
           - .markdownlint-cli2.yaml
           - .markdownlint.yaml
+          - .vscode/**
           - .yamlignore
           - .yamllint.yaml
-vs-code-settings:
-  - changed-files:
-      - any-glob-to-any-file:
-          - .vscode/**
 workflows:
   - changed-files:
       - any-glob-to-any-file:
