@@ -51,7 +51,7 @@ The images come from `aoe2cm2`, a clone of the Captains Mode drafting tool at `~
 
 ## Supply chain
 
-Supply-chain risk is a hard requirement here. The dependencies are development tools, which ship in no pack: Ruff and ty, from Astral, native binaries with no dependencies, and pytest, with its few. A new one is flagged and justified, with a narrower alternative offered. Python and uv are pinned to exact versions, and so is every package, with the hashes `uv.lock` records. An upgrade takes the newest version published at least two weeks before it, with `exclude-newer` set to that date, and is its own change: see the "Dependencies" section of `docs/contributing.md`. GitHub Actions are pinned to commit SHAs, and uv's download in CI to its SHA-256.
+Supply-chain risk is a hard requirement here. The dependencies are development tools, which ship in no pack: Ruff and ty, from Astral, native binaries with no dependencies, Pillow, which reads the game's images and writes the icons, a native binary too, with the image libraries built in and no dependencies, and pytest, with its few. A new one is flagged and justified, with a narrower alternative offered. Python and uv are pinned to exact versions, and so is every package, with the hashes `uv.lock` records. An upgrade takes the newest version published at least two weeks before it, with `exclude-newer` set to that date, and is its own change: see the "Dependencies" section of `docs/contributing.md`. GitHub Actions are pinned to commit SHAs, and uv's download in CI to its SHA-256.
 
 ## Testing on the hardware
 
