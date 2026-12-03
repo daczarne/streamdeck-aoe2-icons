@@ -12,7 +12,7 @@
 
 ## Project
 
-Icon packs for Stream Deck from Age of Empires II: Definitive Edition, built in Python from the game's images: one pack of the civilizations' emblems, and one of their unique castle units, animated. The images are Microsoft's, used under its Game Content Usage Rules (see `NOTICE.md`), so the packs are free, their names don't suggest Microsoft made them, and they don't use the game's logos as their own. The repository is public.
+Icon packs for Stream Deck from Age of Empires II: Definitive Edition, built in Python from the game's images: one pack of the civilizations' emblems, and one of their unique castle units, animated. The images are Microsoft's, used under its Game Content Usage Rules, whose notice heads the README, so the packs are free, their names don't suggest Microsoft made them, and they don't use the game's logos as their own. The repository is public.
 
 The packs are made and checked on macOS, with a Stream Deck + XL running Stream Deck 7.6, where development runs them linked from the repo. Each release is installed from its page and checked on macOS and on Windows once it's published.
 
@@ -21,7 +21,7 @@ The packs are made and checked on macOS, with a Stream Deck + XL running Stream 
 - `docs/contributing.md`: how work is done here. Changes go through pull requests and come with their checks, the game's images are copied from `aoe2cm2` and pinned, and dependencies are pinned and upgraded under its rules.
 - `docs/code_style_guides/`: the conventions the linters don't enforce, one guide per language (see [Style](#style)).
 - `docs/icon_packs.md`: the icon pack format, and how Stream Deck loads and shows a pack, checked on the Deck. Add to it when a change finds out something new.
-- `NOTICE.md`: the notice the Game Content Usage Rules require, and what the MIT license in `LICENSE` covers and doesn't.
+- `README.md`: the notice the Game Content Usage Rules require, at its top, and in its License section, what the MIT license in `LICENSE` covers and doesn't.
 
 ## Layout
 
