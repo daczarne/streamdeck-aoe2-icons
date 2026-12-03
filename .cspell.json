@@ -4,13 +4,21 @@
   "ignorePaths": [
     ".gitattributes",
     ".gitignore",
+    ".pytest_cache/**",
+    ".ruff_cache/**",
     ".venv/**",
+    "release/**",
     "**/__pycache__/**",
     "**/.git/**",
     "**/*.pyc",
     "uv.lock",
   ],
   "dictionaryDefinitions": [
+    {
+      "name": "aoe2",
+      "path": "./.cspell/aoe2.txt",
+      "addWords": true,
+    },
     {
       "name": "claude",
       "path": "./.cspell/claude.txt",
@@ -32,17 +40,24 @@
       "addWords": true,
     },
     {
+      "name": "shell",
+      "path": "./.cspell/shell.txt",
+      "addWords": true,
+    },
+    {
       "name": "vs_code",
       "path": "./.cspell/vs_code.txt",
       "addWords": true,
     },
   ],
   "dictionaries": [
+    "aoe2",
     "claude",
     "elgato",
     "git",
     "python_extras",
     "python",
+    "shell",
     "vs_code",
   ],
   "words": [

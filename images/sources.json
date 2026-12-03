@@ -1,0 +1,253 @@
+{
+  "commit": "5589428dfe79eef06cf4ba30b4a5b12ec2a5f52a",
+  "images": {
+    "civ-emblems/achaemenids.png": {
+      "source": "public/images/civemblems/achaemenids.png",
+      "sha256": "d30e1874ff9ceb6416adcd55d9ee9ee03ad88362b1a4a57f91b560143dd5a771"
+    },
+    "civ-emblems/armenians.png": {
+      "source": "public/images/civemblems/armenians.png",
+      "sha256": "a5c747a3bb8a256a79e2c1d57a6504a92676fc2358ec8189d86cd46798e9b3c3"
+    },
+    "civ-emblems/athenians.png": {
+      "source": "public/images/civemblems/athenians.png",
+      "sha256": "32cf5a5be2c5e47c51e9ea94833c9b19ee5b9030b58f084d0e9994bf623be4bb"
+    },
+    "civ-emblems/aztecs.png": {
+      "source": "public/images/civemblems/aztecs.png",
+      "sha256": "ef0b04d3848392db388aa5e026e7de761858825d4c33c4d3837697ca5ca012fd"
+    },
+    "civ-emblems/bengalis.png": {
+      "source": "public/images/civemblems/bengalis.png",
+      "sha256": "51450a71256be8cc15b262395db90ddb51b7b4fe03e09b4a8500b05f8d71b071"
+    },
+    "civ-emblems/berbers.png": {
+      "source": "public/images/civemblems/berbers.png",
+      "sha256": "8b94c38802b5763fe9f47d1a37a021bb1775751288af3af2a3aec2e49c490dd1"
+    },
+    "civ-emblems/bohemians.png": {
+      "source": "public/images/civemblems/bohemians.png",
+      "sha256": "aa9ae8910ae55902841f4fe05781b321bae62d395a10d587ba83a547c2741020"
+    },
+    "civ-emblems/britons.png": {
+      "source": "public/images/civemblems/britons.png",
+      "sha256": "559050bd7de06d7c7130ef27cb1c4c2a7e83a2fbde8bc603cb937346a07ef590"
+    },
+    "civ-emblems/bulgarians.png": {
+      "source": "public/images/civemblems/bulgarians.png",
+      "sha256": "e1570252b4dfacec59a6e31f926dc13f876de377bb84fad33bf6e09daba9c747"
+    },
+    "civ-emblems/burgundians.png": {
+      "source": "public/images/civemblems/burgundians.png",
+      "sha256": "c96a4a99b74da010065f495c80d6c5e6804f7fe058d1c3df1d7cb1dd80209b2b"
+    },
+    "civ-emblems/burmese.png": {
+      "source": "public/images/civemblems/burmese.png",
+      "sha256": "86eb67a7de0cec13889a85e57afaa8ec056fb16512ba354a6d6a90dd2ef02eff"
+    },
+    "civ-emblems/byzantines.png": {
+      "source": "public/images/civemblems/byzantines.png",
+      "sha256": "02a14345cce62f8eac2167cb1193bdfa9f2b42d3623d81f4b317b0f88f287468"
+    },
+    "civ-emblems/celts.png": {
+      "source": "public/images/civemblems/celts.png",
+      "sha256": "203fcb1316d0d04eb715d36fcf026dcdd5225905e1613c1e875875018740bbaa"
+    },
+    "civ-emblems/chinese.png": {
+      "source": "public/images/civemblems/chinese.png",
+      "sha256": "21e1dc56208bb2b89de03a309f15d7e75cdb80235b40e5581a9012e25f388a86"
+    },
+    "civ-emblems/cumans.png": {
+      "source": "public/images/civemblems/cumans.png",
+      "sha256": "dd0aaf3283a05b41a195add2f957511f2e9f572bf4ee7cfcb4a8a05ee40181e3"
+    },
+    "civ-emblems/danes.png": {
+      "source": "public/images/civemblems/danes.png",
+      "sha256": "d883bf3afc97b1c0e9ad3bdb99cdb0213b840d65674d42f4089391b6e0a4335c"
+    },
+    "civ-emblems/dravidians.png": {
+      "source": "public/images/civemblems/dravidians.png",
+      "sha256": "98e6a88f1f761aeedf8f253aa922344d51dbc62422f29d6880b6ec53787b0b4e"
+    },
+    "civ-emblems/ethiopians.png": {
+      "source": "public/images/civemblems/ethiopians.png",
+      "sha256": "0062a7ad618a920f3a04e5119a47d3c9805a8b1cd2676535df45120d8562f4b1"
+    },
+    "civ-emblems/franks.png": {
+      "source": "public/images/civemblems/franks.png",
+      "sha256": "53e91b95469999b3e79c68e560915ae35441008b2696f039ea7b09b84661c76e"
+    },
+    "civ-emblems/georgians.png": {
+      "source": "public/images/civemblems/georgians.png",
+      "sha256": "e745706909c7e818f4995e1e8ef3b10b3007b34ced48406c6412b0515d3bdca0"
+    },
+    "civ-emblems/goths.png": {
+      "source": "public/images/civemblems/goths.png",
+      "sha256": "7975a5a0e71573e5128d604e0a4de705f2beb2ad73f47ee30cb6ff800cb03ba7"
+    },
+    "civ-emblems/gurjaras.png": {
+      "source": "public/images/civemblems/gurjaras.png",
+      "sha256": "c8972cf162027b3505f455aa9aa281309cc6aa9001fd4c45f3e6cbc609fea03d"
+    },
+    "civ-emblems/hindustanis.png": {
+      "source": "public/images/civemblems/hindustanis.png",
+      "sha256": "05a56e09df065cbe67dcd5a48aad84574ba6286872fbf33d7dfdf678478ba20e"
+    },
+    "civ-emblems/huns.png": {
+      "source": "public/images/civemblems/huns.png",
+      "sha256": "fdb58397f708230ccc83989208d452ab1414f49d47ac18cde5a8513ec3f758fe"
+    },
+    "civ-emblems/incas.png": {
+      "source": "public/images/civemblems/incas.png",
+      "sha256": "eb3a88e2a2680121ae2ae74cfd1f18722587a80c9ff6d5dd302d1619514e4c8b"
+    },
+    "civ-emblems/italians.png": {
+      "source": "public/images/civemblems/italians.png",
+      "sha256": "887924135ce3218a9a549aa89a2988918f4edf08d35c68ba5c8af39833930e36"
+    },
+    "civ-emblems/japanese.png": {
+      "source": "public/images/civemblems/japanese.png",
+      "sha256": "6fe24f599f27c4b448c0d5a2899f54f7a1d9a0c79f55e4ceb55533cdd2b86f5c"
+    },
+    "civ-emblems/jurchens.png": {
+      "source": "public/images/civemblems/jurchens.png",
+      "sha256": "4a3f9ec14eee2f1ff563b661a0f6d9e8a0291bda5f19cbd93c725c3716b2e7d2"
+    },
+    "civ-emblems/khitans.png": {
+      "source": "public/images/civemblems/khitans.png",
+      "sha256": "c9ef86eea23851b5d765244891d41b156b5933ce0fc9232102c42ac657c9f22e"
+    },
+    "civ-emblems/khmer.png": {
+      "source": "public/images/civemblems/khmer.png",
+      "sha256": "c53bae41d9091b4b68fab3a657ab57eddbd3c30f98730ab5664f0b6b8f128fcd"
+    },
+    "civ-emblems/koreans.png": {
+      "source": "public/images/civemblems/koreans.png",
+      "sha256": "0ab93522f6c0098cdecc0c8e983070b01f138265d78ebc0e79c9f4a2b0799c9c"
+    },
+    "civ-emblems/lithuanians.png": {
+      "source": "public/images/civemblems/lithuanians.png",
+      "sha256": "11eb92c409230b6f8b70a78fffffbd250d864950737abf6d91804e8760844a27"
+    },
+    "civ-emblems/macedonians.png": {
+      "source": "public/images/civemblems/macedonians.png",
+      "sha256": "5a5a40cc9915d2f5a57f1c3e74e62397f3882e53de4a476fcc10e336073ad46c"
+    },
+    "civ-emblems/magyars.png": {
+      "source": "public/images/civemblems/magyars.png",
+      "sha256": "01a536df0f985df18e09345278820c1549b61538bae9be83dd787aca9bfff906"
+    },
+    "civ-emblems/malay.png": {
+      "source": "public/images/civemblems/malay.png",
+      "sha256": "92c0a47cd3d199c781ba51326cca15d026405287f67d2dd2a2a5a98675bda564"
+    },
+    "civ-emblems/malians.png": {
+      "source": "public/images/civemblems/malians.png",
+      "sha256": "6f1c6096c6d670ac7492d8708c9326868ca4fbb6ca7dbab18f3a9f5ecac26f63"
+    },
+    "civ-emblems/mapuche.png": {
+      "source": "public/images/civemblems/mapuche.png",
+      "sha256": "9879662edadc72e1f30c99f0ecabecde6fe6af4440aadcee52ffd88ccb7b7eef"
+    },
+    "civ-emblems/mayans.png": {
+      "source": "public/images/civemblems/mayans.png",
+      "sha256": "fe82138d42c8adc3549199b596608b51e1a937db7981d8500d7d210516bc9acf"
+    },
+    "civ-emblems/mongols.png": {
+      "source": "public/images/civemblems/mongols.png",
+      "sha256": "86955642d3cfc4789c3918f502525816b012571bb34941b907c1981ec4076f46"
+    },
+    "civ-emblems/muisca.png": {
+      "source": "public/images/civemblems/muisca.png",
+      "sha256": "39f1b251d7b3fdde59d91ba8bd9f8a90965e1eb6571af9b0b879b5d6e8f3c27c"
+    },
+    "civ-emblems/persians.png": {
+      "source": "public/images/civemblems/persians.png",
+      "sha256": "82bc54d481463b1c6c9595a20e920ca5130390e43be197f04b29261a67c0f8ad"
+    },
+    "civ-emblems/poles.png": {
+      "source": "public/images/civemblems/poles.png",
+      "sha256": "db59ca5d1b90f2818a782d6225c039c6adf12a5b1b6ca4a1f52c6541f263fc6f"
+    },
+    "civ-emblems/portuguese.png": {
+      "source": "public/images/civemblems/portuguese.png",
+      "sha256": "7d42543422204fc3aea9bc993de7fad4e87d46e97d547af513ff4ab4e3d917b9"
+    },
+    "civ-emblems/puru.png": {
+      "source": "public/images/civemblems/puru.png",
+      "sha256": "11c597fce920ce07b60cfd529bd7fdd70c51be647488c916c7214147de703db1"
+    },
+    "civ-emblems/romans.png": {
+      "source": "public/images/civemblems/romans.png",
+      "sha256": "049f4ca02488e54840fbb4f8b4cd889508506686b2d455e3b856747102b232c2"
+    },
+    "civ-emblems/saracens.png": {
+      "source": "public/images/civemblems/saracens.png",
+      "sha256": "aa254c79342770ef724fe72659fc737d8f86414a9c1bcef2f5141afc77914167"
+    },
+    "civ-emblems/saxons.png": {
+      "source": "public/images/civemblems/saxons.png",
+      "sha256": "612b5836f1073d2499f0e4a06381c427bca96486c7818222a148e007e76a0333"
+    },
+    "civ-emblems/shu.png": {
+      "source": "public/images/civemblems/shu.png",
+      "sha256": "b3b8fcd69c468f18dc4c3cd9d47a6cb239afa84669b8ca4cfe17586e57edc0aa"
+    },
+    "civ-emblems/sicilians.png": {
+      "source": "public/images/civemblems/sicilians.png",
+      "sha256": "103301a45831f6dfb0bcc3db36bc2d893edf0d1ca59fb613b6ed1bbfd2805f31"
+    },
+    "civ-emblems/slavs.png": {
+      "source": "public/images/civemblems/slavs.png",
+      "sha256": "46cb1270c36165b74ba23b817df91ad86cf866c11656e9ef63a6ea6355f34cf6"
+    },
+    "civ-emblems/spanish.png": {
+      "source": "public/images/civemblems/spanish.png",
+      "sha256": "daecabc92ac06c126275682bcdf7791b7db5b2715c32b1c5ac9f02c076770884"
+    },
+    "civ-emblems/spartans.png": {
+      "source": "public/images/civemblems/spartans.png",
+      "sha256": "3d307ac96d60440c1fac8dbeb735d634a7ad46be3de8fb6b328aee7310866bdc"
+    },
+    "civ-emblems/tatars.png": {
+      "source": "public/images/civemblems/tatars.png",
+      "sha256": "5090adb5fee91c68aabd0db39f71d9616ad80aa03a29a876ee4aa2311e4edb29"
+    },
+    "civ-emblems/teutons.png": {
+      "source": "public/images/civemblems/teutons.png",
+      "sha256": "7d64a0ed6c915234d3622d4b4169d64dbf81c32562b8da7a1596e2d7b2bc849b"
+    },
+    "civ-emblems/thracians.png": {
+      "source": "public/images/civemblems/thracians.png",
+      "sha256": "9972256bd1cad941fc43a34c0bcaae80b1af6256bb89e2f994a6ffdfd815fea5"
+    },
+    "civ-emblems/tupi.png": {
+      "source": "public/images/civemblems/tupi.png",
+      "sha256": "5164d4bc2919447c50633f2eab57509c55ca4a5dee2a93617c96878c1c710ae5"
+    },
+    "civ-emblems/turks.png": {
+      "source": "public/images/civemblems/turks.png",
+      "sha256": "87ea5762d270e08829f748f5b7feaf8ca67d11985ac468df43121c26553b275d"
+    },
+    "civ-emblems/varangians.png": {
+      "source": "public/images/civemblems/varangians.png",
+      "sha256": "538c7ec4555b513b7e5ac84e4ea42a38b52b66c0ecea1dfb6b503e0c0e3ad961"
+    },
+    "civ-emblems/vietnamese.png": {
+      "source": "public/images/civemblems/vietnamese.png",
+      "sha256": "ce535460fb9ff01bab9a181c3225e306fef2fa68aff4e8c77e870c9173a2eaee"
+    },
+    "civ-emblems/vikings.png": {
+      "source": "public/images/civemblems/vikings.png",
+      "sha256": "97925e408e176e20a5c38a0394d987541907132f80df1f03fd4180864aaa1c92"
+    },
+    "civ-emblems/wei.png": {
+      "source": "public/images/civemblems/wei.png",
+      "sha256": "61c0cef7b387f472de11a59064ef3225a21653b6f97bad200376e5b6600d69bb"
+    },
+    "civ-emblems/wu.png": {
+      "source": "public/images/civemblems/wu.png",
+      "sha256": "652be19a85c15e1d8bf0940f375b01edfdca606c837ecaa8119eec7e3122923b"
+    }
+  }
+}

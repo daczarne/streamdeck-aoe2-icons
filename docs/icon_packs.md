@@ -13,7 +13,7 @@ An icon pack adds icons to Stream Deck's Icon Library, where any key or dial can
 
 A pack is a folder named by its ID in reverse-DNS form, with a `.sdIconPack` extension, such as `com.daczarne.aoe2-civ-emblems.sdIconPack`. The Icon Library shows that ID next to the pack's name.
 
-- **`manifest.json`.** `Name`, `Author`, `Version` and `Icon` (the path to the pack's own icon, best at 56 × 56 px) are required. `Version` has three numbers, such as `1.1.0` in Elgato's Legion pack, not the four of a plugin's, though packs with two, such as `1.0`, load too. `Description`, `URL` and `License` (the path to a `.txt` file) are optional.
+- **`manifest.json`.** `Name`, `Author`, `Version` and `Icon` (the path to the pack's own icon, best at 56 × 56 px) are required. `Version` has three numbers, such as `1.1.0` in Elgato's Legion pack, not the four of a plugin's, though packs with two, such as `1.0`, load too. `Description`, `URL` and `License` (the path to a `.txt` file) are optional, though this repository's packs all set `License`, which carries the notice of the Game Content Usage Rules, and the packs' check requires it.
 - **`icons.json`.** One entry per icon, in the order the library shows them: `path` (relative to `icons/`), `name` (the display name) and `tags` (a list of strings). Elgato marks all three as required, though a pack whose icons have no tags still loads.
 - **`icons/`.** The icons, at 144 × 144 px, as SVG, PNG or JPEG, with file names of at most 80 characters. Stream Deck scales them itself, so unlike a plugin's images they come in one size. Animated icons are GIF or WEBP, each with a PNG of the same name next to it, which `icons.json` doesn't list.
 
@@ -22,6 +22,8 @@ A pack is a folder named by its ID in reverse-DNS form, with a `.sdIconPack` ext
 Elgato builds packs with Icon Pack Man, a web app that exports a `.streamDeckIconPack` file, installed with a double-click. Stream Deck registers the extension as a document type, as it does `.streamDeckPlugin`, so opening the file opens Stream Deck, which asks to confirm, installs the pack and says it did. The file is only needed to distribute a pack: Stream Deck also loads an unpacked folder.
 
 Its contents aren't documented. Tried on the Deck, it's a zip that holds the pack's `.sdIconPack` folder, as a plugin's file holds its `.sdPlugin` folder. Stream Deck installs the pack as a folder in `IconPacks/`, named as the folder in the zip. A zip of the folder's contents, with `manifest.json` at its root, is refused with an alert.
+
+This repository writes the file itself, with `uv run python -m aoe2_icons.pack` (see the Packaging section of the [README][readme]).
 
 - **A newer version** of a pack that's installed installs over it: Stream Deck says it did, and the Icon Library shows only the new one.
 - **An older version** isn't installed over a newer one: Stream Deck says the pack is already installed, and points to the Icon Library.
@@ -59,3 +61,4 @@ Checked on Stream Deck 7.6, on macOS, against:
 [api]: https://docs.elgato.com/stream-deck/icons/api
 [guidelines]: https://docs.elgato.com/guidelines/stream-deck/icons
 [overview]: https://docs.elgato.com/makers/stream-deck/icon-packs/overview
+[readme]: ../README.md

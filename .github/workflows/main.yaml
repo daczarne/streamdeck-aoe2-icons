@@ -89,6 +89,9 @@ jobs:
       - name: Check the types 🧪
         id: check_types
         run: uv run ty check --output-format=github
+      - name: Check the game's images 🧪
+        id: check_images
+        run: uv run python -m aoe2_icons.check
 
   spell-check:
     name: Spell check
@@ -116,6 +119,9 @@ jobs:
   unit-tests:
     name: Unit tests
     runs-on: ubuntu-24.04
+    needs:
+      - lint
+      - spell-check
     permissions:
       contents: read
     steps:
@@ -143,6 +149,53 @@ jobs:
         id: run_unit_tests
         run: uv run pytest -vs
 
+  packs:
+    name: Packs
+    runs-on: ubuntu-24.04
+    needs:
+      - unit-tests
+    permissions:
+      contents: read
+    steps:
+      - name: Checkout 🛎️
+        id: checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Install uv 🌴
+        id: setup_uv
+        uses: astral-sh/setup-uv@68559e99cc807c1eb7e9238fd43a15bba460eec2 # v10.3.3
+        with:
+          # As in the Lint job.
+          version: "0.13.7"
+          checksum: c5221ff41b7892bfc223543883600125f6a47fe845093e0f5bdff4f359196d83
+          download-from-astral-mirror: false
+          enable-cache: false
+      - name: Set up Python 🐍
+        id: setup_python
+        run: uv python install
+      - name: Set up the environment 🌴
+        id: setup_environment
+        run: uv sync --locked --dev
+      - name: Check the packs 🧪
+        id: check_packs
+        run: uv run python -m aoe2_icons.check_packs
+      - name: Check the packs match their code 🧪
+        id: check_built
+        # Builds every pack from the game's images into a temporary folder, and fails when the committed pack differs:
+        # its icons must be what the code draws. Icons are compared by their pixels, since Pillow compresses the same
+        # pixels into different bytes on Linux than on macOS, where the packs are built.
+        run: uv run python -m aoe2_icons.build --check
+      - name: Pack and test the files 🧪
+        id: check_pack
+        # Makes each pack's file as a release does, and checks that it's a sound zip, so a release can't be the first
+        # to find the packing broken.
+        run: |
+          uv run python -m aoe2_icons.pack
+          for package in release/*.streamDeckIconPack; do
+            unzip -tq "$package"
+          done
+
   alls-green:
     name: Ensure all checks have passed
     if: always()
@@ -152,9 +205,111 @@ jobs:
       - lint
       - spell-check
       - unit-tests
+      - packs
     permissions: {}
     steps:
       - uses: re-actors/alls-green@b5b5b37504aa4183270bd3d855c52a67f212be35 # v1.3.0
         with:
           allowed-skips: label-pr
           jobs: ${{ toJSON(needs) }}
+
+  release:
+    name: Draft a release
+    # Runs on every push to main, once every check has passed, and drafts a release when the version in pyproject.toml
+    # has none yet, so a merge that raises the version is what makes a release. Publishing the draft stays manual.
+    # The gate's result is checked by name: without a status function, the condition would get an implicit success(),
+    # which looks at every job up the chain, and label-pr is always skipped on a push.
+    if: >-
+      ${{ !cancelled() && needs.alls-green.result == 'success'
+      && github.event_name == 'push' && github.ref == 'refs/heads/main' }}
+    runs-on: ubuntu-24.04
+    needs:
+      - alls-green
+    # Two merges in a row run one after the other, so the second sees the first one's draft.
+    concurrency:
+      group: release
+      cancel-in-progress: false
+    permissions:
+      # Lists the releases, drafts included, and creates the draft.
+      contents: write
+      # Signs the provenance attestation, and stores it.
+      id-token: write
+      attestations: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Checkout 🛎️
+        id: checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Install uv 🌴
+        id: setup_uv
+        uses: astral-sh/setup-uv@68559e99cc807c1eb7e9238fd43a15bba460eec2 # v10.3.3
+        with:
+          # As in the Lint job.
+          version: "0.13.7"
+          checksum: c5221ff41b7892bfc223543883600125f6a47fe845093e0f5bdff4f359196d83
+          download-from-astral-mirror: false
+          enable-cache: false
+      - name: Check for a release of this version 🔎
+        id: version
+        # Every pack is released at the version in pyproject.toml, which the packs' check holds each manifest to. A
+        # draft has no tag until it's published, so the check looks for a release with the tag's name, drafts included.
+        run: |
+          version=$(uv version --short)
+          if [[ ! "$version" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]]; then
+            echo "::error::pyproject.toml's version, $version, isn't {major}.{minor}.{patch}"
+            exit 1
+          fi
+          echo "version=$version" >> "$GITHUB_OUTPUT"
+          tags=$(gh api --paginate "repos/$GITHUB_REPOSITORY/releases" --jq '.[].tag_name')
+          if grep -qxF "v$version" <<< "$tags"; then
+            echo "v$version already has a release: nothing to draft."
+            echo "draft=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "draft=true" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Set up Python 🐍
+        id: setup_python
+        if: ${{ steps.version.outputs.draft == 'true' }}
+        run: uv python install
+      - name: Set up the environment 🌴
+        id: setup_environment
+        if: ${{ steps.version.outputs.draft == 'true' }}
+        run: uv sync --locked --dev
+      - name: Pack 📦
+        id: pack
+        if: ${{ steps.version.outputs.draft == 'true' }}
+        # Checks the packs, then packs every one into release/.
+        run: uv run python -m aoe2_icons.pack
+      - name: Attest the packages' provenance 🔏
+        id: attest
+        if: ${{ steps.version.outputs.draft == 'true' }}
+        uses: actions/attest@1e69f48acb82d1966a394da916b4c1698aa569d6 # v4.2.2
+        with:
+          subject-path: release/*.streamDeckIconPack
+          # A storage record is only made for an image pushed to a registry, which the packages aren't.
+          create-storage-record: false
+      - name: Draft the release 📝
+        id: draft
+        if: ${{ steps.version.outputs.draft == 'true' }}
+        # The title is the H1 on the first line of .github/release-notes.md, and the notes are the rest of it, with the
+        # @PACKS@ line replaced by each package, its pack's name and its SHA-256, and followed by the pull requests
+        # merged since the last release, which GitHub lists.
+        env:
+          VERSION: ${{ steps.version.outputs.version }}
+        run: |
+          for package in release/*.streamDeckIconPack; do
+            file=$(basename "$package")
+            name=$(jq -r .Name "${file%.streamDeckIconPack}.sdIconPack/manifest.json")
+            sha256=$(sha256sum "$package" | cut -d ' ' -f 1)
+            echo "- **$name**: \`$file\`, with the SHA-256 \`$sha256\`"
+          done > "$RUNNER_TEMP/packs.md"
+          title=$(head -n 1 .github/release-notes.md | sed -e 's/^# //' -e "s/@VERSION@/$VERSION/g")
+          tail -n +2 .github/release-notes.md | awk -v version="$VERSION" -v packs="$RUNNER_TEMP/packs.md" '
+            /^@PACKS@$/ { while ((getline line < packs) > 0) print line; next }
+            { gsub(/@VERSION@/, version); print }
+          ' > "$RUNNER_TEMP/notes.md"
+          gh release create "v$VERSION" release/*.streamDeckIconPack --repo "$GITHUB_REPOSITORY" --draft \
+            --target "$GITHUB_SHA" --title "$title" --notes-file "$RUNNER_TEMP/notes.md" --generate-notes
