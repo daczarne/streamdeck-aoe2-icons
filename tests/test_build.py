@@ -3,7 +3,7 @@ lazy from pathlib import Path
 
 from PIL import Image
 
-from aoe2_icons.build import VARIANTS, Variant, build_civ_emblems, display_name, fit
+from aoe2_icons.build import VARIANTS, Variant, build_civ_emblems, compare_packs, display_name, fit
 
 import pytest
 
@@ -140,3 +140,67 @@ def test_builds_the_same_bytes_every_time(emblems: Path, tmp_path: Path) -> None
 
     for name in ("icons/britons-big-color.png", "icons/franks-small-color.png", "icon.png", "icons.json"):
         assert (tmp_path / "first" / name).read_bytes() == (tmp_path / "second" / name).read_bytes()
+
+
+@pytest.fixture
+def builds(emblems: Path, tmp_path: Path) -> tuple[Path, Path]:
+    """
+    Build the pack twice: once as a check builds it, and once as committed.
+
+    Args:
+        emblems: The folder of the emblems.
+        tmp_path: The test's temporary folder.
+
+    Returns:
+        The pack's folder as built, and as committed.
+    """
+
+    built: Path = tmp_path / "built" / "pack"
+    committed: Path = tmp_path / "committed" / "pack"
+    build_civ_emblems(emblems = emblems, pack = built, variants = (BIG, SMALL))
+    build_civ_emblems(emblems = emblems, pack = committed, variants = (BIG, SMALL))
+    return built, committed
+
+
+def test_finds_a_committed_pack_that_matches_its_build(builds: tuple[Path, Path]) -> None:
+    built, committed = builds
+    (committed / "icons" / ".DS_Store").write_bytes(b"finder")
+
+    assert compare_packs(built = built, committed = committed) == []
+
+
+def test_compares_the_icons_pixels_not_their_bytes(builds: tuple[Path, Path]) -> None:
+    built, committed = builds
+    for icon in [committed / "icon.png", *(committed / "icons").iterdir()]:
+        with Image.open(icon) as image:
+            image.load()
+        image.save(icon, compress_level = 1)
+
+    assert (committed / "icon.png").read_bytes() != (built / "icon.png").read_bytes()
+    assert compare_packs(built = built, committed = committed) == []
+
+
+def test_reports_an_icon_whose_pixels_differ(builds: tuple[Path, Path]) -> None:
+    built, committed = builds
+    icon: Path = committed / "icons" / "franks-small-color.png"
+    with Image.open(icon) as image:
+        image.load()
+    image.putpixel((0, 0), (10, 0, 0, 255))
+    image.save(icon)
+
+    assert compare_packs(built = built, committed = committed) == [
+        "pack/icons/franks-small-color.png: pixels differ, by up to 255 levels of a channel, within (0, 0, 1, 1)",
+    ]
+
+
+def test_reports_icons_missing_or_not_built_and_a_different_list(builds: tuple[Path, Path]) -> None:
+    built, committed = builds
+    (committed / "icons" / "britons-big-color.png").unlink()
+    (committed / "icons" / "indians-big-color.png").write_bytes(b"indians")
+    (committed / "icons.json").write_text("[]\n", encoding = "utf-8")
+
+    assert compare_packs(built = built, committed = committed) == [
+        "pack/icons.json: differs from the build",
+        "pack/icons/britons-big-color.png: missing",
+        "pack/icons/indians-big-color.png: not built",
+    ]

@@ -180,12 +180,10 @@ jobs:
         run: uv run python -m aoe2_icons.check_packs
       - name: Check the packs match their code 🧪
         id: check_built
-        # Rebuilds every pack from the game's images, and fails if that changes anything: the committed icons must be
-        # what the code draws.
-        run: |
-          uv run python -m aoe2_icons.build
-          git status --porcelain
-          test -z "$(git status --porcelain)"
+        # Builds every pack from the game's images into a temporary folder, and fails when the committed pack differs:
+        # its icons must be what the code draws. Icons are compared by their pixels, since Pillow compresses the same
+        # pixels into different bytes on Linux than on macOS, where the packs are built.
+        run: uv run python -m aoe2_icons.build --check
       - name: Pack and test the files 🧪
         id: check_pack
         # Makes each pack's file as a release does, and checks that it's a sound zip, so a release can't be the first

@@ -69,7 +69,7 @@ A version's JSON lists the known vulnerabilities in it, in `vulnerabilities`. Re
 Return, in the session:
 
 1. **A table for each kind of dependency:** Python packages, Python and uv, Actions and runners, and local tools. Each row has what's pinned, the latest, the newest on or before the cutoff, and notes: a major version, a dependency added or swapped, no wheel for the pinned Python, a pin that doesn't match its tag, a candidate published only days before the cutoff.
-2. **The plan:** one pull request for each upgrade, or for packages that move together, in the order to make them. Python and uv are never in it. Each says its version, the `exclude-newer` that resolves it, and the checks it needs, from the contributing guide: `/lint` and the tests for every upgrade, Ruff's and ty's findings compared before and after, and, for Pillow, the packs rebuilt, which must change nothing, or be checked on the Deck with `docs/manual_testing/packs.md` when they do.
+2. **The plan:** one pull request for each upgrade, or for packages that move together, in the order to make them. Python and uv are never in it. Each says its version, the `exclude-newer` that resolves it, and the checks it needs, from the contributing guide: `/lint` and the tests for every upgrade, Ruff's and ty's findings compared before and after, and, for Pillow, the packs rebuilt and checked with `uv run python -m aoe2_icons.build --check`, whose icons must keep their pixels, or be checked on the Deck with `docs/manual_testing/packs.md` when they don't.
 3. **The local tools** behind CI's, with the commands offered.
 4. **The vulnerabilities**, in the session only.
 

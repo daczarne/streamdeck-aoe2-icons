@@ -35,6 +35,7 @@ uv run ruff check .                       # lint the Python
 uv run ty check                           # check the Python's types
 uv run python -m aoe2_icons.check         # check the game's images against their record
 uv run python -m aoe2_icons.check_packs   # check every pack: manifest complete, every icon listed, sized and present
+uv run python -m aoe2_icons.build --check # check the committed packs against a build, pixel for pixel
 uv run pytest                             # run the tests
 ```
 

@@ -3,17 +3,24 @@ Build the icon packs from the game's images: each pack's icons, its `icons.json`
 
 `manifest.json` and `LICENSE.txt` are written by hand, and the build leaves them alone.
 
+With `--check`, it builds every pack into a temporary folder instead, and checks that the committed pack holds the same
+icons: the same files, the same `icons.json`, and the same pixels in every icon. Pixels, not bytes, since the same
+pixels are compressed into different bytes on different systems.
+
 Usage:
     uv run python -m aoe2_icons.build
+    uv run python -m aoe2_icons.build --check
 """
 
+import argparse
 import json
 import shutil
 import sys
+import tempfile
 from dataclasses import dataclass
-lazy from pathlib import Path
+from pathlib import Path
 
-from PIL import Image
+from PIL import Image, ImageChops
 
 from aoe2_icons.images import IMAGES, REPOSITORY
 
@@ -133,16 +140,94 @@ def build_civ_emblems(emblems: Path, pack: Path, variants: tuple[Variant, ...]) 
         fit(image = image.convert("RGBA"), size = PACK_ICON_SIZE, canvas = PACK_ICON_SIZE).save(pack / "icon.png")
 
 
-def main() -> int:
+def compare_icons(built: Path, committed: Path) -> str | None:
     """
-    Build every pack.
+    Compare an icon as built with the one committed, by their pixels.
+
+    Args:
+        built: The icon as built.
+        committed: The icon committed.
 
     Returns:
-        The exit code, 0.
+        How the committed icon differs, or `None` if it shows the same pixels.
     """
 
-    build_civ_emblems(emblems = IMAGES / "civ-emblems", pack = CIV_EMBLEMS, variants = VARIANTS)
-    sys.stdout.write(f"Built {CIV_EMBLEMS.name}\n")
+    with Image.open(built) as new, Image.open(committed) as old:
+        if (new.mode, new.size) != (old.mode, old.size):
+            return f"{old.mode} {old.size[0]} x {old.size[1]} px, not {new.mode} {new.size[0]} x {new.size[1]} px"
+        if new.tobytes() == old.tobytes():
+            return None
+        difference: Image.Image = ImageChops.difference(new, old)
+        largest: int = max(difference.tobytes())
+        return f"pixels differ, by up to {largest} levels of a channel, within {difference.getbbox()}"
+
+
+def compare_packs(built: Path, committed: Path) -> list[str]:
+    """
+    Compare a pack as built with the one committed: its icons' files, its `icons.json`, and every icon's pixels.
+
+    Args:
+        built: The pack's folder as built.
+        committed: The pack's folder committed.
+
+    Returns:
+        How the committed pack differs from the build, if it does.
+    """
+
+    problems: list[str] = []
+    if not (committed / "icons.json").is_file():
+        problems.append(f"{committed.name}/icons.json: missing")
+    elif (built / "icons.json").read_bytes() != (committed / "icons.json").read_bytes():
+        problems.append(f"{committed.name}/icons.json: differs from the build")
+
+    built_icons: set[str] = {path.name for path in (built / "icons").iterdir()}
+    committed_folder: Path = committed / "icons"
+    committed_icons: set[str] = (
+        {path.name for path in committed_folder.iterdir() if not path.name.startswith(".")}
+        if committed_folder.is_dir() else set()
+    )
+    problems.extend(f"{committed.name}/icons/{name}: missing" for name in sorted(built_icons - committed_icons))
+    problems.extend(f"{committed.name}/icons/{name}: not built" for name in sorted(committed_icons - built_icons))
+
+    icons: list[str] = ["icon.png", *(f"icons/{name}" for name in sorted(built_icons & committed_icons))]
+    for icon in icons:
+        if not (committed / icon).is_file():
+            problems.append(f"{committed.name}/{icon}: missing")
+        elif (problem := compare_icons(built = built / icon, committed = committed / icon)) is not None:
+            problems.append(f"{committed.name}/{icon}: {problem}")
+    return problems
+
+
+def main(argv: list[str] | None = None) -> int:
+    """
+    Build every pack, or check that the committed packs are what the build makes.
+
+    Args:
+        argv: The command line's arguments, or `None` to read them from `sys.argv`.
+
+    Returns:
+        The exit code: 0 when every pack was built, or matches its build, 1 otherwise.
+    """
+
+    parser = argparse.ArgumentParser(description = "Build the icon packs from the game's images.")
+    parser.add_argument("--check", action = "store_true", help = "check the committed packs against a build instead")
+    arguments: argparse.Namespace = parser.parse_args(argv)
+
+    if not arguments.check:
+        build_civ_emblems(emblems = IMAGES / "civ-emblems", pack = CIV_EMBLEMS, variants = VARIANTS)
+        sys.stdout.write(f"Built {CIV_EMBLEMS.name}\n")
+        return 0
+
+    with tempfile.TemporaryDirectory() as folder:
+        built: Path = Path(folder) / CIV_EMBLEMS.name
+        build_civ_emblems(emblems = IMAGES / "civ-emblems", pack = built, variants = VARIANTS)
+        problems: list[str] = compare_packs(built = built, committed = CIV_EMBLEMS)
+    for problem in problems:
+        sys.stderr.write(f"{problem}\n")
+    if problems:
+        return 1
+
+    sys.stdout.write(f"{CIV_EMBLEMS.name} matches its build\n")
     return 0
 
 
