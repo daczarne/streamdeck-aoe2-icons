@@ -119,6 +119,9 @@ jobs:
   unit-tests:
     name: Unit tests
     runs-on: ubuntu-24.04
+    needs:
+      - lint
+      - spell-check
     permissions:
       contents: read
     steps:
@@ -150,8 +153,7 @@ jobs:
     name: Packs
     runs-on: ubuntu-24.04
     needs:
-      - lint
-      - spell-check
+      - unit-tests
     permissions:
       contents: read
     steps:
