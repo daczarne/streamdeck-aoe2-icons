@@ -89,6 +89,9 @@ jobs:
       - name: Check the types 🧪
         id: check_types
         run: uv run ty check --output-format=github
+      - name: Check the game's images 🧪
+        id: check_images
+        run: uv run python -m aoe2_icons.check
 
   spell-check:
     name: Spell check

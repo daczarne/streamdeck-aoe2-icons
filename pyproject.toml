@@ -51,10 +51,12 @@ ignore = [
     "D104", # Require docstring for public package
     "D105", # Require docstring for dunder methods
     "D107", # Require docstring for `__init__` methods
+    "D200", # Demands a one-line docstring on one line (the style guide puts the opening `"""` on its own line)
     "D202", # Forbid blank lines after docstring
     "D203", # Require a blank line before a class docstring (incompatible with D211, which Ruff keeps)
     "D205", # Require blank line between summary and description
     "D212", # Require summary line to be in the same line as opening `"""`
+    "D413", # Demands a blank line after a docstring's last section (the style guide closes it on the next line)
     "D415", # Requires the first line of docstring (not sentence, line) to end with a period
     "E251", # Forbid spaces around `=` signs
     "E265", # Demands whitespace after comment sign `#` (this clashes with the better-comments extension)
@@ -77,6 +79,7 @@ ignore = [
     "PT013", # Demands the use of `import pytest`
     "Q003", # Demands changing quotes instead of using escape sequences
     "RUF022", # Imposes Ruff's idea of when the `__all__` list is sorted
+    "RUF106", # Allows use of rule codes in suppression comments, as in the selectors
     "RUF201", # Allows use of rule codes in Ruff selectors
     "TRY003", # Imposes Ruff's idea of when an exception message is too long
     "UP043", # Imposes Ruff's idea of when a `Generator` or `AsyncGenerator` type hint is unnecessary

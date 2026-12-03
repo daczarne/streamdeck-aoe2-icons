@@ -10,5 +10,6 @@ listdir
 metacharacter
 mkdirs
 preexec
+testpaths
 usefixtures
 yamlignore

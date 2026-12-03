@@ -22,9 +22,10 @@ uv sync --locked
 The environment holds the development tools, at the versions the lockfile pins, and every command runs in it through `uv run`:
 
 ```shell
-uv run ruff check .       # lint the Python
-uv run ty check           # check the Python's types
-uv run pytest             # run the tests
+uv run ruff check .                 # lint the Python
+uv run ty check                     # check the Python's types
+uv run python -m aoe2_icons.check   # check the game's images against their record
+uv run pytest                       # run the tests
 ```
 
 [`docs/contributing.md`][contributing] describes how work is done here, and [`docs/icon_packs.md`][icon-packs] the format of a pack and how Stream Deck loads it.

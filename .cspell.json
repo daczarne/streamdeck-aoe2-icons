@@ -4,6 +4,8 @@
   "ignorePaths": [
     ".gitattributes",
     ".gitignore",
+    ".pytest_cache/**",
+    ".ruff_cache/**",
     ".venv/**",
     "**/__pycache__/**",
     "**/.git/**",
@@ -11,6 +13,11 @@
     "uv.lock",
   ],
   "dictionaryDefinitions": [
+    {
+      "name": "aoe2",
+      "path": "./.cspell/aoe2.txt",
+      "addWords": true,
+    },
     {
       "name": "claude",
       "path": "./.cspell/claude.txt",
@@ -38,6 +45,7 @@
     },
   ],
   "dictionaries": [
+    "aoe2",
     "claude",
     "elgato",
     "git",

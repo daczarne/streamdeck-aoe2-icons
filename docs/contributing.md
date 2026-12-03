@@ -34,6 +34,7 @@ Commit messages on a branch disappear in the squash. They stay short and accurat
 CI runs every check below on each pull request, and on `main`. They run locally from the environment uv installs (see the [README][readme]):
 
 - `uv run ruff check .` lints the Python, its docstrings and its type hints included, and `uv run ty check` checks the types.
+- `uv run python -m aoe2_icons.check` checks the game's images against the record of where each one came from (see [The game's images](#the-games-images)).
 - `uv run pytest` runs the tests. A change to the code comes with the tests that cover it.
 - `markdownlint-cli2 --config ".markdownlint.yaml" .` and `cspell lint --config ".cspell.json" --dot --no-progress .` lint the Markdown and the spelling, with the versions CI's Actions bundle.
 
@@ -42,6 +43,14 @@ CI runs every check below on each pull request, and on `main`. They run locally 
 The packs are made from images of Age of Empires II, which are Microsoft's, used under its Game Content Usage Rules (see the [README][readme]). They're taken from `aoe2cm2`, the Captains Mode drafting tool, where a new civilization's images arrive early, from a clone of it next to this repository.
 
 That clone is third-party: it's only read, never changed, and nothing in it is run or installed. The images it holds are copied into this repository, pinned to the commit of `aoe2cm2` they came from and to their hashes, so the packs are built, and their checks run, without the clone. A new or changed image reaches the packs only when it's copied again, in a change of its own, which shows in its diff which images changed.
+
+The import copies the images, with the clone's path as its argument:
+
+```shell
+uv run python -m aoe2_icons.import_images ~/aoe2cm2
+```
+
+It reads them from the commit the clone is on, not from its files, so a change in the clone that isn't committed never reaches them. Each set of images, defined in `aoe2_icons/images.py`, names the folder of `aoe2cm2` it's copied from, the images it leaves out, such as the drafts' random pick, and how many it takes. The import stops before writing anything when the folder holds another number of images, or no longer holds one the set leaves out: a new civilization is taken by raising the count, in the same change as its images. It then replaces each set's folder in `images/`, and writes the record, `images/sources.json`: the commit, and each image's path in `aoe2cm2` and SHA-256. The images check holds `images/` to that record.
 
 ## Dependencies
 
