@@ -47,25 +47,40 @@ preview = true
 select = ["ALL"]
 
 ignore = [
-    "missing-copyright-notice",
-    "blank-line-after-function",
-    "multi-line-summary-first-line",
-    "unexpected-spaces-around-keyword-parameter-equals",
-    "raw-string-in-exception",
-    "f-string-in-exception",
-    "fast-api-redundant-response-model",
-    "logging-f-string",
-    "implicit-namespace-package",
-    # Incompatible with `blank-line-before-class`, which Ruff keeps: ignoring it here silences the warning.
-    "incorrect-blank-line-before-class",
-    "manual-dict-comprehension",
-    "unnecessary-placeholder",
-    "pytest-extraneous-scope-function",
-    "pytest-incorrect-pytest-import",
-    "avoidable-escaped-quote",
-    "unsorted-dunder-all",
-    "unnecessary-default-type-args",
-    "blank-line-with-whitespace",
+    "CPY001",
+    "D104", # Require docstring for public package
+    "D105", # Require docstring for dunder methods
+    "D107", # Require docstring for `__init__` methods
+    "D202", # Forbid blank lines after docstring
+    "D203", # Require a blank line before a class docstring (incompatible with D211, which Ruff keeps)
+    "D205", # Require blank line between summary and description
+    "D212", # Require summary line to be in the same line as opening `"""`
+    "D415", # Requires the first line of docstring (not sentence, line) to end with a period
+    "E251", # Forbid spaces around `=` signs
+    "E265", # Demands whitespace after comment sign `#` (this clashes with the better-comments extension)
+    "E303", # Imposes Ruff's ideas of how many blank lines should be added
+    "EM101", # Disallows strings in exceptions
+    "EM102", # Disallows f-strings in exceptions
+    "EXE001", # Takes a `#!` comment for a shebang (this clashes with the better-comments extension)
+    "EXE003", # Takes a `#!` comment for a shebang that lacks `python` (as EXE001)
+    "EXE005", # Takes a `#!` comment for a shebang that isn't on the first line (as EXE001)
+    "FAST001", # Disallows the use of `response_model` when it matches the function return type
+    "FBT001", # Accept boolean positional arguments
+    "FBT002", # Accept boolean positional arguments with default values
+    "G004", # Disallows f-strings in logs
+    "INP001", # Demands an `__init__.py` in every folder that holds Python files
+    "PERF403", # Imposes Ruff's idea of when dict-comprehension is better than a loop
+    "PIE790", # Imposes Ruff's idea of unnecessary `pass` or `...` in definitions
+    "PLR0913", # Too many arguments in function signature
+    "PLR0917", # Too many positional arguments in function signature
+    "PT003", # Disallows the use of `scope = "function"` because it's the default
+    "PT013", # Demands the use of `import pytest`
+    "Q003", # Demands changing quotes instead of using escape sequences
+    "RUF022", # Imposes Ruff's idea of when the `__all__` list is sorted
+    "RUF201", # Allows use of rule codes in Ruff selectors
+    "TRY003", # Imposes Ruff's idea of when an exception message is too long
+    "UP043", # Imposes Ruff's idea of when a `Generator` or `AsyncGenerator` type hint is unnecessary
+    "W293", # Imposes Ruff's idea of when whitespace in blank lines is good or bad
 ]
 
 # Typing modules
