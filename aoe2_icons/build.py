@@ -41,7 +41,7 @@ class Variant:
     Attributes:
         size: The size's name, which the icon's name and file name carry.
         color: The color's name, which the icon's name and file name carry.
-        gray: The weights the icon mixes red, green and blue by into a gray, in tenths, or `None` to keep the
+        gray: The weights the icon mixes red, green and blue by into a gray, in thousandths, or `None` to keep the
             emblem in color.
         longer_side: The length of the longer side of the emblem's outline on its icon, in px, or `None` to leave the
             emblem at the size the game draws it.
@@ -61,15 +61,19 @@ SIZES: tuple[tuple[str, int | None], ...] = (
     ("small", None),
 )
 # The colors, in the order the pack lists them, with the weights each mixes red, green and blue by into a gray, in
-# tenths, if it's a gray (see `grayscale`).
+# thousandths, if it's a gray (see `grayscale`). No gray suits every emblem, so the pack holds three, and whoever sets
+# up a key picks the one that suits it.
 COLORS: tuple[tuple[str, tuple[int, int, int] | None], ...] = (
     # As the game draws the emblem.
     ("color", None),
+    # The standard luma (ITU-R 601-2, as Pillow weighs it), which weighs green the most, as the eye sees brightness,
+    # such as the Britons' yellow lions on red.
+    ("grayscale", (299, 587, 114)),
     # Weighs red over green and blue, so a red motif stands out of a dark field, such as the Huns' horse.
-    ("grayscale-warm", (6, 3, 1)),
+    ("grayscale-warm", (600, 300, 100)),
     # The red channel alone, as a red filter does in black-and-white photography: reds turn light, and blues and
-    # greens dark, so a red and a blue that are as bright part, such as the Koreans' taegeuk.
-    ("grayscale-red", (10, 0, 0)),
+    # greens dark, so a red and a blue that are as bright part, such as the Koreans' taegeuk, which the luma merges.
+    ("grayscale-red", (1000, 0, 0)),
 )
 # Every size in every color, in the order the pack lists each emblem's icons: by size, then by color.
 VARIANTS: tuple[Variant, ...] = tuple(
@@ -115,7 +119,7 @@ def grayscale(icon: Image.Image, weights: tuple[int, int, int]) -> Image.Image:
 
     Args:
         icon: The icon, with an alpha channel.
-        weights: The weights of red, green and blue, in tenths, which add up to 10.
+        weights: The weights of red, green and blue, in thousandths, which add up to 1000.
 
     Returns:
         The icon in grayscale, still with red, green and blue channels, each the gray, and its alpha.
@@ -123,7 +127,7 @@ def grayscale(icon: Image.Image, weights: tuple[int, int, int]) -> Image.Image:
 
     red, green, blue = weights
     mixed: Image.Image = ImageMath.lambda_eval(
-        lambda bands: (bands["r"] * red + bands["g"] * green + bands["b"] * blue + 5) / 10,
+        lambda bands: (bands["r"] * red + bands["g"] * green + bands["b"] * blue + 500) / 1000,
         r = icon.getchannel("R"),
         g = icon.getchannel("G"),
         b = icon.getchannel("B"),

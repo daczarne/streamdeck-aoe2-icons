@@ -10,7 +10,7 @@ import pytest
 
 BIG: Variant = Variant(size = "big", color = "color", gray = None, longer_side = 136)
 SMALL: Variant = Variant(size = "small", color = "color", gray = None, longer_side = None)
-BIG_WARM: Variant = Variant(size = "big", color = "grayscale-warm", gray = (6, 3, 1), longer_side = 136)
+BIG_WARM: Variant = Variant(size = "big", color = "grayscale-warm", gray = (600, 300, 100), longer_side = 136)
 
 
 def emblem(width: int, height: int, left: int, top: int) -> Image.Image:
@@ -75,10 +75,12 @@ def test_grayscale_mixes_each_pixel_by_its_weights_and_keeps_its_alpha() -> None
     icon.putpixel((1, 0), (0, 0, 255, 128))
     icon.putpixel((2, 0), (255, 255, 255, 0))
 
-    warm: Image.Image = grayscale(icon = icon, weights = (6, 3, 1))
-    red: Image.Image = grayscale(icon = icon, weights = (10, 0, 0))
+    luma: Image.Image = grayscale(icon = icon, weights = (299, 587, 114))
+    warm: Image.Image = grayscale(icon = icon, weights = (600, 300, 100))
+    red: Image.Image = grayscale(icon = icon, weights = (1000, 0, 0))
 
     assert warm.mode == "RGBA"
+    assert [luma.getpixel((x, 0)) for x in range(3)] == [(81, 81, 81, 255), (29, 29, 29, 128), (255, 255, 255, 0)]
     assert [warm.getpixel((x, 0)) for x in range(3)] == [(132, 132, 132, 255), (26, 26, 26, 128), (255, 255, 255, 0)]
     assert [red.getpixel((x, 0)) for x in range(3)] == [(200, 200, 200, 255), (0, 0, 0, 128), (255, 255, 255, 0)]
 
@@ -87,7 +89,7 @@ def test_grayscale_rounds_a_half_up() -> None:
     icon: Image.Image = Image.new(mode = "RGBA", size = (2, 1), color = (1, 1, 0, 255))
     icon.putpixel((1, 0), (2, 1, 0, 255))
 
-    gray: Image.Image = grayscale(icon = icon, weights = (6, 3, 1))
+    gray: Image.Image = grayscale(icon = icon, weights = (600, 300, 100))
 
     assert [gray.getpixel((0, 0)), gray.getpixel((1, 0))] == [(1, 1, 1, 255), (2, 2, 2, 255)]
 
@@ -100,11 +102,13 @@ def test_names_an_icon_from_its_emblems_file_name_and_its_variant() -> None:
 def test_lists_the_variants_by_size_then_by_color() -> None:
     assert [(variant.size, variant.color, variant.gray) for variant in VARIANTS] == [
         ("big", "color", None),
-        ("big", "grayscale-warm", (6, 3, 1)),
-        ("big", "grayscale-red", (10, 0, 0)),
+        ("big", "grayscale", (299, 587, 114)),
+        ("big", "grayscale-warm", (600, 300, 100)),
+        ("big", "grayscale-red", (1000, 0, 0)),
         ("small", "color", None),
-        ("small", "grayscale-warm", (6, 3, 1)),
-        ("small", "grayscale-red", (10, 0, 0)),
+        ("small", "grayscale", (299, 587, 114)),
+        ("small", "grayscale-warm", (600, 300, 100)),
+        ("small", "grayscale-red", (1000, 0, 0)),
     ]
 
 
