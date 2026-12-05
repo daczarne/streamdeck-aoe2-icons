@@ -7,7 +7,9 @@ grayscale
 gurjaras
 jurchens
 khitans
+luma
 mapuche
 muisca
 puru
+taegeuk
 varangians
