@@ -3,13 +3,14 @@ lazy from pathlib import Path
 
 from PIL import Image
 
-from aoe2_icons.build import VARIANTS, Variant, build_civ_emblems, compare_packs, display_name, fit
+from aoe2_icons.build import VARIANTS, Variant, build_civ_emblems, compare_packs, display_name, fit, grayscale
 
 import pytest
 
 
-BIG: Variant = Variant(size = "big", color = "color", longer_side = 136)
-SMALL: Variant = Variant(size = "small", color = "color", longer_side = None)
+BIG: Variant = Variant(size = "big", color = "color", gray = None, longer_side = 136)
+SMALL: Variant = Variant(size = "small", color = "color", gray = None, longer_side = None)
+BIG_WARM: Variant = Variant(size = "big", color = "grayscale-warm", gray = (600, 300, 100), longer_side = 136)
 
 
 def emblem(width: int, height: int, left: int, top: int) -> Image.Image:
@@ -69,12 +70,46 @@ def test_fit_leaves_an_image_unscaled_without_a_size() -> None:
     assert icon.getchannel("A").getbbox() == (62, 52, 82, 92)
 
 
+def test_grayscale_mixes_each_pixel_by_its_weights_and_keeps_its_alpha() -> None:
+    icon: Image.Image = Image.new(mode = "RGBA", size = (3, 1), color = (200, 30, 30, 255))
+    icon.putpixel((1, 0), (0, 0, 255, 128))
+    icon.putpixel((2, 0), (255, 255, 255, 0))
+
+    luma: Image.Image = grayscale(icon = icon, weights = (299, 587, 114))
+    warm: Image.Image = grayscale(icon = icon, weights = (600, 300, 100))
+    red: Image.Image = grayscale(icon = icon, weights = (1000, 0, 0))
+
+    assert warm.mode == "RGBA"
+    assert [luma.getpixel((x, 0)) for x in range(3)] == [(81, 81, 81, 255), (29, 29, 29, 128), (255, 255, 255, 0)]
+    assert [warm.getpixel((x, 0)) for x in range(3)] == [(132, 132, 132, 255), (26, 26, 26, 128), (255, 255, 255, 0)]
+    assert [red.getpixel((x, 0)) for x in range(3)] == [(200, 200, 200, 255), (0, 0, 0, 128), (255, 255, 255, 0)]
+
+
+def test_grayscale_rounds_a_half_up() -> None:
+    icon: Image.Image = Image.new(mode = "RGBA", size = (2, 1), color = (1, 1, 0, 255))
+    icon.putpixel((1, 0), (2, 1, 0, 255))
+
+    gray: Image.Image = grayscale(icon = icon, weights = (600, 300, 100))
+
+    assert [gray.getpixel((0, 0)), gray.getpixel((1, 0))] == [(1, 1, 1, 255), (2, 2, 2, 255)]
+
+
 def test_names_an_icon_from_its_emblems_file_name_and_its_variant() -> None:
     assert display_name(stem = "britons", variant = SMALL) == "Britons (small - color)"
+    assert display_name(stem = "britons", variant = BIG_WARM) == "Britons (big - grayscale warm)"
 
 
 def test_lists_the_variants_by_size_then_by_color() -> None:
-    assert [(variant.size, variant.color) for variant in VARIANTS] == [("big", "color"), ("small", "color")]
+    assert [(variant.size, variant.color, variant.gray) for variant in VARIANTS] == [
+        ("big", "color", None),
+        ("big", "grayscale", (299, 587, 114)),
+        ("big", "grayscale-warm", (600, 300, 100)),
+        ("big", "grayscale-red", (1000, 0, 0)),
+        ("small", "color", None),
+        ("small", "grayscale", (299, 587, 114)),
+        ("small", "grayscale-warm", (600, 300, 100)),
+        ("small", "grayscale-red", (1000, 0, 0)),
+    ]
 
 
 def test_builds_an_icon_per_emblem_and_variant_and_lists_them_by_civilization(emblems: Path, tmp_path: Path) -> None:
@@ -113,13 +148,31 @@ def test_scales_each_variant_as_it_says(emblems: Path, tmp_path: Path) -> None:
         assert icon.getchannel("A").getbbox() == (42, 27, 102, 117)
 
 
-def test_builds_the_packs_own_icon(emblems: Path, tmp_path: Path) -> None:
+def test_builds_a_gray_variant_in_its_gray_and_the_same_shape(emblems: Path, tmp_path: Path) -> None:
     pack: Path = tmp_path / "pack"
 
-    build_civ_emblems(emblems = emblems, pack = pack, variants = (BIG, SMALL))
+    build_civ_emblems(emblems = emblems, pack = pack, variants = (BIG, BIG_WARM))
+
+    entries = json.loads((pack / "icons.json").read_text(encoding = "utf-8"))
+    assert entries[1]["path"] == "britons-big-grayscale-warm.png"
+    assert entries[1]["name"] == "Britons (big - grayscale warm)"
+    with (
+        Image.open(pack / "icons" / "britons-big-color.png") as color,
+        Image.open(pack / "icons" / "britons-big-grayscale-warm.png") as gray,
+    ):
+        assert gray.mode == "RGBA"
+        assert gray.getchannel("A").tobytes() == color.getchannel("A").tobytes()
+        assert gray.getpixel((72, 72)) == (132, 132, 132, 255)
+
+
+def test_builds_the_packs_own_icon_in_color(emblems: Path, tmp_path: Path) -> None:
+    pack: Path = tmp_path / "pack"
+
+    build_civ_emblems(emblems = emblems, pack = pack, variants = (BIG_WARM,))
 
     with Image.open(pack / "icon.png") as icon:
         assert icon.size == (56, 56)
+        assert icon.getpixel((28, 28)) == (200, 30, 30, 255)
 
 
 def test_removes_an_icon_whose_emblem_is_gone_and_keeps_the_manifest(emblems: Path, tmp_path: Path) -> None:

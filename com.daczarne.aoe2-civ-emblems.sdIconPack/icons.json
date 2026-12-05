@@ -9,8 +9,62 @@
     ]
   },
   {
+    "path": "achaemenids-big-grayscale.png",
+    "name": "Achaemenids (big - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "achaemenids-big-grayscale-warm.png",
+    "name": "Achaemenids (big - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "achaemenids-big-grayscale-red.png",
+    "name": "Achaemenids (big - grayscale red)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
     "path": "achaemenids-small-color.png",
     "name": "Achaemenids (small - color)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "achaemenids-small-grayscale.png",
+    "name": "Achaemenids (small - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "achaemenids-small-grayscale-warm.png",
+    "name": "Achaemenids (small - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "achaemenids-small-grayscale-red.png",
+    "name": "Achaemenids (small - grayscale red)",
     "tags": [
       "aoe2",
       "civilization",
@@ -27,8 +81,62 @@
     ]
   },
   {
+    "path": "armenians-big-grayscale.png",
+    "name": "Armenians (big - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "armenians-big-grayscale-warm.png",
+    "name": "Armenians (big - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "armenians-big-grayscale-red.png",
+    "name": "Armenians (big - grayscale red)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
     "path": "armenians-small-color.png",
     "name": "Armenians (small - color)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "armenians-small-grayscale.png",
+    "name": "Armenians (small - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "armenians-small-grayscale-warm.png",
+    "name": "Armenians (small - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "armenians-small-grayscale-red.png",
+    "name": "Armenians (small - grayscale red)",
     "tags": [
       "aoe2",
       "civilization",
@@ -45,8 +153,62 @@
     ]
   },
   {
+    "path": "athenians-big-grayscale.png",
+    "name": "Athenians (big - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "athenians-big-grayscale-warm.png",
+    "name": "Athenians (big - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "athenians-big-grayscale-red.png",
+    "name": "Athenians (big - grayscale red)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
     "path": "athenians-small-color.png",
     "name": "Athenians (small - color)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "athenians-small-grayscale.png",
+    "name": "Athenians (small - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "athenians-small-grayscale-warm.png",
+    "name": "Athenians (small - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "athenians-small-grayscale-red.png",
+    "name": "Athenians (small - grayscale red)",
     "tags": [
       "aoe2",
       "civilization",
@@ -63,8 +225,62 @@
     ]
   },
   {
+    "path": "aztecs-big-grayscale.png",
+    "name": "Aztecs (big - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "aztecs-big-grayscale-warm.png",
+    "name": "Aztecs (big - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "aztecs-big-grayscale-red.png",
+    "name": "Aztecs (big - grayscale red)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
     "path": "aztecs-small-color.png",
     "name": "Aztecs (small - color)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "aztecs-small-grayscale.png",
+    "name": "Aztecs (small - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "aztecs-small-grayscale-warm.png",
+    "name": "Aztecs (small - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "aztecs-small-grayscale-red.png",
+    "name": "Aztecs (small - grayscale red)",
     "tags": [
       "aoe2",
       "civilization",
@@ -81,8 +297,62 @@
     ]
   },
   {
+    "path": "bengalis-big-grayscale.png",
+    "name": "Bengalis (big - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "bengalis-big-grayscale-warm.png",
+    "name": "Bengalis (big - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "bengalis-big-grayscale-red.png",
+    "name": "Bengalis (big - grayscale red)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
     "path": "bengalis-small-color.png",
     "name": "Bengalis (small - color)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "bengalis-small-grayscale.png",
+    "name": "Bengalis (small - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "bengalis-small-grayscale-warm.png",
+    "name": "Bengalis (small - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "bengalis-small-grayscale-red.png",
+    "name": "Bengalis (small - grayscale red)",
     "tags": [
       "aoe2",
       "civilization",
@@ -99,8 +369,62 @@
     ]
   },
   {
+    "path": "berbers-big-grayscale.png",
+    "name": "Berbers (big - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "berbers-big-grayscale-warm.png",
+    "name": "Berbers (big - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "berbers-big-grayscale-red.png",
+    "name": "Berbers (big - grayscale red)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
     "path": "berbers-small-color.png",
     "name": "Berbers (small - color)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "berbers-small-grayscale.png",
+    "name": "Berbers (small - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "berbers-small-grayscale-warm.png",
+    "name": "Berbers (small - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "berbers-small-grayscale-red.png",
+    "name": "Berbers (small - grayscale red)",
     "tags": [
       "aoe2",
       "civilization",
@@ -117,8 +441,62 @@
     ]
   },
   {
+    "path": "bohemians-big-grayscale.png",
+    "name": "Bohemians (big - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "bohemians-big-grayscale-warm.png",
+    "name": "Bohemians (big - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "bohemians-big-grayscale-red.png",
+    "name": "Bohemians (big - grayscale red)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
     "path": "bohemians-small-color.png",
     "name": "Bohemians (small - color)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "bohemians-small-grayscale.png",
+    "name": "Bohemians (small - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "bohemians-small-grayscale-warm.png",
+    "name": "Bohemians (small - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "bohemians-small-grayscale-red.png",
+    "name": "Bohemians (small - grayscale red)",
     "tags": [
       "aoe2",
       "civilization",
@@ -135,8 +513,62 @@
     ]
   },
   {
+    "path": "britons-big-grayscale.png",
+    "name": "Britons (big - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "britons-big-grayscale-warm.png",
+    "name": "Britons (big - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "britons-big-grayscale-red.png",
+    "name": "Britons (big - grayscale red)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
     "path": "britons-small-color.png",
     "name": "Britons (small - color)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "britons-small-grayscale.png",
+    "name": "Britons (small - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "britons-small-grayscale-warm.png",
+    "name": "Britons (small - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "britons-small-grayscale-red.png",
+    "name": "Britons (small - grayscale red)",
     "tags": [
       "aoe2",
       "civilization",
@@ -153,8 +585,62 @@
     ]
   },
   {
+    "path": "bulgarians-big-grayscale.png",
+    "name": "Bulgarians (big - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "bulgarians-big-grayscale-warm.png",
+    "name": "Bulgarians (big - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "bulgarians-big-grayscale-red.png",
+    "name": "Bulgarians (big - grayscale red)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
     "path": "bulgarians-small-color.png",
     "name": "Bulgarians (small - color)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "bulgarians-small-grayscale.png",
+    "name": "Bulgarians (small - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "bulgarians-small-grayscale-warm.png",
+    "name": "Bulgarians (small - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "bulgarians-small-grayscale-red.png",
+    "name": "Bulgarians (small - grayscale red)",
     "tags": [
       "aoe2",
       "civilization",
@@ -171,8 +657,62 @@
     ]
   },
   {
+    "path": "burgundians-big-grayscale.png",
+    "name": "Burgundians (big - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "burgundians-big-grayscale-warm.png",
+    "name": "Burgundians (big - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "burgundians-big-grayscale-red.png",
+    "name": "Burgundians (big - grayscale red)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
     "path": "burgundians-small-color.png",
     "name": "Burgundians (small - color)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "burgundians-small-grayscale.png",
+    "name": "Burgundians (small - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "burgundians-small-grayscale-warm.png",
+    "name": "Burgundians (small - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "burgundians-small-grayscale-red.png",
+    "name": "Burgundians (small - grayscale red)",
     "tags": [
       "aoe2",
       "civilization",
@@ -189,8 +729,62 @@
     ]
   },
   {
+    "path": "burmese-big-grayscale.png",
+    "name": "Burmese (big - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "burmese-big-grayscale-warm.png",
+    "name": "Burmese (big - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "burmese-big-grayscale-red.png",
+    "name": "Burmese (big - grayscale red)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
     "path": "burmese-small-color.png",
     "name": "Burmese (small - color)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "burmese-small-grayscale.png",
+    "name": "Burmese (small - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "burmese-small-grayscale-warm.png",
+    "name": "Burmese (small - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "burmese-small-grayscale-red.png",
+    "name": "Burmese (small - grayscale red)",
     "tags": [
       "aoe2",
       "civilization",
@@ -207,8 +801,62 @@
     ]
   },
   {
+    "path": "byzantines-big-grayscale.png",
+    "name": "Byzantines (big - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "byzantines-big-grayscale-warm.png",
+    "name": "Byzantines (big - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "byzantines-big-grayscale-red.png",
+    "name": "Byzantines (big - grayscale red)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
     "path": "byzantines-small-color.png",
     "name": "Byzantines (small - color)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "byzantines-small-grayscale.png",
+    "name": "Byzantines (small - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "byzantines-small-grayscale-warm.png",
+    "name": "Byzantines (small - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "byzantines-small-grayscale-red.png",
+    "name": "Byzantines (small - grayscale red)",
     "tags": [
       "aoe2",
       "civilization",
@@ -225,8 +873,62 @@
     ]
   },
   {
+    "path": "celts-big-grayscale.png",
+    "name": "Celts (big - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "celts-big-grayscale-warm.png",
+    "name": "Celts (big - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "celts-big-grayscale-red.png",
+    "name": "Celts (big - grayscale red)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
     "path": "celts-small-color.png",
     "name": "Celts (small - color)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "celts-small-grayscale.png",
+    "name": "Celts (small - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "celts-small-grayscale-warm.png",
+    "name": "Celts (small - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "celts-small-grayscale-red.png",
+    "name": "Celts (small - grayscale red)",
     "tags": [
       "aoe2",
       "civilization",
@@ -243,8 +945,62 @@
     ]
   },
   {
+    "path": "chinese-big-grayscale.png",
+    "name": "Chinese (big - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "chinese-big-grayscale-warm.png",
+    "name": "Chinese (big - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "chinese-big-grayscale-red.png",
+    "name": "Chinese (big - grayscale red)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
     "path": "chinese-small-color.png",
     "name": "Chinese (small - color)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "chinese-small-grayscale.png",
+    "name": "Chinese (small - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "chinese-small-grayscale-warm.png",
+    "name": "Chinese (small - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "chinese-small-grayscale-red.png",
+    "name": "Chinese (small - grayscale red)",
     "tags": [
       "aoe2",
       "civilization",
@@ -261,8 +1017,62 @@
     ]
   },
   {
+    "path": "cumans-big-grayscale.png",
+    "name": "Cumans (big - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "cumans-big-grayscale-warm.png",
+    "name": "Cumans (big - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "cumans-big-grayscale-red.png",
+    "name": "Cumans (big - grayscale red)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
     "path": "cumans-small-color.png",
     "name": "Cumans (small - color)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "cumans-small-grayscale.png",
+    "name": "Cumans (small - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "cumans-small-grayscale-warm.png",
+    "name": "Cumans (small - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "cumans-small-grayscale-red.png",
+    "name": "Cumans (small - grayscale red)",
     "tags": [
       "aoe2",
       "civilization",
@@ -279,8 +1089,62 @@
     ]
   },
   {
+    "path": "danes-big-grayscale.png",
+    "name": "Danes (big - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "danes-big-grayscale-warm.png",
+    "name": "Danes (big - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "danes-big-grayscale-red.png",
+    "name": "Danes (big - grayscale red)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
     "path": "danes-small-color.png",
     "name": "Danes (small - color)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "danes-small-grayscale.png",
+    "name": "Danes (small - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "danes-small-grayscale-warm.png",
+    "name": "Danes (small - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "danes-small-grayscale-red.png",
+    "name": "Danes (small - grayscale red)",
     "tags": [
       "aoe2",
       "civilization",
@@ -297,8 +1161,62 @@
     ]
   },
   {
+    "path": "dravidians-big-grayscale.png",
+    "name": "Dravidians (big - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "dravidians-big-grayscale-warm.png",
+    "name": "Dravidians (big - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "dravidians-big-grayscale-red.png",
+    "name": "Dravidians (big - grayscale red)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
     "path": "dravidians-small-color.png",
     "name": "Dravidians (small - color)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "dravidians-small-grayscale.png",
+    "name": "Dravidians (small - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "dravidians-small-grayscale-warm.png",
+    "name": "Dravidians (small - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "dravidians-small-grayscale-red.png",
+    "name": "Dravidians (small - grayscale red)",
     "tags": [
       "aoe2",
       "civilization",
@@ -315,8 +1233,62 @@
     ]
   },
   {
+    "path": "ethiopians-big-grayscale.png",
+    "name": "Ethiopians (big - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "ethiopians-big-grayscale-warm.png",
+    "name": "Ethiopians (big - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "ethiopians-big-grayscale-red.png",
+    "name": "Ethiopians (big - grayscale red)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
     "path": "ethiopians-small-color.png",
     "name": "Ethiopians (small - color)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "ethiopians-small-grayscale.png",
+    "name": "Ethiopians (small - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "ethiopians-small-grayscale-warm.png",
+    "name": "Ethiopians (small - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "ethiopians-small-grayscale-red.png",
+    "name": "Ethiopians (small - grayscale red)",
     "tags": [
       "aoe2",
       "civilization",
@@ -333,8 +1305,62 @@
     ]
   },
   {
+    "path": "franks-big-grayscale.png",
+    "name": "Franks (big - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "franks-big-grayscale-warm.png",
+    "name": "Franks (big - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "franks-big-grayscale-red.png",
+    "name": "Franks (big - grayscale red)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
     "path": "franks-small-color.png",
     "name": "Franks (small - color)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "franks-small-grayscale.png",
+    "name": "Franks (small - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "franks-small-grayscale-warm.png",
+    "name": "Franks (small - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "franks-small-grayscale-red.png",
+    "name": "Franks (small - grayscale red)",
     "tags": [
       "aoe2",
       "civilization",
@@ -351,8 +1377,62 @@
     ]
   },
   {
+    "path": "georgians-big-grayscale.png",
+    "name": "Georgians (big - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "georgians-big-grayscale-warm.png",
+    "name": "Georgians (big - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "georgians-big-grayscale-red.png",
+    "name": "Georgians (big - grayscale red)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
     "path": "georgians-small-color.png",
     "name": "Georgians (small - color)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "georgians-small-grayscale.png",
+    "name": "Georgians (small - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "georgians-small-grayscale-warm.png",
+    "name": "Georgians (small - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "georgians-small-grayscale-red.png",
+    "name": "Georgians (small - grayscale red)",
     "tags": [
       "aoe2",
       "civilization",
@@ -369,8 +1449,62 @@
     ]
   },
   {
+    "path": "goths-big-grayscale.png",
+    "name": "Goths (big - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "goths-big-grayscale-warm.png",
+    "name": "Goths (big - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "goths-big-grayscale-red.png",
+    "name": "Goths (big - grayscale red)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
     "path": "goths-small-color.png",
     "name": "Goths (small - color)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "goths-small-grayscale.png",
+    "name": "Goths (small - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "goths-small-grayscale-warm.png",
+    "name": "Goths (small - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "goths-small-grayscale-red.png",
+    "name": "Goths (small - grayscale red)",
     "tags": [
       "aoe2",
       "civilization",
@@ -387,8 +1521,62 @@
     ]
   },
   {
+    "path": "gurjaras-big-grayscale.png",
+    "name": "Gurjaras (big - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "gurjaras-big-grayscale-warm.png",
+    "name": "Gurjaras (big - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "gurjaras-big-grayscale-red.png",
+    "name": "Gurjaras (big - grayscale red)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
     "path": "gurjaras-small-color.png",
     "name": "Gurjaras (small - color)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "gurjaras-small-grayscale.png",
+    "name": "Gurjaras (small - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "gurjaras-small-grayscale-warm.png",
+    "name": "Gurjaras (small - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "gurjaras-small-grayscale-red.png",
+    "name": "Gurjaras (small - grayscale red)",
     "tags": [
       "aoe2",
       "civilization",
@@ -405,8 +1593,62 @@
     ]
   },
   {
+    "path": "hindustanis-big-grayscale.png",
+    "name": "Hindustanis (big - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "hindustanis-big-grayscale-warm.png",
+    "name": "Hindustanis (big - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "hindustanis-big-grayscale-red.png",
+    "name": "Hindustanis (big - grayscale red)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
     "path": "hindustanis-small-color.png",
     "name": "Hindustanis (small - color)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "hindustanis-small-grayscale.png",
+    "name": "Hindustanis (small - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "hindustanis-small-grayscale-warm.png",
+    "name": "Hindustanis (small - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "hindustanis-small-grayscale-red.png",
+    "name": "Hindustanis (small - grayscale red)",
     "tags": [
       "aoe2",
       "civilization",
@@ -423,8 +1665,62 @@
     ]
   },
   {
+    "path": "huns-big-grayscale.png",
+    "name": "Huns (big - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "huns-big-grayscale-warm.png",
+    "name": "Huns (big - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "huns-big-grayscale-red.png",
+    "name": "Huns (big - grayscale red)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
     "path": "huns-small-color.png",
     "name": "Huns (small - color)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "huns-small-grayscale.png",
+    "name": "Huns (small - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "huns-small-grayscale-warm.png",
+    "name": "Huns (small - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "huns-small-grayscale-red.png",
+    "name": "Huns (small - grayscale red)",
     "tags": [
       "aoe2",
       "civilization",
@@ -441,8 +1737,62 @@
     ]
   },
   {
+    "path": "incas-big-grayscale.png",
+    "name": "Incas (big - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "incas-big-grayscale-warm.png",
+    "name": "Incas (big - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "incas-big-grayscale-red.png",
+    "name": "Incas (big - grayscale red)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
     "path": "incas-small-color.png",
     "name": "Incas (small - color)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "incas-small-grayscale.png",
+    "name": "Incas (small - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "incas-small-grayscale-warm.png",
+    "name": "Incas (small - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "incas-small-grayscale-red.png",
+    "name": "Incas (small - grayscale red)",
     "tags": [
       "aoe2",
       "civilization",
@@ -459,8 +1809,62 @@
     ]
   },
   {
+    "path": "italians-big-grayscale.png",
+    "name": "Italians (big - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "italians-big-grayscale-warm.png",
+    "name": "Italians (big - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "italians-big-grayscale-red.png",
+    "name": "Italians (big - grayscale red)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
     "path": "italians-small-color.png",
     "name": "Italians (small - color)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "italians-small-grayscale.png",
+    "name": "Italians (small - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "italians-small-grayscale-warm.png",
+    "name": "Italians (small - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "italians-small-grayscale-red.png",
+    "name": "Italians (small - grayscale red)",
     "tags": [
       "aoe2",
       "civilization",
@@ -477,8 +1881,62 @@
     ]
   },
   {
+    "path": "japanese-big-grayscale.png",
+    "name": "Japanese (big - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "japanese-big-grayscale-warm.png",
+    "name": "Japanese (big - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "japanese-big-grayscale-red.png",
+    "name": "Japanese (big - grayscale red)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
     "path": "japanese-small-color.png",
     "name": "Japanese (small - color)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "japanese-small-grayscale.png",
+    "name": "Japanese (small - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "japanese-small-grayscale-warm.png",
+    "name": "Japanese (small - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "japanese-small-grayscale-red.png",
+    "name": "Japanese (small - grayscale red)",
     "tags": [
       "aoe2",
       "civilization",
@@ -495,8 +1953,62 @@
     ]
   },
   {
+    "path": "jurchens-big-grayscale.png",
+    "name": "Jurchens (big - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "jurchens-big-grayscale-warm.png",
+    "name": "Jurchens (big - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "jurchens-big-grayscale-red.png",
+    "name": "Jurchens (big - grayscale red)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
     "path": "jurchens-small-color.png",
     "name": "Jurchens (small - color)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "jurchens-small-grayscale.png",
+    "name": "Jurchens (small - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "jurchens-small-grayscale-warm.png",
+    "name": "Jurchens (small - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "jurchens-small-grayscale-red.png",
+    "name": "Jurchens (small - grayscale red)",
     "tags": [
       "aoe2",
       "civilization",
@@ -513,8 +2025,62 @@
     ]
   },
   {
+    "path": "khitans-big-grayscale.png",
+    "name": "Khitans (big - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "khitans-big-grayscale-warm.png",
+    "name": "Khitans (big - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "khitans-big-grayscale-red.png",
+    "name": "Khitans (big - grayscale red)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
     "path": "khitans-small-color.png",
     "name": "Khitans (small - color)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "khitans-small-grayscale.png",
+    "name": "Khitans (small - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "khitans-small-grayscale-warm.png",
+    "name": "Khitans (small - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "khitans-small-grayscale-red.png",
+    "name": "Khitans (small - grayscale red)",
     "tags": [
       "aoe2",
       "civilization",
@@ -531,8 +2097,62 @@
     ]
   },
   {
+    "path": "khmer-big-grayscale.png",
+    "name": "Khmer (big - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "khmer-big-grayscale-warm.png",
+    "name": "Khmer (big - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "khmer-big-grayscale-red.png",
+    "name": "Khmer (big - grayscale red)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
     "path": "khmer-small-color.png",
     "name": "Khmer (small - color)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "khmer-small-grayscale.png",
+    "name": "Khmer (small - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "khmer-small-grayscale-warm.png",
+    "name": "Khmer (small - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "khmer-small-grayscale-red.png",
+    "name": "Khmer (small - grayscale red)",
     "tags": [
       "aoe2",
       "civilization",
@@ -549,8 +2169,62 @@
     ]
   },
   {
+    "path": "koreans-big-grayscale.png",
+    "name": "Koreans (big - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "koreans-big-grayscale-warm.png",
+    "name": "Koreans (big - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "koreans-big-grayscale-red.png",
+    "name": "Koreans (big - grayscale red)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
     "path": "koreans-small-color.png",
     "name": "Koreans (small - color)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "koreans-small-grayscale.png",
+    "name": "Koreans (small - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "koreans-small-grayscale-warm.png",
+    "name": "Koreans (small - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "koreans-small-grayscale-red.png",
+    "name": "Koreans (small - grayscale red)",
     "tags": [
       "aoe2",
       "civilization",
@@ -567,8 +2241,62 @@
     ]
   },
   {
+    "path": "lithuanians-big-grayscale.png",
+    "name": "Lithuanians (big - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "lithuanians-big-grayscale-warm.png",
+    "name": "Lithuanians (big - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "lithuanians-big-grayscale-red.png",
+    "name": "Lithuanians (big - grayscale red)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
     "path": "lithuanians-small-color.png",
     "name": "Lithuanians (small - color)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "lithuanians-small-grayscale.png",
+    "name": "Lithuanians (small - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "lithuanians-small-grayscale-warm.png",
+    "name": "Lithuanians (small - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "lithuanians-small-grayscale-red.png",
+    "name": "Lithuanians (small - grayscale red)",
     "tags": [
       "aoe2",
       "civilization",
@@ -585,8 +2313,62 @@
     ]
   },
   {
+    "path": "macedonians-big-grayscale.png",
+    "name": "Macedonians (big - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "macedonians-big-grayscale-warm.png",
+    "name": "Macedonians (big - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "macedonians-big-grayscale-red.png",
+    "name": "Macedonians (big - grayscale red)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
     "path": "macedonians-small-color.png",
     "name": "Macedonians (small - color)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "macedonians-small-grayscale.png",
+    "name": "Macedonians (small - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "macedonians-small-grayscale-warm.png",
+    "name": "Macedonians (small - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "macedonians-small-grayscale-red.png",
+    "name": "Macedonians (small - grayscale red)",
     "tags": [
       "aoe2",
       "civilization",
@@ -603,8 +2385,62 @@
     ]
   },
   {
+    "path": "magyars-big-grayscale.png",
+    "name": "Magyars (big - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "magyars-big-grayscale-warm.png",
+    "name": "Magyars (big - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "magyars-big-grayscale-red.png",
+    "name": "Magyars (big - grayscale red)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
     "path": "magyars-small-color.png",
     "name": "Magyars (small - color)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "magyars-small-grayscale.png",
+    "name": "Magyars (small - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "magyars-small-grayscale-warm.png",
+    "name": "Magyars (small - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "magyars-small-grayscale-red.png",
+    "name": "Magyars (small - grayscale red)",
     "tags": [
       "aoe2",
       "civilization",
@@ -621,8 +2457,62 @@
     ]
   },
   {
+    "path": "malay-big-grayscale.png",
+    "name": "Malay (big - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "malay-big-grayscale-warm.png",
+    "name": "Malay (big - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "malay-big-grayscale-red.png",
+    "name": "Malay (big - grayscale red)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
     "path": "malay-small-color.png",
     "name": "Malay (small - color)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "malay-small-grayscale.png",
+    "name": "Malay (small - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "malay-small-grayscale-warm.png",
+    "name": "Malay (small - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "malay-small-grayscale-red.png",
+    "name": "Malay (small - grayscale red)",
     "tags": [
       "aoe2",
       "civilization",
@@ -639,8 +2529,62 @@
     ]
   },
   {
+    "path": "malians-big-grayscale.png",
+    "name": "Malians (big - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "malians-big-grayscale-warm.png",
+    "name": "Malians (big - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "malians-big-grayscale-red.png",
+    "name": "Malians (big - grayscale red)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
     "path": "malians-small-color.png",
     "name": "Malians (small - color)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "malians-small-grayscale.png",
+    "name": "Malians (small - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "malians-small-grayscale-warm.png",
+    "name": "Malians (small - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "malians-small-grayscale-red.png",
+    "name": "Malians (small - grayscale red)",
     "tags": [
       "aoe2",
       "civilization",
@@ -657,8 +2601,62 @@
     ]
   },
   {
+    "path": "mapuche-big-grayscale.png",
+    "name": "Mapuche (big - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "mapuche-big-grayscale-warm.png",
+    "name": "Mapuche (big - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "mapuche-big-grayscale-red.png",
+    "name": "Mapuche (big - grayscale red)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
     "path": "mapuche-small-color.png",
     "name": "Mapuche (small - color)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "mapuche-small-grayscale.png",
+    "name": "Mapuche (small - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "mapuche-small-grayscale-warm.png",
+    "name": "Mapuche (small - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "mapuche-small-grayscale-red.png",
+    "name": "Mapuche (small - grayscale red)",
     "tags": [
       "aoe2",
       "civilization",
@@ -675,8 +2673,62 @@
     ]
   },
   {
+    "path": "mayans-big-grayscale.png",
+    "name": "Mayans (big - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "mayans-big-grayscale-warm.png",
+    "name": "Mayans (big - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "mayans-big-grayscale-red.png",
+    "name": "Mayans (big - grayscale red)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
     "path": "mayans-small-color.png",
     "name": "Mayans (small - color)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "mayans-small-grayscale.png",
+    "name": "Mayans (small - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "mayans-small-grayscale-warm.png",
+    "name": "Mayans (small - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "mayans-small-grayscale-red.png",
+    "name": "Mayans (small - grayscale red)",
     "tags": [
       "aoe2",
       "civilization",
@@ -693,8 +2745,62 @@
     ]
   },
   {
+    "path": "mongols-big-grayscale.png",
+    "name": "Mongols (big - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "mongols-big-grayscale-warm.png",
+    "name": "Mongols (big - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "mongols-big-grayscale-red.png",
+    "name": "Mongols (big - grayscale red)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
     "path": "mongols-small-color.png",
     "name": "Mongols (small - color)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "mongols-small-grayscale.png",
+    "name": "Mongols (small - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "mongols-small-grayscale-warm.png",
+    "name": "Mongols (small - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "mongols-small-grayscale-red.png",
+    "name": "Mongols (small - grayscale red)",
     "tags": [
       "aoe2",
       "civilization",
@@ -711,8 +2817,62 @@
     ]
   },
   {
+    "path": "muisca-big-grayscale.png",
+    "name": "Muisca (big - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "muisca-big-grayscale-warm.png",
+    "name": "Muisca (big - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "muisca-big-grayscale-red.png",
+    "name": "Muisca (big - grayscale red)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
     "path": "muisca-small-color.png",
     "name": "Muisca (small - color)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "muisca-small-grayscale.png",
+    "name": "Muisca (small - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "muisca-small-grayscale-warm.png",
+    "name": "Muisca (small - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "muisca-small-grayscale-red.png",
+    "name": "Muisca (small - grayscale red)",
     "tags": [
       "aoe2",
       "civilization",
@@ -729,8 +2889,62 @@
     ]
   },
   {
+    "path": "persians-big-grayscale.png",
+    "name": "Persians (big - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "persians-big-grayscale-warm.png",
+    "name": "Persians (big - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "persians-big-grayscale-red.png",
+    "name": "Persians (big - grayscale red)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
     "path": "persians-small-color.png",
     "name": "Persians (small - color)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "persians-small-grayscale.png",
+    "name": "Persians (small - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "persians-small-grayscale-warm.png",
+    "name": "Persians (small - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "persians-small-grayscale-red.png",
+    "name": "Persians (small - grayscale red)",
     "tags": [
       "aoe2",
       "civilization",
@@ -747,8 +2961,62 @@
     ]
   },
   {
+    "path": "poles-big-grayscale.png",
+    "name": "Poles (big - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "poles-big-grayscale-warm.png",
+    "name": "Poles (big - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "poles-big-grayscale-red.png",
+    "name": "Poles (big - grayscale red)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
     "path": "poles-small-color.png",
     "name": "Poles (small - color)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "poles-small-grayscale.png",
+    "name": "Poles (small - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "poles-small-grayscale-warm.png",
+    "name": "Poles (small - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "poles-small-grayscale-red.png",
+    "name": "Poles (small - grayscale red)",
     "tags": [
       "aoe2",
       "civilization",
@@ -765,8 +3033,62 @@
     ]
   },
   {
+    "path": "portuguese-big-grayscale.png",
+    "name": "Portuguese (big - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "portuguese-big-grayscale-warm.png",
+    "name": "Portuguese (big - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "portuguese-big-grayscale-red.png",
+    "name": "Portuguese (big - grayscale red)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
     "path": "portuguese-small-color.png",
     "name": "Portuguese (small - color)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "portuguese-small-grayscale.png",
+    "name": "Portuguese (small - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "portuguese-small-grayscale-warm.png",
+    "name": "Portuguese (small - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "portuguese-small-grayscale-red.png",
+    "name": "Portuguese (small - grayscale red)",
     "tags": [
       "aoe2",
       "civilization",
@@ -783,8 +3105,62 @@
     ]
   },
   {
+    "path": "puru-big-grayscale.png",
+    "name": "Puru (big - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "puru-big-grayscale-warm.png",
+    "name": "Puru (big - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "puru-big-grayscale-red.png",
+    "name": "Puru (big - grayscale red)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
     "path": "puru-small-color.png",
     "name": "Puru (small - color)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "puru-small-grayscale.png",
+    "name": "Puru (small - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "puru-small-grayscale-warm.png",
+    "name": "Puru (small - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "puru-small-grayscale-red.png",
+    "name": "Puru (small - grayscale red)",
     "tags": [
       "aoe2",
       "civilization",
@@ -801,8 +3177,62 @@
     ]
   },
   {
+    "path": "romans-big-grayscale.png",
+    "name": "Romans (big - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "romans-big-grayscale-warm.png",
+    "name": "Romans (big - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "romans-big-grayscale-red.png",
+    "name": "Romans (big - grayscale red)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
     "path": "romans-small-color.png",
     "name": "Romans (small - color)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "romans-small-grayscale.png",
+    "name": "Romans (small - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "romans-small-grayscale-warm.png",
+    "name": "Romans (small - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "romans-small-grayscale-red.png",
+    "name": "Romans (small - grayscale red)",
     "tags": [
       "aoe2",
       "civilization",
@@ -819,8 +3249,62 @@
     ]
   },
   {
+    "path": "saracens-big-grayscale.png",
+    "name": "Saracens (big - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "saracens-big-grayscale-warm.png",
+    "name": "Saracens (big - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "saracens-big-grayscale-red.png",
+    "name": "Saracens (big - grayscale red)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
     "path": "saracens-small-color.png",
     "name": "Saracens (small - color)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "saracens-small-grayscale.png",
+    "name": "Saracens (small - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "saracens-small-grayscale-warm.png",
+    "name": "Saracens (small - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "saracens-small-grayscale-red.png",
+    "name": "Saracens (small - grayscale red)",
     "tags": [
       "aoe2",
       "civilization",
@@ -837,8 +3321,62 @@
     ]
   },
   {
+    "path": "saxons-big-grayscale.png",
+    "name": "Saxons (big - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "saxons-big-grayscale-warm.png",
+    "name": "Saxons (big - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "saxons-big-grayscale-red.png",
+    "name": "Saxons (big - grayscale red)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
     "path": "saxons-small-color.png",
     "name": "Saxons (small - color)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "saxons-small-grayscale.png",
+    "name": "Saxons (small - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "saxons-small-grayscale-warm.png",
+    "name": "Saxons (small - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "saxons-small-grayscale-red.png",
+    "name": "Saxons (small - grayscale red)",
     "tags": [
       "aoe2",
       "civilization",
@@ -855,8 +3393,62 @@
     ]
   },
   {
+    "path": "shu-big-grayscale.png",
+    "name": "Shu (big - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "shu-big-grayscale-warm.png",
+    "name": "Shu (big - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "shu-big-grayscale-red.png",
+    "name": "Shu (big - grayscale red)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
     "path": "shu-small-color.png",
     "name": "Shu (small - color)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "shu-small-grayscale.png",
+    "name": "Shu (small - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "shu-small-grayscale-warm.png",
+    "name": "Shu (small - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "shu-small-grayscale-red.png",
+    "name": "Shu (small - grayscale red)",
     "tags": [
       "aoe2",
       "civilization",
@@ -873,8 +3465,62 @@
     ]
   },
   {
+    "path": "sicilians-big-grayscale.png",
+    "name": "Sicilians (big - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "sicilians-big-grayscale-warm.png",
+    "name": "Sicilians (big - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "sicilians-big-grayscale-red.png",
+    "name": "Sicilians (big - grayscale red)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
     "path": "sicilians-small-color.png",
     "name": "Sicilians (small - color)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "sicilians-small-grayscale.png",
+    "name": "Sicilians (small - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "sicilians-small-grayscale-warm.png",
+    "name": "Sicilians (small - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "sicilians-small-grayscale-red.png",
+    "name": "Sicilians (small - grayscale red)",
     "tags": [
       "aoe2",
       "civilization",
@@ -891,8 +3537,62 @@
     ]
   },
   {
+    "path": "slavs-big-grayscale.png",
+    "name": "Slavs (big - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "slavs-big-grayscale-warm.png",
+    "name": "Slavs (big - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "slavs-big-grayscale-red.png",
+    "name": "Slavs (big - grayscale red)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
     "path": "slavs-small-color.png",
     "name": "Slavs (small - color)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "slavs-small-grayscale.png",
+    "name": "Slavs (small - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "slavs-small-grayscale-warm.png",
+    "name": "Slavs (small - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "slavs-small-grayscale-red.png",
+    "name": "Slavs (small - grayscale red)",
     "tags": [
       "aoe2",
       "civilization",
@@ -909,8 +3609,62 @@
     ]
   },
   {
+    "path": "spanish-big-grayscale.png",
+    "name": "Spanish (big - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "spanish-big-grayscale-warm.png",
+    "name": "Spanish (big - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "spanish-big-grayscale-red.png",
+    "name": "Spanish (big - grayscale red)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
     "path": "spanish-small-color.png",
     "name": "Spanish (small - color)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "spanish-small-grayscale.png",
+    "name": "Spanish (small - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "spanish-small-grayscale-warm.png",
+    "name": "Spanish (small - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "spanish-small-grayscale-red.png",
+    "name": "Spanish (small - grayscale red)",
     "tags": [
       "aoe2",
       "civilization",
@@ -927,8 +3681,62 @@
     ]
   },
   {
+    "path": "spartans-big-grayscale.png",
+    "name": "Spartans (big - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "spartans-big-grayscale-warm.png",
+    "name": "Spartans (big - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "spartans-big-grayscale-red.png",
+    "name": "Spartans (big - grayscale red)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
     "path": "spartans-small-color.png",
     "name": "Spartans (small - color)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "spartans-small-grayscale.png",
+    "name": "Spartans (small - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "spartans-small-grayscale-warm.png",
+    "name": "Spartans (small - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "spartans-small-grayscale-red.png",
+    "name": "Spartans (small - grayscale red)",
     "tags": [
       "aoe2",
       "civilization",
@@ -945,8 +3753,62 @@
     ]
   },
   {
+    "path": "tatars-big-grayscale.png",
+    "name": "Tatars (big - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "tatars-big-grayscale-warm.png",
+    "name": "Tatars (big - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "tatars-big-grayscale-red.png",
+    "name": "Tatars (big - grayscale red)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
     "path": "tatars-small-color.png",
     "name": "Tatars (small - color)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "tatars-small-grayscale.png",
+    "name": "Tatars (small - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "tatars-small-grayscale-warm.png",
+    "name": "Tatars (small - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "tatars-small-grayscale-red.png",
+    "name": "Tatars (small - grayscale red)",
     "tags": [
       "aoe2",
       "civilization",
@@ -963,8 +3825,62 @@
     ]
   },
   {
+    "path": "teutons-big-grayscale.png",
+    "name": "Teutons (big - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "teutons-big-grayscale-warm.png",
+    "name": "Teutons (big - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "teutons-big-grayscale-red.png",
+    "name": "Teutons (big - grayscale red)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
     "path": "teutons-small-color.png",
     "name": "Teutons (small - color)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "teutons-small-grayscale.png",
+    "name": "Teutons (small - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "teutons-small-grayscale-warm.png",
+    "name": "Teutons (small - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "teutons-small-grayscale-red.png",
+    "name": "Teutons (small - grayscale red)",
     "tags": [
       "aoe2",
       "civilization",
@@ -981,8 +3897,62 @@
     ]
   },
   {
+    "path": "thracians-big-grayscale.png",
+    "name": "Thracians (big - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "thracians-big-grayscale-warm.png",
+    "name": "Thracians (big - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "thracians-big-grayscale-red.png",
+    "name": "Thracians (big - grayscale red)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
     "path": "thracians-small-color.png",
     "name": "Thracians (small - color)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "thracians-small-grayscale.png",
+    "name": "Thracians (small - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "thracians-small-grayscale-warm.png",
+    "name": "Thracians (small - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "thracians-small-grayscale-red.png",
+    "name": "Thracians (small - grayscale red)",
     "tags": [
       "aoe2",
       "civilization",
@@ -999,8 +3969,62 @@
     ]
   },
   {
+    "path": "tupi-big-grayscale.png",
+    "name": "Tupi (big - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "tupi-big-grayscale-warm.png",
+    "name": "Tupi (big - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "tupi-big-grayscale-red.png",
+    "name": "Tupi (big - grayscale red)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
     "path": "tupi-small-color.png",
     "name": "Tupi (small - color)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "tupi-small-grayscale.png",
+    "name": "Tupi (small - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "tupi-small-grayscale-warm.png",
+    "name": "Tupi (small - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "tupi-small-grayscale-red.png",
+    "name": "Tupi (small - grayscale red)",
     "tags": [
       "aoe2",
       "civilization",
@@ -1017,8 +4041,62 @@
     ]
   },
   {
+    "path": "turks-big-grayscale.png",
+    "name": "Turks (big - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "turks-big-grayscale-warm.png",
+    "name": "Turks (big - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "turks-big-grayscale-red.png",
+    "name": "Turks (big - grayscale red)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
     "path": "turks-small-color.png",
     "name": "Turks (small - color)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "turks-small-grayscale.png",
+    "name": "Turks (small - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "turks-small-grayscale-warm.png",
+    "name": "Turks (small - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "turks-small-grayscale-red.png",
+    "name": "Turks (small - grayscale red)",
     "tags": [
       "aoe2",
       "civilization",
@@ -1035,8 +4113,62 @@
     ]
   },
   {
+    "path": "varangians-big-grayscale.png",
+    "name": "Varangians (big - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "varangians-big-grayscale-warm.png",
+    "name": "Varangians (big - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "varangians-big-grayscale-red.png",
+    "name": "Varangians (big - grayscale red)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
     "path": "varangians-small-color.png",
     "name": "Varangians (small - color)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "varangians-small-grayscale.png",
+    "name": "Varangians (small - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "varangians-small-grayscale-warm.png",
+    "name": "Varangians (small - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "varangians-small-grayscale-red.png",
+    "name": "Varangians (small - grayscale red)",
     "tags": [
       "aoe2",
       "civilization",
@@ -1053,8 +4185,62 @@
     ]
   },
   {
+    "path": "vietnamese-big-grayscale.png",
+    "name": "Vietnamese (big - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "vietnamese-big-grayscale-warm.png",
+    "name": "Vietnamese (big - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "vietnamese-big-grayscale-red.png",
+    "name": "Vietnamese (big - grayscale red)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
     "path": "vietnamese-small-color.png",
     "name": "Vietnamese (small - color)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "vietnamese-small-grayscale.png",
+    "name": "Vietnamese (small - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "vietnamese-small-grayscale-warm.png",
+    "name": "Vietnamese (small - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "vietnamese-small-grayscale-red.png",
+    "name": "Vietnamese (small - grayscale red)",
     "tags": [
       "aoe2",
       "civilization",
@@ -1071,8 +4257,62 @@
     ]
   },
   {
+    "path": "vikings-big-grayscale.png",
+    "name": "Vikings (big - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "vikings-big-grayscale-warm.png",
+    "name": "Vikings (big - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "vikings-big-grayscale-red.png",
+    "name": "Vikings (big - grayscale red)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
     "path": "vikings-small-color.png",
     "name": "Vikings (small - color)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "vikings-small-grayscale.png",
+    "name": "Vikings (small - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "vikings-small-grayscale-warm.png",
+    "name": "Vikings (small - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "vikings-small-grayscale-red.png",
+    "name": "Vikings (small - grayscale red)",
     "tags": [
       "aoe2",
       "civilization",
@@ -1089,8 +4329,62 @@
     ]
   },
   {
+    "path": "wei-big-grayscale.png",
+    "name": "Wei (big - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "wei-big-grayscale-warm.png",
+    "name": "Wei (big - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "wei-big-grayscale-red.png",
+    "name": "Wei (big - grayscale red)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
     "path": "wei-small-color.png",
     "name": "Wei (small - color)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "wei-small-grayscale.png",
+    "name": "Wei (small - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "wei-small-grayscale-warm.png",
+    "name": "Wei (small - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "wei-small-grayscale-red.png",
+    "name": "Wei (small - grayscale red)",
     "tags": [
       "aoe2",
       "civilization",
@@ -1107,8 +4401,62 @@
     ]
   },
   {
+    "path": "wu-big-grayscale.png",
+    "name": "Wu (big - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "wu-big-grayscale-warm.png",
+    "name": "Wu (big - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "wu-big-grayscale-red.png",
+    "name": "Wu (big - grayscale red)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
     "path": "wu-small-color.png",
     "name": "Wu (small - color)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "wu-small-grayscale.png",
+    "name": "Wu (small - grayscale)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "wu-small-grayscale-warm.png",
+    "name": "Wu (small - grayscale warm)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "emblem"
+    ]
+  },
+  {
+    "path": "wu-small-grayscale-red.png",
+    "name": "Wu (small - grayscale red)",
     "tags": [
       "aoe2",
       "civilization",

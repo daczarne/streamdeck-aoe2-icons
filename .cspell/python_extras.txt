@@ -9,6 +9,7 @@ FURB
 getbbox
 getchannel
 getcwdb
+getpixel
 LANCZOS
 listdir
 metacharacter

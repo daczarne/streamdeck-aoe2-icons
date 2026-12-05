@@ -20,7 +20,7 @@ import tempfile
 from dataclasses import dataclass
 from pathlib import Path
 
-from PIL import Image, ImageChops
+from PIL import Image, ImageChops, ImageMath
 
 from aoe2_icons.images import IMAGES, REPOSITORY
 
@@ -41,12 +41,15 @@ class Variant:
     Attributes:
         size: The size's name, which the icon's name and file name carry.
         color: The color's name, which the icon's name and file name carry.
+        gray: The weights the icon mixes red, green and blue by into a gray, in thousandths, or `None` to keep the
+            emblem in color.
         longer_side: The length of the longer side of the emblem's outline on its icon, in px, or `None` to leave the
             emblem at the size the game draws it.
     """
 
     size: str
     color: str
+    gray: tuple[int, int, int] | None
     longer_side: int | None
 
 
@@ -57,11 +60,26 @@ SIZES: tuple[tuple[str, int | None], ...] = (
     # The game's own 104 px, unscaled, so the key's edges, which a Deck seen from an angle distorts, stay clear.
     ("small", None),
 )
-# The colors, in the order the pack lists them.
-COLORS: tuple[str, ...] = ("color",)
+# The colors, in the order the pack lists them, with the weights each mixes red, green and blue by into a gray, in
+# thousandths, if it's a gray (see `grayscale`). No gray suits every emblem, so the pack holds three, and whoever sets
+# up a key picks the one that suits it.
+COLORS: tuple[tuple[str, tuple[int, int, int] | None], ...] = (
+    # As the game draws the emblem.
+    ("color", None),
+    # The standard luma (ITU-R 601-2, as Pillow weighs it), which weighs green the most, as the eye sees brightness,
+    # such as the Britons' yellow lions on red.
+    ("grayscale", (299, 587, 114)),
+    # Weighs red over green and blue, so a red motif stands out of a dark field, such as the Huns' horse.
+    ("grayscale-warm", (600, 300, 100)),
+    # The red channel alone, as a red filter does in black-and-white photography: reds turn light, and blues and
+    # greens dark, so a red and a blue that are as bright part, such as the Koreans' taegeuk, which the luma merges.
+    ("grayscale-red", (1000, 0, 0)),
+)
 # Every size in every color, in the order the pack lists each emblem's icons: by size, then by color.
 VARIANTS: tuple[Variant, ...] = tuple(
-    Variant(size = size, color = color, longer_side = longer_side) for size, longer_side in SIZES for color in COLORS
+    Variant(size = size, color = color, gray = gray, longer_side = longer_side)
+    for size, longer_side in SIZES
+    for color, gray in COLORS
 )
 
 
@@ -91,6 +109,33 @@ def fit(image: Image.Image, size: int | None, canvas: int) -> Image.Image:
     return result
 
 
+def grayscale(icon: Image.Image, weights: tuple[int, int, int]) -> Image.Image:
+    """
+    Turn an icon to grayscale, mixing each pixel's red, green and blue by their weights, and keeping its alpha.
+
+    The mix is worked out in integers, rounded half up, rather than by Pillow's conversion with a matrix, which works
+    in floating point: a mix that falls on a half could round one way on one system and the other way on another, and
+    the build's check compares the icons' pixels across systems.
+
+    Args:
+        icon: The icon, with an alpha channel.
+        weights: The weights of red, green and blue, in thousandths, which add up to 1000.
+
+    Returns:
+        The icon in grayscale, still with red, green and blue channels, each the gray, and its alpha.
+    """
+
+    red, green, blue = weights
+    mixed: Image.Image = ImageMath.lambda_eval(
+        lambda bands: (bands["r"] * red + bands["g"] * green + bands["b"] * blue + 500) / 1000,
+        r = icon.getchannel("R"),
+        g = icon.getchannel("G"),
+        b = icon.getchannel("B"),
+    )
+    gray: Image.Image = mixed.convert("L")
+    return Image.merge(mode = "RGBA", bands = (gray, gray, gray, icon.getchannel("A")))
+
+
 def display_name(stem: str, variant: Variant) -> str:
     """
     Name an icon from its emblem's file name and its variant, as the Icon Library shows it.
@@ -100,16 +145,16 @@ def display_name(stem: str, variant: Variant) -> str:
         variant: The icon's variant.
 
     Returns:
-        The icon's name, such as `Britons (big - color)`.
+        The icon's name, such as `Britons (big - color)` or `Britons (big - grayscale warm)`.
     """
 
-    return f"{stem.replace('_', ' ').title()} ({variant.size} - {variant.color})"
+    return f"{stem.replace('_', ' ').title()} ({variant.size} - {variant.color.replace('-', ' ')})"
 
 
 def build_civ_emblems(emblems: Path, pack: Path, variants: tuple[Variant, ...]) -> None:
     """
     Build the pack of the civilizations' emblems: an icon per emblem and variant, listed by civilization,
-    alphabetically, and then by variant, in the order of `variants`.
+    alphabetically, and then by variant, in the order of `variants`. The pack's own icon is in color.
 
     The pack's `icons/` folder is replaced, so an icon whose emblem or variant is gone goes too.
 
@@ -130,6 +175,8 @@ def build_civ_emblems(emblems: Path, pack: Path, variants: tuple[Variant, ...]) 
             path: str = f"{emblem.stem}-{variant.size}-{variant.color}.png"
             with Image.open(emblem) as image:
                 icon: Image.Image = fit(image = image.convert("RGBA"), size = variant.longer_side, canvas = ICON_SIZE)
+            if variant.gray is not None:
+                icon = grayscale(icon = icon, weights = variant.gray)
             icon.save(icons / path)
             name: str = display_name(stem = emblem.stem, variant = variant)
             entries.append({"path": path, "name": name, "tags": list(TAGS)})
