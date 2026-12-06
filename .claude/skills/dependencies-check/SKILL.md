@@ -33,7 +33,7 @@ The packages are the `dev` group of `pyproject.toml`, at exact versions. For eac
 2. **Its wheels:** the candidate's `urls` list its files. It needs a wheel for the pinned Python, `cp315`, or one any Python 3 takes (`py3-none-any`, or an `abi3` wheel of an older Python), for macOS on arm64, Linux on x86_64, where CI runs, and Windows on x86_64. A candidate without them can't be taken, since `no-build` refuses to build one: it's flagged, with the newest version that has them.
 3. **What a candidate changes:** compare `info.requires_dist` of the pinned version with the candidate's, leaving out the extras (`extra == ...`), which aren't installed. A dependency added, removed or swapped for another package is flagged, with how old the new one is (its first version's date). So is a new major version.
 4. **Transitive packages:** `uv tree` shows the packages each one brings, at the versions `uv.lock` pins. They move only through an upgrade's resolution, with `exclude-newer` at the new cutoff, so they're noted, not upgraded on their own.
-5. **A dependency left out:** `pyproject.toml` comments out a dependency that waits on a condition, such as yamllint, which waits for PyYAML's wheels for the pinned Python to be two weeks old. Check whether the condition is met, and when it is, propose bringing it back with its step, as the comment says.
+5. **A dependency left out:** `pyproject.toml` comments out a dependency that waits on a condition, such as wheels for the pinned Python that are two weeks old. Check whether the condition is met, and when it is, propose bringing it back with its step, as the comment says.
 
 ## Python and uv
 

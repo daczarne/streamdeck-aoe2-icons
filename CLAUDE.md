@@ -61,7 +61,7 @@ The images come from `aoe2cm2`, a clone of the Captains Mode drafting tool at `~
 
 ## Supply chain
 
-Supply-chain risk is a hard requirement here. The dependencies are development tools, which ship in no pack: Ruff and ty, from Astral, native binaries with no dependencies, Pillow, which reads the game's images and writes the icons, a native binary too, with the image libraries built in and no dependencies, and pytest, with its few. A new one is flagged and justified, with a narrower alternative offered. Python and uv are pinned to exact versions, and so is every package, with the hashes `uv.lock` records. An upgrade takes the newest version published at least two weeks before it, with `exclude-newer` set to that date, and is its own change: see the "Dependencies" section of `docs/contributing.md`. GitHub Actions are pinned to commit SHAs, and uv's download in CI to its SHA-256.
+Supply-chain risk is a hard requirement here. The dependencies are development tools, which ship in no pack: Ruff and ty, from Astral, native binaries with no dependencies, Pillow, which reads the game's images and writes the icons, a native binary too, with the image libraries built in and no dependencies, pytest, with its few, and yamllint, which lints the YAML, pure Python, with PyYAML, a native binary, and pathspec. A new one is flagged and justified, with a narrower alternative offered. Python and uv are pinned to exact versions, and so is every package, with the hashes `uv.lock` records. An upgrade takes the newest version published at least two weeks before it, with `exclude-newer` set to that date, and is its own change: see the "Dependencies" section of `docs/contributing.md`. GitHub Actions are pinned to commit SHAs, and uv's download in CI to its SHA-256.
 
 ## Testing on the hardware
 
@@ -75,7 +75,7 @@ Supply-chain risk is a hard requirement here. The dependencies are development t
 
 - Create branches with `git switch -c`.
 - Commit messages explain the why and end with the `Co-Authored-By` trailer for Claude. Commit only when asked.
-- `.github/workflows/main.yaml` runs Markdown lint, Ruff, ty, the images check, CSpell, the tests, the packs' check, a build of the packs whose icons must match the committed ones, pixel for pixel, every frame of an animation, for as long, and a packing of every pack whose files must be sound zips, on every pull request and on `main`. On `main`, once every check has passed, its last job drafts a release when the version is new (see `docs/releases.md`). yamllint is out until PyYAML's wheels for Python 3.15 are two weeks old, and comes back with its step. Locally, `/lint` runs the linters and the checks of the images and the packs.
+- `.github/workflows/main.yaml` runs yamllint, Markdown lint, Ruff, ty, the images check, CSpell, the tests, the packs' check, a build of the packs whose icons must match the committed ones, pixel for pixel, every frame of an animation, for as long, and a packing of every pack whose files must be sound zips, on every pull request and on `main`. On `main`, once every check has passed, its last job drafts a release when the version is new (see `docs/releases.md`). Locally, `/lint` runs the linters and the checks of the images and the packs.
 - Write the pull request title and description with the `pr-description` skill.
 - Check the dependencies with the `dependencies-check` skill, which proposes the upgrades and changes nothing. Each upgrade is then its own pull request.
 - Draft issues with the `github-issues` skill, and post them only when asked.

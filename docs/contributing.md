@@ -34,6 +34,7 @@ Commit messages on a branch disappear in the squash. They stay short and accurat
 
 CI runs every check below on each pull request, and on `main`. They run locally from the environment uv installs (see the [README][readme]):
 
+- `uv run yamllint -c .yamllint.yaml .` lints the YAML (see the [YAML style guide][yaml-style]).
 - `uv run ruff check .` lints the Python, its docstrings and its type hints included, and `uv run ty check` checks the types.
 - `uv run python -m aoe2_icons.check` checks the game's images against the record of where each one came from (see [The game's images](#the-games-images)).
 - `uv run python -m aoe2_icons.check_packs` checks every pack: its manifest is complete, at the repository's version, and every icon is listed in `icons.json`, present, at 144 × 144 px, and listed once. `uv run python -m aoe2_icons.build --check` builds the packs into a temporary folder, and fails when the committed ones differ: other icons, another `icons.json`, or other pixels in an icon, so the committed icons are what the code draws (see [The packs](#the-packs)). It compares pixels, not bytes, since Pillow compresses the same pixels into different bytes on Linux, where CI runs, than on macOS. CI runs both checks, and also and packs each one as a release does, checking that its file is a sound zip.
@@ -93,7 +94,7 @@ Every dependency is pinned, and every upgrade is a deliberate change of its own.
 - CI's runners are pinned to an Ubuntu release (`ubuntu-24.04`), not `ubuntu-latest`, which GitHub moves to a new release on its own schedule. A release's image still gets GitHub's updates, but a new release can drop tools and change the default versions of others. Moving to a newer release is an upgrade of its own.
 - The Markdown lint and CSpell that the checks run locally come from the machine, not the lockfile, so they're kept at the versions CI's Actions bundle, or local checks and CI's can disagree.
 
-The repository's dependencies are all development tools, which build and check the packs and ship in none of them: Ruff, which lints the code, ty, which checks its types, Pillow, which reads the game's images and writes the icons, and pytest, which runs its tests. Ruff, ty and Pillow ship as native binaries, one wheel per platform, Pillow's with the image libraries it reads and writes with built in, so their upgrades can't be reviewed from source in the lockfile diff, which still shows which packages changed and where they come from. Pillow only ever reads the images in `images/`, which the images check holds to their hashes. An upgrade of Pillow can change the icons it draws, which the packs' build check finds: the packs are rebuilt in the upgrade, and when their pixels change, they're checked on the Deck. ty is still before its 1.0, and Ruff's preview rules are enabled, so an upgrade of either can change what it reports: run it on the upgrade and look at what changed.
+The repository's dependencies are all development tools, which build and check the packs and ship in none of them: Ruff, which lints the code, ty, which checks its types, Pillow, which reads the game's images and writes the icons, pytest, which runs its tests, and yamllint, which lints the YAML, with PyYAML, which reads it, and pathspec. Ruff, ty, Pillow and PyYAML ship as native binaries, one wheel per platform, Pillow's with the image libraries it reads and writes with built in, so their upgrades can't be reviewed from source in the lockfile diff, which still shows which packages changed and where they come from. Pillow only ever reads the images in `images/`, which the images check holds to their hashes. An upgrade of Pillow can change the icons it draws, which the packs' build check finds: the packs are rebuilt in the upgrade, and when their pixels change, they're checked on the Deck. ty is still before its 1.0, and Ruff's preview rules are enabled, so an upgrade of either can change what it reports: run it on the upgrade and look at what changed.
 
 ## Unused code
 
@@ -110,3 +111,4 @@ Code or configuration that is unused, misleading or contradicts a decision alrea
 [releases]: releases.md
 [security]: ../SECURITY.md
 [style-guides]: code_style_guides/
+[yaml-style]: code_style_guides/yaml.md

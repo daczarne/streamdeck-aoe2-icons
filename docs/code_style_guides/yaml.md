@@ -10,6 +10,4 @@ To run YAMLlint locally use:
 uv run yamllint -c .yamllint.yaml .
 ```
 
-yamllint is out of the development dependencies until PyYAML has wheels for the pinned Python that are two weeks old.
-
 [yamllint]: https://github.com/adrienverge/yamllint

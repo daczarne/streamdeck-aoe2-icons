@@ -12,9 +12,7 @@ dev = [
     "pytest==9.2.0",
     "ruff==0.17.5",
     "ty==0.0.104",
-    # yamllint needs PyYAML, whose first wheels for Python 3.15 (6.0.4) were published on 2026-11-20. It comes back
-    # once they're two weeks old, with its step in .github/workflows/main.yaml.
-    # "yamllint==1.38.0",
+    "yamllint==1.38.0",
 ]
 
 
@@ -25,7 +23,7 @@ package = false
 # Every package installs from a wheel: none runs its build, which is code, to install.
 no-build = true
 # The cutoff of the last upgrade: the lockfile takes nothing published after it (see docs/contributing.md).
-exclude-newer = "2026-11-17T00:00:00Z"
+exclude-newer = "2026-11-22T00:00:00Z"
 
 
 [tool.ruff]
