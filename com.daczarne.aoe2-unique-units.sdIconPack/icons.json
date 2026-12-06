@@ -1,0 +1,2482 @@
+[
+  {
+    "path": "achaemenids-left-big.gif",
+    "name": "Achaemenids (left - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "achaemenids-left-small.gif",
+    "name": "Achaemenids (left - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "achaemenids-right-big.gif",
+    "name": "Achaemenids (right - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "achaemenids-right-small.gif",
+    "name": "Achaemenids (right - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "armenians-left-big.gif",
+    "name": "Armenians (left - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "armenians-left-small.gif",
+    "name": "Armenians (left - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "armenians-right-big.gif",
+    "name": "Armenians (right - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "armenians-right-small.gif",
+    "name": "Armenians (right - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "athenians-left-big.gif",
+    "name": "Athenians (left - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "athenians-left-small.gif",
+    "name": "Athenians (left - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "athenians-right-big.gif",
+    "name": "Athenians (right - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "athenians-right-small.gif",
+    "name": "Athenians (right - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "aztecs-left-big.gif",
+    "name": "Aztecs (left - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "aztecs-left-small.gif",
+    "name": "Aztecs (left - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "aztecs-right-big.gif",
+    "name": "Aztecs (right - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "aztecs-right-small.gif",
+    "name": "Aztecs (right - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "bengalis-left-big.gif",
+    "name": "Bengalis (left - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "bengalis-left-small.gif",
+    "name": "Bengalis (left - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "bengalis-right-big.gif",
+    "name": "Bengalis (right - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "bengalis-right-small.gif",
+    "name": "Bengalis (right - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "berbers-left-big.gif",
+    "name": "Berbers (left - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "berbers-left-small.gif",
+    "name": "Berbers (left - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "berbers-right-big.gif",
+    "name": "Berbers (right - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "berbers-right-small.gif",
+    "name": "Berbers (right - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "bohemians-left-big.gif",
+    "name": "Bohemians (left - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "bohemians-left-small.gif",
+    "name": "Bohemians (left - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "bohemians-right-big.gif",
+    "name": "Bohemians (right - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "bohemians-right-small.gif",
+    "name": "Bohemians (right - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "britons-left-big.gif",
+    "name": "Britons (left - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "britons-left-small.gif",
+    "name": "Britons (left - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "britons-right-big.gif",
+    "name": "Britons (right - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "britons-right-small.gif",
+    "name": "Britons (right - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "bulgarians-left-big.gif",
+    "name": "Bulgarians (left - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "bulgarians-left-small.gif",
+    "name": "Bulgarians (left - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "bulgarians-right-big.gif",
+    "name": "Bulgarians (right - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "bulgarians-right-small.gif",
+    "name": "Bulgarians (right - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "burgundians-left-big.gif",
+    "name": "Burgundians (left - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "burgundians-left-small.gif",
+    "name": "Burgundians (left - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "burgundians-right-big.gif",
+    "name": "Burgundians (right - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "burgundians-right-small.gif",
+    "name": "Burgundians (right - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "burmese-left-big.gif",
+    "name": "Burmese (left - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "burmese-left-small.gif",
+    "name": "Burmese (left - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "burmese-right-big.gif",
+    "name": "Burmese (right - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "burmese-right-small.gif",
+    "name": "Burmese (right - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "byzantines-left-big.gif",
+    "name": "Byzantines (left - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "byzantines-left-small.gif",
+    "name": "Byzantines (left - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "byzantines-right-big.gif",
+    "name": "Byzantines (right - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "byzantines-right-small.gif",
+    "name": "Byzantines (right - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "celts-left-big.gif",
+    "name": "Celts (left - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "celts-left-small.gif",
+    "name": "Celts (left - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "celts-right-big.gif",
+    "name": "Celts (right - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "celts-right-small.gif",
+    "name": "Celts (right - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "chinese-left-big.gif",
+    "name": "Chinese (left - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "chinese-left-small.gif",
+    "name": "Chinese (left - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "chinese-right-big.gif",
+    "name": "Chinese (right - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "chinese-right-small.gif",
+    "name": "Chinese (right - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "cumans-left-big.gif",
+    "name": "Cumans (left - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "cumans-left-small.gif",
+    "name": "Cumans (left - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "cumans-right-big.gif",
+    "name": "Cumans (right - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "cumans-right-small.gif",
+    "name": "Cumans (right - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "danes-left-big.gif",
+    "name": "Danes (left - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "danes-left-small.gif",
+    "name": "Danes (left - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "danes-right-big.gif",
+    "name": "Danes (right - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "danes-right-small.gif",
+    "name": "Danes (right - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "dravidians-left-big.gif",
+    "name": "Dravidians (left - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "dravidians-left-small.gif",
+    "name": "Dravidians (left - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "dravidians-right-big.gif",
+    "name": "Dravidians (right - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "dravidians-right-small.gif",
+    "name": "Dravidians (right - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "ethiopians-left-big.gif",
+    "name": "Ethiopians (left - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "ethiopians-left-small.gif",
+    "name": "Ethiopians (left - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "ethiopians-right-big.gif",
+    "name": "Ethiopians (right - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "ethiopians-right-small.gif",
+    "name": "Ethiopians (right - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "franks-left-big.gif",
+    "name": "Franks (left - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "franks-left-small.gif",
+    "name": "Franks (left - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "franks-right-big.gif",
+    "name": "Franks (right - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "franks-right-small.gif",
+    "name": "Franks (right - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "georgians-left-big.gif",
+    "name": "Georgians (left - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "georgians-left-small.gif",
+    "name": "Georgians (left - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "georgians-right-big.gif",
+    "name": "Georgians (right - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "georgians-right-small.gif",
+    "name": "Georgians (right - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "goths-left-big.gif",
+    "name": "Goths (left - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "goths-left-small.gif",
+    "name": "Goths (left - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "goths-right-big.gif",
+    "name": "Goths (right - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "goths-right-small.gif",
+    "name": "Goths (right - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "gurjaras-left-big.gif",
+    "name": "Gurjaras (left - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "gurjaras-left-small.gif",
+    "name": "Gurjaras (left - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "gurjaras-right-big.gif",
+    "name": "Gurjaras (right - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "gurjaras-right-small.gif",
+    "name": "Gurjaras (right - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "hindustanis-left-big.gif",
+    "name": "Hindustanis (left - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "hindustanis-left-small.gif",
+    "name": "Hindustanis (left - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "hindustanis-right-big.gif",
+    "name": "Hindustanis (right - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "hindustanis-right-small.gif",
+    "name": "Hindustanis (right - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "huns-left-big.gif",
+    "name": "Huns (left - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "huns-left-small.gif",
+    "name": "Huns (left - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "huns-right-big.gif",
+    "name": "Huns (right - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "huns-right-small.gif",
+    "name": "Huns (right - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "incas-left-big.gif",
+    "name": "Incas (left - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "incas-left-small.gif",
+    "name": "Incas (left - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "incas-right-big.gif",
+    "name": "Incas (right - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "incas-right-small.gif",
+    "name": "Incas (right - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "italians-left-big.gif",
+    "name": "Italians (left - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "italians-left-small.gif",
+    "name": "Italians (left - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "italians-right-big.gif",
+    "name": "Italians (right - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "italians-right-small.gif",
+    "name": "Italians (right - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "japanese-left-big.gif",
+    "name": "Japanese (left - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "japanese-left-small.gif",
+    "name": "Japanese (left - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "japanese-right-big.gif",
+    "name": "Japanese (right - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "japanese-right-small.gif",
+    "name": "Japanese (right - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "jurchens-left-big.gif",
+    "name": "Jurchens (left - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "jurchens-left-small.gif",
+    "name": "Jurchens (left - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "jurchens-right-big.gif",
+    "name": "Jurchens (right - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "jurchens-right-small.gif",
+    "name": "Jurchens (right - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "khitans-left-big.gif",
+    "name": "Khitans (left - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "khitans-left-small.gif",
+    "name": "Khitans (left - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "khitans-right-big.gif",
+    "name": "Khitans (right - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "khitans-right-small.gif",
+    "name": "Khitans (right - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "khmer-left-big.gif",
+    "name": "Khmer (left - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "khmer-left-small.gif",
+    "name": "Khmer (left - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "khmer-right-big.gif",
+    "name": "Khmer (right - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "khmer-right-small.gif",
+    "name": "Khmer (right - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "koreans-left-big.gif",
+    "name": "Koreans (left - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "koreans-left-small.gif",
+    "name": "Koreans (left - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "koreans-right-big.gif",
+    "name": "Koreans (right - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "koreans-right-small.gif",
+    "name": "Koreans (right - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "lithuanians-left-big.gif",
+    "name": "Lithuanians (left - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "lithuanians-left-small.gif",
+    "name": "Lithuanians (left - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "lithuanians-right-big.gif",
+    "name": "Lithuanians (right - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "lithuanians-right-small.gif",
+    "name": "Lithuanians (right - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "macedonians-left-big.gif",
+    "name": "Macedonians (left - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "macedonians-left-small.gif",
+    "name": "Macedonians (left - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "macedonians-right-big.gif",
+    "name": "Macedonians (right - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "macedonians-right-small.gif",
+    "name": "Macedonians (right - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "magyars-left-big.gif",
+    "name": "Magyars (left - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "magyars-left-small.gif",
+    "name": "Magyars (left - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "magyars-right-big.gif",
+    "name": "Magyars (right - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "magyars-right-small.gif",
+    "name": "Magyars (right - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "malay-left-big.gif",
+    "name": "Malay (left - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "malay-left-small.gif",
+    "name": "Malay (left - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "malay-right-big.gif",
+    "name": "Malay (right - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "malay-right-small.gif",
+    "name": "Malay (right - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "malians-left-big.gif",
+    "name": "Malians (left - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "malians-left-small.gif",
+    "name": "Malians (left - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "malians-right-big.gif",
+    "name": "Malians (right - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "malians-right-small.gif",
+    "name": "Malians (right - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "mapuche-left-big.gif",
+    "name": "Mapuche (left - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "mapuche-left-small.gif",
+    "name": "Mapuche (left - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "mapuche-right-big.gif",
+    "name": "Mapuche (right - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "mapuche-right-small.gif",
+    "name": "Mapuche (right - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "mayans-left-big.gif",
+    "name": "Mayans (left - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "mayans-left-small.gif",
+    "name": "Mayans (left - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "mayans-right-big.gif",
+    "name": "Mayans (right - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "mayans-right-small.gif",
+    "name": "Mayans (right - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "mongols-left-big.gif",
+    "name": "Mongols (left - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "mongols-left-small.gif",
+    "name": "Mongols (left - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "mongols-right-big.gif",
+    "name": "Mongols (right - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "mongols-right-small.gif",
+    "name": "Mongols (right - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "muisca-left-big.gif",
+    "name": "Muisca (left - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "muisca-left-small.gif",
+    "name": "Muisca (left - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "muisca-right-big.gif",
+    "name": "Muisca (right - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "muisca-right-small.gif",
+    "name": "Muisca (right - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "persians-left-big.gif",
+    "name": "Persians (left - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "persians-left-small.gif",
+    "name": "Persians (left - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "persians-right-big.gif",
+    "name": "Persians (right - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "persians-right-small.gif",
+    "name": "Persians (right - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "poles-left-big.gif",
+    "name": "Poles (left - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "poles-left-small.gif",
+    "name": "Poles (left - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "poles-right-big.gif",
+    "name": "Poles (right - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "poles-right-small.gif",
+    "name": "Poles (right - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "portuguese-left-big.gif",
+    "name": "Portuguese (left - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "portuguese-left-small.gif",
+    "name": "Portuguese (left - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "portuguese-right-big.gif",
+    "name": "Portuguese (right - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "portuguese-right-small.gif",
+    "name": "Portuguese (right - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "puru-left-big.gif",
+    "name": "Puru (left - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "puru-left-small.gif",
+    "name": "Puru (left - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "puru-right-big.gif",
+    "name": "Puru (right - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "puru-right-small.gif",
+    "name": "Puru (right - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "romans-left-big.gif",
+    "name": "Romans (left - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "romans-left-small.gif",
+    "name": "Romans (left - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "romans-right-big.gif",
+    "name": "Romans (right - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "romans-right-small.gif",
+    "name": "Romans (right - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "saracens-left-big.gif",
+    "name": "Saracens (left - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "saracens-left-small.gif",
+    "name": "Saracens (left - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "saracens-right-big.gif",
+    "name": "Saracens (right - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "saracens-right-small.gif",
+    "name": "Saracens (right - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "saxons-left-big.gif",
+    "name": "Saxons (left - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "saxons-left-small.gif",
+    "name": "Saxons (left - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "saxons-right-big.gif",
+    "name": "Saxons (right - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "saxons-right-small.gif",
+    "name": "Saxons (right - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "shu-left-big.gif",
+    "name": "Shu (left - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "shu-left-small.gif",
+    "name": "Shu (left - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "shu-right-big.gif",
+    "name": "Shu (right - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "shu-right-small.gif",
+    "name": "Shu (right - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "sicilians-left-big.gif",
+    "name": "Sicilians (left - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "sicilians-left-small.gif",
+    "name": "Sicilians (left - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "sicilians-right-big.gif",
+    "name": "Sicilians (right - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "sicilians-right-small.gif",
+    "name": "Sicilians (right - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "slavs-left-big.gif",
+    "name": "Slavs (left - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "slavs-left-small.gif",
+    "name": "Slavs (left - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "slavs-right-big.gif",
+    "name": "Slavs (right - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "slavs-right-small.gif",
+    "name": "Slavs (right - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "spanish-left-big.gif",
+    "name": "Spanish (left - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "spanish-left-small.gif",
+    "name": "Spanish (left - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "spanish-right-big.gif",
+    "name": "Spanish (right - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "spanish-right-small.gif",
+    "name": "Spanish (right - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "spartans-left-big.gif",
+    "name": "Spartans (left - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "spartans-left-small.gif",
+    "name": "Spartans (left - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "spartans-right-big.gif",
+    "name": "Spartans (right - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "spartans-right-small.gif",
+    "name": "Spartans (right - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "tatars-left-big.gif",
+    "name": "Tatars (left - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "tatars-left-small.gif",
+    "name": "Tatars (left - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "tatars-right-big.gif",
+    "name": "Tatars (right - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "tatars-right-small.gif",
+    "name": "Tatars (right - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "teutons-left-big.gif",
+    "name": "Teutons (left - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "teutons-left-small.gif",
+    "name": "Teutons (left - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "teutons-right-big.gif",
+    "name": "Teutons (right - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "teutons-right-small.gif",
+    "name": "Teutons (right - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "thracians-left-big.gif",
+    "name": "Thracians (left - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "thracians-left-small.gif",
+    "name": "Thracians (left - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "thracians-right-big.gif",
+    "name": "Thracians (right - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "thracians-right-small.gif",
+    "name": "Thracians (right - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "tupi-left-big.gif",
+    "name": "Tupi (left - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "tupi-left-small.gif",
+    "name": "Tupi (left - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "tupi-right-big.gif",
+    "name": "Tupi (right - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "tupi-right-small.gif",
+    "name": "Tupi (right - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "turks-left-big.gif",
+    "name": "Turks (left - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "turks-left-small.gif",
+    "name": "Turks (left - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "turks-right-big.gif",
+    "name": "Turks (right - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "turks-right-small.gif",
+    "name": "Turks (right - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "varangians-left-big.gif",
+    "name": "Varangians (left - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "varangians-left-small.gif",
+    "name": "Varangians (left - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "varangians-right-big.gif",
+    "name": "Varangians (right - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "varangians-right-small.gif",
+    "name": "Varangians (right - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "vietnamese-left-big.gif",
+    "name": "Vietnamese (left - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "vietnamese-left-small.gif",
+    "name": "Vietnamese (left - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "vietnamese-right-big.gif",
+    "name": "Vietnamese (right - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "vietnamese-right-small.gif",
+    "name": "Vietnamese (right - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "vikings-left-big.gif",
+    "name": "Vikings (left - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "vikings-left-small.gif",
+    "name": "Vikings (left - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "vikings-right-big.gif",
+    "name": "Vikings (right - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "vikings-right-small.gif",
+    "name": "Vikings (right - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "wei-left-big.gif",
+    "name": "Wei (left - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "wei-left-small.gif",
+    "name": "Wei (left - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "wei-right-big.gif",
+    "name": "Wei (right - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "wei-right-small.gif",
+    "name": "Wei (right - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "wu-left-big.gif",
+    "name": "Wu (left - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "wu-left-small.gif",
+    "name": "Wu (left - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "wu-right-big.gif",
+    "name": "Wu (right - big)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  },
+  {
+    "path": "wu-right-small.gif",
+    "name": "Wu (right - small)",
+    "tags": [
+      "aoe2",
+      "civilization",
+      "unit",
+      "animated"
+    ]
+  }
+]

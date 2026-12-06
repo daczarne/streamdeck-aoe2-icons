@@ -248,6 +248,502 @@
     "civ-emblems/wu.png": {
       "source": "public/images/civemblems/wu.png",
       "sha256": "652be19a85c15e1d8bf0940f375b01edfdca606c837ecaa8119eec7e3122923b"
+    },
+    "units-animated/achaemenids-left.apng": {
+      "source": "public/images/units-animated/achaemenids-left.apng",
+      "sha256": "4c1291bc7f9b4fc48687bc12da184f853a5a59fdd18f2ba596f6131e8cbd9d51"
+    },
+    "units-animated/achaemenids-right.apng": {
+      "source": "public/images/units-animated/achaemenids-right.apng",
+      "sha256": "9f135353290890d3a7c61254a40a0ee0b3a6f713842cc7851d6e46677e62b958"
+    },
+    "units-animated/armenians-left.apng": {
+      "source": "public/images/units-animated/armenians-left.apng",
+      "sha256": "8e435666a868b4d79744d8474a22d1f63c796cfd4c2cfd38a1c05b6091ce621c"
+    },
+    "units-animated/armenians-right.apng": {
+      "source": "public/images/units-animated/armenians-right.apng",
+      "sha256": "18ad96ecdb4f2948312e34cc0fa562478438d284ed4eeb124f7862f66f47690d"
+    },
+    "units-animated/athenians-left.apng": {
+      "source": "public/images/units-animated/athenians-left.apng",
+      "sha256": "ebedd609e9fd6bc0a95328b06def4c0aba24fc3638a0bf33bdc97cbe508bc454"
+    },
+    "units-animated/athenians-right.apng": {
+      "source": "public/images/units-animated/athenians-right.apng",
+      "sha256": "fd1a3d83e625c290b955b78f66b80d238677a0dbb3f983bc7473d4a2a487746d"
+    },
+    "units-animated/aztecs-left.apng": {
+      "source": "public/images/units-animated/aztecs-left.apng",
+      "sha256": "da115d8af53af323daecd8dad7306ebf56116dc767325fe0b6189d42ff26e975"
+    },
+    "units-animated/aztecs-right.apng": {
+      "source": "public/images/units-animated/aztecs-right.apng",
+      "sha256": "5c76287f2435294a2309c432e3e1b3fed677e466431afe26f0506d4d8eb392bf"
+    },
+    "units-animated/bengalis-left.apng": {
+      "source": "public/images/units-animated/bengalis-left.apng",
+      "sha256": "581e725cffe9f32e56b079ce3675a9655624c80d59d875478a3113f4fe1dbec5"
+    },
+    "units-animated/bengalis-right.apng": {
+      "source": "public/images/units-animated/bengalis-right.apng",
+      "sha256": "8c62d22d42f54151411c3a47e256d5c1c5688fe785cb2b07d9f45d7125b0ab5a"
+    },
+    "units-animated/berbers-left.apng": {
+      "source": "public/images/units-animated/berbers-left.apng",
+      "sha256": "22b124cab246e980fbd457e53423c206f8aa9623e7b54b46a372d3d4e9ae8145"
+    },
+    "units-animated/berbers-right.apng": {
+      "source": "public/images/units-animated/berbers-right.apng",
+      "sha256": "2c1d447c9102bed567cbda0784a9e1f3039cf52370adafd37550a1a4377b4dd1"
+    },
+    "units-animated/bohemians-left.apng": {
+      "source": "public/images/units-animated/bohemians-left.apng",
+      "sha256": "8c8ec0eb9e32e13589e8f6ad3c7bd8a7096ea4c216895dadbf757549da5c9453"
+    },
+    "units-animated/bohemians-right.apng": {
+      "source": "public/images/units-animated/bohemians-right.apng",
+      "sha256": "b2ab1b0cab5840414f454fcbd4b7a9a50ef7e37b6b04d688513c21236699f452"
+    },
+    "units-animated/britons-left.apng": {
+      "source": "public/images/units-animated/britons-left.apng",
+      "sha256": "38b942977c0091e499fcca81546c4719eaa886a65bd58911a55ce224c5d5376d"
+    },
+    "units-animated/britons-right.apng": {
+      "source": "public/images/units-animated/britons-right.apng",
+      "sha256": "d4aca440eeb365c5a49fa6375e1c6f02852d0fb3d88b44778abb41580ba7207c"
+    },
+    "units-animated/bulgarians-left.apng": {
+      "source": "public/images/units-animated/bulgarians-left.apng",
+      "sha256": "daa41833e04fe366872bc663d7ae6f181316810670340ee8591ad9a6b5b6189b"
+    },
+    "units-animated/bulgarians-right.apng": {
+      "source": "public/images/units-animated/bulgarians-right.apng",
+      "sha256": "a8366b2c7e4dd4e92f33a3cafd85c13777f7d2f72ace880f1cf7fe8a0524dba2"
+    },
+    "units-animated/burgundians-left.apng": {
+      "source": "public/images/units-animated/burgundians-left.apng",
+      "sha256": "43e7b8c54aaf74b14d94a50b6f315140d694f4fe66a3d87044c30747ea0d419c"
+    },
+    "units-animated/burgundians-right.apng": {
+      "source": "public/images/units-animated/burgundians-right.apng",
+      "sha256": "e3129e16314d62f12d07d03b18d6e975dd0e454f9b1dd8b87c15ce2b53230c78"
+    },
+    "units-animated/burmese-left.apng": {
+      "source": "public/images/units-animated/burmese-left.apng",
+      "sha256": "94d12cea7a1c418d90d5181411506ae3db6b13536c0592acb73a18067eb6eb02"
+    },
+    "units-animated/burmese-right.apng": {
+      "source": "public/images/units-animated/burmese-right.apng",
+      "sha256": "42ac08a2b6f08fbfc74f3b4e0add8c879e9e9ec29ac06223adc4ec3c107df820"
+    },
+    "units-animated/byzantines-left.apng": {
+      "source": "public/images/units-animated/byzantines-left.apng",
+      "sha256": "f3f77b3dba4fdced55ea38a56aebbd1c2679272b659ff4b3d503ea25112a487a"
+    },
+    "units-animated/byzantines-right.apng": {
+      "source": "public/images/units-animated/byzantines-right.apng",
+      "sha256": "96af8d6ce3a2c4bcc3d11f8ee407d8ac624b40b1c982614f59e8364771ee22b2"
+    },
+    "units-animated/celts-left.apng": {
+      "source": "public/images/units-animated/celts-left.apng",
+      "sha256": "d3cd833df00058c6c905b0fadaa2df978260f437cef3083a62cb8fac59c5e91c"
+    },
+    "units-animated/celts-right.apng": {
+      "source": "public/images/units-animated/celts-right.apng",
+      "sha256": "7294f090df302b7b419c1a62a2b6c6e06f4d461839105fa88101f9cd86eb899a"
+    },
+    "units-animated/chinese-left.apng": {
+      "source": "public/images/units-animated/chinese-left.apng",
+      "sha256": "13b2f173b5876bffe84dae4a172616c4c7fcec6361480e4a147a37eca69464b2"
+    },
+    "units-animated/chinese-right.apng": {
+      "source": "public/images/units-animated/chinese-right.apng",
+      "sha256": "4c1f1f2c328b5a2d3cdd388cd78132730009d920891db044cbb062a3100ffb69"
+    },
+    "units-animated/cumans-left.apng": {
+      "source": "public/images/units-animated/cumans-left.apng",
+      "sha256": "354e9d2d8c63a018fb665a95ee521028aa6364023f2f0ad884097482cfd0ea57"
+    },
+    "units-animated/cumans-right.apng": {
+      "source": "public/images/units-animated/cumans-right.apng",
+      "sha256": "36fb9cef40821da02722c4bc9cfe174ee21909f786d612c0f285cd2d25b1eb4b"
+    },
+    "units-animated/danes-left.apng": {
+      "source": "public/images/units-animated/danes-left.apng",
+      "sha256": "1c0246de8cf7473a5b38e03f9a4818d709c3fac9ea086ee082d93e39acb400d3"
+    },
+    "units-animated/danes-right.apng": {
+      "source": "public/images/units-animated/danes-right.apng",
+      "sha256": "753abae357f418b934d03dc1a254c40e05058474c9cf1778ad1095ce7e5c7b7e"
+    },
+    "units-animated/dravidians-left.apng": {
+      "source": "public/images/units-animated/dravidians-left.apng",
+      "sha256": "3786e533ffa7111fc22cfa4b77c4be0cc80011a4297f73eea29d5ad5aa1d6148"
+    },
+    "units-animated/dravidians-right.apng": {
+      "source": "public/images/units-animated/dravidians-right.apng",
+      "sha256": "14936deea1e2d9eecc86081a6afff764f3a22b643d97c5b888f57a3d683d6e21"
+    },
+    "units-animated/ethiopians-left.apng": {
+      "source": "public/images/units-animated/ethiopians-left.apng",
+      "sha256": "08ed997df556d00a121a21573ac8e7478c5fe128c7f60fb9e85c5a31f4c3afe5"
+    },
+    "units-animated/ethiopians-right.apng": {
+      "source": "public/images/units-animated/ethiopians-right.apng",
+      "sha256": "0163434cad1142e3090a9331b7e04e3b6cf512cf2df83a3b91414f742cf6fd6a"
+    },
+    "units-animated/franks-left.apng": {
+      "source": "public/images/units-animated/franks-left.apng",
+      "sha256": "0389eba501e690973bcb1943e45271cc81d2d67fea1515401b10ee09f1746c3c"
+    },
+    "units-animated/franks-right.apng": {
+      "source": "public/images/units-animated/franks-right.apng",
+      "sha256": "c7cba13c3d8c59f5b4cfbd947d3789b510801b4e1b1d338e905b730294d3f08f"
+    },
+    "units-animated/georgians-left.apng": {
+      "source": "public/images/units-animated/georgians-left.apng",
+      "sha256": "11d037b3418097341ed716afdde7ebb219ac890a1b728450f9ab43ef08320c0b"
+    },
+    "units-animated/georgians-right.apng": {
+      "source": "public/images/units-animated/georgians-right.apng",
+      "sha256": "0debddb24404d9a429f681fbd1e057d41d3b9e487b4b7e664b6248d846db9899"
+    },
+    "units-animated/goths-left.apng": {
+      "source": "public/images/units-animated/goths-left.apng",
+      "sha256": "2d7ac3e48a1480a5458396f835b1ddcc75ca188954d0802298749546eace7381"
+    },
+    "units-animated/goths-right.apng": {
+      "source": "public/images/units-animated/goths-right.apng",
+      "sha256": "a15295555b39df9ad40f85e0d7cd6db21c29a7c9b08fc685434d21fa61de0d4c"
+    },
+    "units-animated/gurjaras-left.apng": {
+      "source": "public/images/units-animated/gurjaras-left.apng",
+      "sha256": "c4f48d973d0ef6e2a9bb449e99d7ab645dea49143abc498b59ebcf8d09b106d2"
+    },
+    "units-animated/gurjaras-right.apng": {
+      "source": "public/images/units-animated/gurjaras-right.apng",
+      "sha256": "aebdc7e7f57020d925f84176dd821ef4a3c7d43218feb8bc7d7262ae4fc4f046"
+    },
+    "units-animated/hindustanis-left.apng": {
+      "source": "public/images/units-animated/hindustanis-left.apng",
+      "sha256": "05ac87c5bf460bb73d42f9d50f38ad30d071aa5d4457a2e3c9fa7be966ea11aa"
+    },
+    "units-animated/hindustanis-right.apng": {
+      "source": "public/images/units-animated/hindustanis-right.apng",
+      "sha256": "f18068927ccd0aed0e970387fd89255171171ccf3f6c3115042dacc8f360b348"
+    },
+    "units-animated/huns-left.apng": {
+      "source": "public/images/units-animated/huns-left.apng",
+      "sha256": "c420fb3007f7677bd22afb007330740da1607a50882b5bcdaef008f063ce53ec"
+    },
+    "units-animated/huns-right.apng": {
+      "source": "public/images/units-animated/huns-right.apng",
+      "sha256": "e78d79058bb7bd8796cd8e81812718c36bb6a4cb58abdf350d09ddceb9cd4390"
+    },
+    "units-animated/incas-left.apng": {
+      "source": "public/images/units-animated/incas-left.apng",
+      "sha256": "22b9f8608ab8cb42ef027064521ab1890ebb46449fa1cc526593d5eea74655da"
+    },
+    "units-animated/incas-right.apng": {
+      "source": "public/images/units-animated/incas-right.apng",
+      "sha256": "582c167854fb6626088464eb4378c0363384658cac637da02ccea7083768fe26"
+    },
+    "units-animated/italians-left.apng": {
+      "source": "public/images/units-animated/italians-left.apng",
+      "sha256": "5c31ccb0127dec50af8f2f24177957ef42f02721adb2d9ed93aa5e5474c0db8e"
+    },
+    "units-animated/italians-right.apng": {
+      "source": "public/images/units-animated/italians-right.apng",
+      "sha256": "f6f5dc719139ffa6d78116ae062bb84b0cfe26f29e2500325eef3c930b1e0e41"
+    },
+    "units-animated/japanese-left.apng": {
+      "source": "public/images/units-animated/japanese-left.apng",
+      "sha256": "816dcc81e47c15eadf96a369bf4514d1133713cf751abfa35982a8a2e648d557"
+    },
+    "units-animated/japanese-right.apng": {
+      "source": "public/images/units-animated/japanese-right.apng",
+      "sha256": "b7aaa5da98f966e09ba23fecce5915b0dacaa1a218e0cd7d11d536e7732d2bba"
+    },
+    "units-animated/jurchens-left.apng": {
+      "source": "public/images/units-animated/jurchens-left.apng",
+      "sha256": "b512b222491712042876f835b45203c22e118d7acc96c3e67cab0bdd52a97e88"
+    },
+    "units-animated/jurchens-right.apng": {
+      "source": "public/images/units-animated/jurchens-right.apng",
+      "sha256": "488fc66e4541dda45ebc3c192e35ff7fd37e3b030a3abf82548ed1268fee8157"
+    },
+    "units-animated/khitans-left.apng": {
+      "source": "public/images/units-animated/khitans-left.apng",
+      "sha256": "67fdb5701c63088cd3354aeaaa1d8f9d97183900d0c6c6ba57ee5f1ccb30afa4"
+    },
+    "units-animated/khitans-right.apng": {
+      "source": "public/images/units-animated/khitans-right.apng",
+      "sha256": "1f80fcc18b42819cd922db929bb9c7c0b69537a95579065cb879e5bc3685d47f"
+    },
+    "units-animated/khmer-left.apng": {
+      "source": "public/images/units-animated/khmer-left.apng",
+      "sha256": "95e5daa1507b04db1c182735bd450d20c0c33bb86dd50d05adae1d5d510ed9df"
+    },
+    "units-animated/khmer-right.apng": {
+      "source": "public/images/units-animated/khmer-right.apng",
+      "sha256": "810dcf36e09ec52df742a4afa108114d24dd98bb63114c03164e1383262e6397"
+    },
+    "units-animated/koreans-left.apng": {
+      "source": "public/images/units-animated/koreans-left.apng",
+      "sha256": "6f9adff36d5bf05d7c3f37e65657a15755980e4f19754e58cfd5dec88199bf8f"
+    },
+    "units-animated/koreans-right.apng": {
+      "source": "public/images/units-animated/koreans-right.apng",
+      "sha256": "799a3c7e851506dff653306690b900e872f49f83919013b0ea1cdb09fed636ee"
+    },
+    "units-animated/lithuanians-left.apng": {
+      "source": "public/images/units-animated/lithuanians-left.apng",
+      "sha256": "31ce0e51fa1a59d0cf3bd6340f087458397be9c2a4bfaf99dd357883fc262643"
+    },
+    "units-animated/lithuanians-right.apng": {
+      "source": "public/images/units-animated/lithuanians-right.apng",
+      "sha256": "769428eaed4da9862b86fa7570427fc1dfb3fbf0cf250e8589176007243d7b16"
+    },
+    "units-animated/macedonians-left.apng": {
+      "source": "public/images/units-animated/macedonians-left.apng",
+      "sha256": "8e97a1838375a9283f70f8d9a95028e92533fae60cc16b9e880c93e3aacb9900"
+    },
+    "units-animated/macedonians-right.apng": {
+      "source": "public/images/units-animated/macedonians-right.apng",
+      "sha256": "43a778f6545c5fb7cf3eb25d33df146edaa4f68012987a41f118f78814400722"
+    },
+    "units-animated/magyars-left.apng": {
+      "source": "public/images/units-animated/magyars-left.apng",
+      "sha256": "24fdcfd3492e75af868a5680ff599e90065e0fecaf977471074d58e431520948"
+    },
+    "units-animated/magyars-right.apng": {
+      "source": "public/images/units-animated/magyars-right.apng",
+      "sha256": "592acbf8777f89f38ea40169e933ac501e2f1ecfa79ed20f69d287fd81bfd3b8"
+    },
+    "units-animated/malay-left.apng": {
+      "source": "public/images/units-animated/malay-left.apng",
+      "sha256": "8dd98f6da7df226feda5a12212e995abb8a929063c305ea333346d6db090fc07"
+    },
+    "units-animated/malay-right.apng": {
+      "source": "public/images/units-animated/malay-right.apng",
+      "sha256": "97c04390e89648c135d70d3989a3904694191f996f86191cd655a43769a64cd9"
+    },
+    "units-animated/malians-left.apng": {
+      "source": "public/images/units-animated/malians-left.apng",
+      "sha256": "96339aacceeb03a4bbd08358b95133a61155de2ce2cbda9b41074832ef0dbbaf"
+    },
+    "units-animated/malians-right.apng": {
+      "source": "public/images/units-animated/malians-right.apng",
+      "sha256": "fe67afccf281bf782a44e774b5a6339c1f444aa2a4a2c555daa19d519a3afe58"
+    },
+    "units-animated/mapuche-left.apng": {
+      "source": "public/images/units-animated/mapuche-left.apng",
+      "sha256": "eac9b4bcffa58e5a4504f3f41ffd5e3f8f2ddbd66aa56fc025e037474d991aab"
+    },
+    "units-animated/mapuche-right.apng": {
+      "source": "public/images/units-animated/mapuche-right.apng",
+      "sha256": "7e8c18a87749a33e67d6a40d10c24b72ba18be2a9594ddac2411c612738ace2f"
+    },
+    "units-animated/mayans-left.apng": {
+      "source": "public/images/units-animated/mayans-left.apng",
+      "sha256": "68c5a4f9c9cc1b66dd59e1f4821833d234464cba24f46aabaada48023f7a5a8b"
+    },
+    "units-animated/mayans-right.apng": {
+      "source": "public/images/units-animated/mayans-right.apng",
+      "sha256": "0edf3f4670ba2cae18b8814ebe40b16a891648892abbcd7dbd4618cf7caaa514"
+    },
+    "units-animated/mongols-left.apng": {
+      "source": "public/images/units-animated/mongols-left.apng",
+      "sha256": "59ae46401a16ceda562f874750e71d7ea842fa27a53a6e992a8b0271320c948d"
+    },
+    "units-animated/mongols-right.apng": {
+      "source": "public/images/units-animated/mongols-right.apng",
+      "sha256": "0f66279eb6b8734c00bf6939d22ec901eaa0629bb0acbcf7f2d35995aa81e76e"
+    },
+    "units-animated/muisca-left.apng": {
+      "source": "public/images/units-animated/muisca-left.apng",
+      "sha256": "ddbe713465da86a509cede192082e73923178e3a337409644d3dd113f5a65278"
+    },
+    "units-animated/muisca-right.apng": {
+      "source": "public/images/units-animated/muisca-right.apng",
+      "sha256": "d7709aac2c8b3a8244210926ceb3a51c1ab8241878758524a46f897b68b233af"
+    },
+    "units-animated/persians-left.apng": {
+      "source": "public/images/units-animated/persians-left.apng",
+      "sha256": "08889f943020bc712128da91228454887f1cccbdb8e4478b00d197af144aff90"
+    },
+    "units-animated/persians-right.apng": {
+      "source": "public/images/units-animated/persians-right.apng",
+      "sha256": "649557b367d41bcb00860da9916a7d6537ffa012f3fe8b642e32b7c74dfe3da7"
+    },
+    "units-animated/poles-left.apng": {
+      "source": "public/images/units-animated/poles-left.apng",
+      "sha256": "7d7aff220a552ea276ce684609f00ece344bc3d29c6b6eaf5208e6c3ee90f3cb"
+    },
+    "units-animated/poles-right.apng": {
+      "source": "public/images/units-animated/poles-right.apng",
+      "sha256": "97cc8b6ca70ff424c6a48589272c592ecb7871b3c7a06843113538f3abd9f398"
+    },
+    "units-animated/portuguese-left.apng": {
+      "source": "public/images/units-animated/portuguese-left.apng",
+      "sha256": "b81c5b2734568ed70c71fe1a0c4feb8beff7414c50275aa34c9c9b50452cb2d2"
+    },
+    "units-animated/portuguese-right.apng": {
+      "source": "public/images/units-animated/portuguese-right.apng",
+      "sha256": "cf0c58d8b632d9e6318e6262bd8e683ac0cbc7fbd0888826412ef55b2736cffc"
+    },
+    "units-animated/puru-left.apng": {
+      "source": "public/images/units-animated/puru-left.apng",
+      "sha256": "2f53526cf774d34d9b3f7de1782dcefc2a6451dff8bcb98c8694e0b299ddb6e4"
+    },
+    "units-animated/puru-right.apng": {
+      "source": "public/images/units-animated/puru-right.apng",
+      "sha256": "b94699142a4bff1d376e1b5bf9ae443c2c4fadec6bc2c65e872e3a3a9bddb522"
+    },
+    "units-animated/romans-left.apng": {
+      "source": "public/images/units-animated/romans-left.apng",
+      "sha256": "28d004f536eb120e3ae2f2a9b76a35f2a59d08cbe160c7ffa9ec5a112a97a974"
+    },
+    "units-animated/romans-right.apng": {
+      "source": "public/images/units-animated/romans-right.apng",
+      "sha256": "4ec559c49172440c5da108c423f95699333f5ea9436130d0e1ca48e59acb2d79"
+    },
+    "units-animated/saracens-left.apng": {
+      "source": "public/images/units-animated/saracens-left.apng",
+      "sha256": "a2c3ddb3fde152d6dc279291e7bd7085079469578ac0c7a527483e3c858f29e4"
+    },
+    "units-animated/saracens-right.apng": {
+      "source": "public/images/units-animated/saracens-right.apng",
+      "sha256": "f0392c3213b46aa65a6f3a1cee906a22fd59b4701461ad0b64b2912db6f1fc9a"
+    },
+    "units-animated/saxons-left.apng": {
+      "source": "public/images/units-animated/saxons-left.apng",
+      "sha256": "3b013720ae722d72c816b6f6b79b72200b5251f8338309237d9290cb41d884f0"
+    },
+    "units-animated/saxons-right.apng": {
+      "source": "public/images/units-animated/saxons-right.apng",
+      "sha256": "64ecfba6adc33b6fb7d83483a997ee9a4a27dc7384b22d4b6fd2b9494ba8a701"
+    },
+    "units-animated/shu-left.apng": {
+      "source": "public/images/units-animated/shu-left.apng",
+      "sha256": "e9a98c6624019647859de93b65d5d1c9b00caf24d2bfabfda53c24dccffa43e9"
+    },
+    "units-animated/shu-right.apng": {
+      "source": "public/images/units-animated/shu-right.apng",
+      "sha256": "cca777d8df6e5d0ab41e5332f00ef7e8965736d4f81e27113754390a67ff54fe"
+    },
+    "units-animated/sicilians-left.apng": {
+      "source": "public/images/units-animated/sicilians-left.apng",
+      "sha256": "c700d771fee62fe2fd96795b08dab07101b2d933bedccfb55059e482dbcff0e1"
+    },
+    "units-animated/sicilians-right.apng": {
+      "source": "public/images/units-animated/sicilians-right.apng",
+      "sha256": "a489c4d0bd9d127c7c71bb7a38d8ef8ea7c33e58745f39bfc31fa59fcaa0b529"
+    },
+    "units-animated/slavs-left.apng": {
+      "source": "public/images/units-animated/slavs-left.apng",
+      "sha256": "c2670100a7fc703b171e58ef3b1884810a70fffe4413563441df95fe7f4aa749"
+    },
+    "units-animated/slavs-right.apng": {
+      "source": "public/images/units-animated/slavs-right.apng",
+      "sha256": "d63f5304632959f6d84b58175e9497930bb436a38a5817b32a9529db022c5f5e"
+    },
+    "units-animated/spanish-left.apng": {
+      "source": "public/images/units-animated/spanish-left.apng",
+      "sha256": "1e3235f781ca152f52ae118f3a9e7d21b406036640985bdd3d9db855e307009b"
+    },
+    "units-animated/spanish-right.apng": {
+      "source": "public/images/units-animated/spanish-right.apng",
+      "sha256": "60f5050155d993a650f68f89c28d724ef748720e8581df6e9d3e9dc5e0e93419"
+    },
+    "units-animated/spartans-left.apng": {
+      "source": "public/images/units-animated/spartans-left.apng",
+      "sha256": "081640557885823a242891116ec92d2970f1c390f57eb684fed09e3e03a4bd69"
+    },
+    "units-animated/spartans-right.apng": {
+      "source": "public/images/units-animated/spartans-right.apng",
+      "sha256": "da3f090bd6d33c5350399f500bbb367ff7f1b609376bb2098a34288b270293bf"
+    },
+    "units-animated/tatars-left.apng": {
+      "source": "public/images/units-animated/tatars-left.apng",
+      "sha256": "4e49eb7936d4dfd660b5aad6a5836d8cfb8111fe73b2103a911cbcb3ffad21c0"
+    },
+    "units-animated/tatars-right.apng": {
+      "source": "public/images/units-animated/tatars-right.apng",
+      "sha256": "b4cdd581842dfe10e4d865540fbc6a0aa93d71aa2786eeae22bbed9eef082699"
+    },
+    "units-animated/teutons-left.apng": {
+      "source": "public/images/units-animated/teutons-left.apng",
+      "sha256": "68619f55aba572b9fc8f646e1adba810de8bca32152ac5eb68c4e45daa064581"
+    },
+    "units-animated/teutons-right.apng": {
+      "source": "public/images/units-animated/teutons-right.apng",
+      "sha256": "4d7bde4ec2bccdb4497ca680c7991a323f7f63e8e8e83f9ca87d674321dc294a"
+    },
+    "units-animated/thracians-left.apng": {
+      "source": "public/images/units-animated/thracians-left.apng",
+      "sha256": "2b977fbb1287374466e31cc6e0ce5a294ef6061b69ae748c30456cc9203324b8"
+    },
+    "units-animated/thracians-right.apng": {
+      "source": "public/images/units-animated/thracians-right.apng",
+      "sha256": "a90048b46a6c146fdfecebb73b8437aa7cb75013fb0bf841d2c4505b21eb8500"
+    },
+    "units-animated/tupi-left.apng": {
+      "source": "public/images/units-animated/tupi-left.apng",
+      "sha256": "91aae75106c587137574b770d375eeabd2609b224f9136222baa1bf02419d99a"
+    },
+    "units-animated/tupi-right.apng": {
+      "source": "public/images/units-animated/tupi-right.apng",
+      "sha256": "9933d4250be7f1959108a942f7e0405bdb4bfd4d3ca5a9bceb57abb958bf53e7"
+    },
+    "units-animated/turks-left.apng": {
+      "source": "public/images/units-animated/turks-left.apng",
+      "sha256": "9ccd3b588130ef94e493a22152a4f77fb07928aa4bcd89bcd03cd9d355ca20ad"
+    },
+    "units-animated/turks-right.apng": {
+      "source": "public/images/units-animated/turks-right.apng",
+      "sha256": "225c2179530afc0eee1608f6c8df3a2051c12335edf041d997d9c02481e6a337"
+    },
+    "units-animated/varangians-left.apng": {
+      "source": "public/images/units-animated/varangians-left.apng",
+      "sha256": "bb3e4a6a8059c7eb488396942545ed826e43365e34494ecf79a21b15154836dd"
+    },
+    "units-animated/varangians-right.apng": {
+      "source": "public/images/units-animated/varangians-right.apng",
+      "sha256": "a1cc235eea92ab8a80a619cc8caaf8165e66641cbb43160b2e213f7110d6b6d5"
+    },
+    "units-animated/vietnamese-left.apng": {
+      "source": "public/images/units-animated/vietnamese-left.apng",
+      "sha256": "1bf02dde1d7897281a23682f8f7c4a37178838d79e8faa78c00f802c48081a2d"
+    },
+    "units-animated/vietnamese-right.apng": {
+      "source": "public/images/units-animated/vietnamese-right.apng",
+      "sha256": "f591747d8a8d2519fb15a9773529308a540c247981e4d2520af6151aaeb6fb36"
+    },
+    "units-animated/vikings-left.apng": {
+      "source": "public/images/units-animated/vikings-left.apng",
+      "sha256": "dd9b2032946f30a2a007f08ad6cd2c124627a1149cd7e90dad526c8e4f0fc365"
+    },
+    "units-animated/vikings-right.apng": {
+      "source": "public/images/units-animated/vikings-right.apng",
+      "sha256": "e92fd3da5cea2e2918e508f29f07f5de4508a58ba202c1f7e87b47bf30db2864"
+    },
+    "units-animated/wei-left.apng": {
+      "source": "public/images/units-animated/wei-left.apng",
+      "sha256": "3a9efa532336218ac2ed7d8643ef45c224717a28a706bf8b4695f3402a2a68a0"
+    },
+    "units-animated/wei-right.apng": {
+      "source": "public/images/units-animated/wei-right.apng",
+      "sha256": "9c8dfa250e81af346aa1666575a1ab60f06d1e02bb641c4d4fb7321083b68024"
+    },
+    "units-animated/wu-left.apng": {
+      "source": "public/images/units-animated/wu-left.apng",
+      "sha256": "cc76a342e167edfac5f8ce9c47461c70149f533959ed78dee2828b69e8de4599"
+    },
+    "units-animated/wu-right.apng": {
+      "source": "public/images/units-animated/wu-right.apng",
+      "sha256": "205ff082ff3edb6117154ffe9a37a8277190bb628ff63e163c18ab9069cb6d24"
     }
   }
 }
