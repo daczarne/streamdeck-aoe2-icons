@@ -9,12 +9,17 @@ FURB
 getbbox
 getchannel
 getcwdb
+getextrema
+getpalette
 getpixel
 LANCZOS
 listdir
+MEDIANCUT
 metacharacter
 mkdirs
 preexec
+putalpha
+putpalette
 putpixel
 testpaths
 tobytes

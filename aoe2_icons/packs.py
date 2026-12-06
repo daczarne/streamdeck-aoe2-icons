@@ -15,6 +15,9 @@ from PIL import Image, UnidentifiedImageError
 REQUIRED_MANIFEST_MEMBERS: tuple[str, ...] = ("Name", "Author", "Version", "Icon", "License")
 ICON_SIZE: int = 144
 MAX_FILE_NAME_LENGTH: int = 80
+# An animated icon is a GIF, with its first frame as a PNG of the same name next to it, which `icons.json` doesn't list.
+ANIMATED_SUFFIX: str = ".gif"
+STILL_SUFFIX: str = ".png"
 
 
 def find_packs(repository: Path) -> list[Path]:
@@ -120,7 +123,8 @@ def check_icon(icon: Path) -> str | None:
 
 def check_entry(pack: Path, index: int, entry: object) -> tuple[str | None, list[str]]:
     """
-    Check one entry of a pack's `icons.json`: it has a path, a name and tags, and its icon is there, at its size.
+    Check one entry of a pack's `icons.json`: it has a path, a name and tags, and its icon is there, at its size, with
+    its still next to it if it's animated.
 
     Args:
         pack: The pack's folder.
@@ -150,13 +154,20 @@ def check_entry(pack: Path, index: int, entry: object) -> tuple[str | None, list
         problems.append(f"{where}: icons/{path} does not exist")
     elif (problem := check_icon(icon = icon)) is not None:
         problems.append(problem)
+    if icon.suffix == ANIMATED_SUFFIX:
+        still: Path = icon.with_suffix(STILL_SUFFIX)
+        if not still.is_file():
+            problems.append(f"{where}: icons/{still.name}, the still of {path}, does not exist")
+        elif (problem := check_icon(icon = still)) is not None:
+            problems.append(problem)
     return path, problems
 
 
 def check_icons(pack: Path) -> list[str]:
     """
     Check a pack's `icons.json` and its `icons/` folder: every entry is complete, every icon it lists is there, at its
-    size, and listed once, and every file in `icons/` is listed, with a name no longer than Elgato's limit.
+    size, and listed once, and every file in `icons/` is listed, or is the still of an animated icon listed, with a
+    name no longer than Elgato's limit.
 
     Args:
         pack: The pack's folder.
@@ -184,8 +195,11 @@ def check_icons(pack: Path) -> list[str]:
     folder: Path = pack / "icons"
     # Hidden files, such as the .DS_Store Finder leaves, are neither listed nor packed.
     files: list[Path] = sorted(folder.iterdir()) if folder.is_dir() else []
+    stills: set[str] = {
+        Path(path).with_suffix(STILL_SUFFIX).name for path in listed if Path(path).suffix == ANIMATED_SUFFIX
+    }
     for file in (file for file in files if not file.name.startswith(".")):
-        if file.name not in listed:
+        if file.name not in listed and file.name not in stills:
             problems.append(f"{pack.name}/icons/{file.name}: not listed in icons.json")
         if len(file.name) > MAX_FILE_NAME_LENGTH:
             problems.append(f"{pack.name}/icons/{file.name}: file name longer than {MAX_FILE_NAME_LENGTH} characters")

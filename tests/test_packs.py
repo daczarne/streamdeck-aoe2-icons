@@ -213,3 +213,41 @@ def test_requires_every_icon_to_be_listed_with_a_short_name(repository: Path) ->
         f"{PACK}/icons/{long_name}: file name longer than 80 characters",
         f"{PACK}/icons/franks-big-color.png: not listed in icons.json",
     ]
+
+
+def write_animated_icon(file: Path) -> None:
+    """
+    Write a transparent square GIF of two frames, and its still, a PNG of the same name next to it.
+
+    Args:
+        file: The GIF's file.
+    """
+
+    frames: list[Image.Image] = [Image.new(mode = "P", size = (144, 144), color = index) for index in range(2)]
+    frames[0].save(file, save_all = True, append_images = frames[1:], duration = 40, loop = 0)
+    write_icon(file = file.with_suffix(".png"))
+
+
+def test_takes_an_animated_icon_with_its_still_unlisted(repository: Path) -> None:
+    write_animated_icon(file = repository / PACK / "icons" / "britons-left-big.gif")
+    write_json(file = repository / PACK / "icons.json", content = [
+        *read_entries(repository = repository),
+        {"path": "britons-left-big.gif", "name": "Britons (left - big)", "tags": ["unit"]},
+    ])
+
+    assert check_packs(repository = repository) == []
+
+
+def test_requires_an_animated_icons_still_and_its_animation(repository: Path) -> None:
+    write_animated_icon(file = repository / PACK / "icons" / "britons-left-big.gif")
+    (repository / PACK / "icons" / "britons-left-big.png").unlink()
+    write_icon(file = repository / PACK / "icons" / "franks-left-big.png")
+    write_json(file = repository / PACK / "icons.json", content = [
+        *read_entries(repository = repository),
+        {"path": "britons-left-big.gif", "name": "Britons (left - big)", "tags": ["unit"]},
+    ])
+
+    assert check_packs(repository = repository) == [
+        f"{PACK}/icons.json[2]: icons/britons-left-big.png, the still of britons-left-big.gif, does not exist",
+        f"{PACK}/icons/franks-left-big.png: not listed in icons.json",
+    ]

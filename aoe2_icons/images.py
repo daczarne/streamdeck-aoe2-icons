@@ -44,6 +44,15 @@ IMAGE_SETS: tuple[ImageSet, ...] = (
         excluded = frozenset({"hidden_ban", "hidden_pick", "hidden_steal", "indians", "random"}),
         count = 62,
     ),
+    ImageSet(
+        name = "units-animated",
+        source = "public/images/units-animated",
+        suffix = ".apng",
+        # Each civilization's unique castle unit, facing left and facing right. The drafts' random pick isn't a
+        # civilization, and the Indians were split, as for the emblems.
+        excluded = frozenset({"indians-left", "indians-right", "random-right"}),
+        count = 124,
+    ),
 )
 
 

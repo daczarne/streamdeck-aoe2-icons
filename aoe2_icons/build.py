@@ -3,9 +3,9 @@ Build the icon packs from the game's images: each pack's icons, its `icons.json`
 
 `manifest.json` and `LICENSE.txt` are written by hand, and the build leaves them alone.
 
-With `--check`, it builds every pack into a temporary folder instead, and checks that the committed pack holds the same
-icons: the same files, the same `icons.json`, and the same pixels in every icon. Pixels, not bytes, since the same
-pixels are compressed into different bytes on different systems.
+With `--check`, it builds every pack into a temporary folder instead, and checks that each committed pack holds the
+same icons: the same files, the same `icons.json`, and the same pixels in every frame of every icon, shown for as long.
+Pixels, not bytes, since the same pixels are compressed into different bytes on different systems.
 
 Usage:
     uv run python -m aoe2_icons.build
@@ -26,11 +26,15 @@ from aoe2_icons.images import IMAGES, REPOSITORY
 
 
 CIV_EMBLEMS: Path = REPOSITORY / "com.daczarne.aoe2-civ-emblems.sdIconPack"
+UNIQUE_UNITS: Path = REPOSITORY / "com.daczarne.aoe2-unique-units.sdIconPack"
 ICON_SIZE: int = 144
 PACK_ICON_SIZE: int = 56
 # The pack's own icon is the Britons' emblem, never the game's logo or icon, which would need a license of its own.
 PACK_ICON_EMBLEM: str = "britons"
 TAGS: tuple[str, ...] = ("aoe2", "civilization", "emblem")
+UNIT_TAGS: tuple[str, ...] = ("aoe2", "civilization", "unit", "animated")
+# The pack's own icon is the Britons' unit, facing left, as the emblems pack's is the Britons' emblem.
+PACK_ICON_UNIT: str = "britons-left"
 
 
 @dataclass(frozen = True)
@@ -81,6 +85,28 @@ VARIANTS: tuple[Variant, ...] = tuple(
     for size, longer_side in SIZES
     for color, gray in COLORS
 )
+
+
+# The orientations of each unit, in the order the pack lists them.
+ORIENTATIONS: tuple[str, ...] = ("left", "right")
+# The sizes of each unit, in the order the pack lists them, with the longer side of the unit's outline on the icon, if
+# it's scaled. The game draws the units at about 96 px: scaled to fill the key, they look pixelated, so the big size
+# takes them only about a quarter further.
+UNIT_SIZES: tuple[tuple[str, int | None], ...] = (
+    ("big", 114),
+    # The game's own pixels, unscaled.
+    ("small", None),
+)
+# A GIF's pixels are transparent or opaque, nothing in between: a pixel at least this opaque is kept, and any other
+# dropped.
+VISIBLE_ALPHA: int = 128
+OPAQUE: int = 255
+# A pixel darker than this that isn't fully opaque is the unit's shadow. A key is too small to show it, and it would
+# pull the unit off the icon's center, so it's dropped.
+SHADOW_BRIGHTNESS: int = 40
+# A GIF's palette holds 256 colors: the frames take 255, and the last is kept for transparency.
+GIF_COLORS: int = 255
+TRANSPARENT_INDEX: int = 255
 
 
 def fit(image: Image.Image, size: int | None, canvas: int) -> Image.Image:
@@ -136,6 +162,20 @@ def grayscale(icon: Image.Image, weights: tuple[int, int, int]) -> Image.Image:
     return Image.merge(mode = "RGBA", bands = (gray, gray, gray, icon.getchannel("A")))
 
 
+def civilization_name(stem: str) -> str:
+    """
+    Name a civilization from its image's file name, as the Icon Library shows it.
+
+    Args:
+        stem: The image's file name, without its suffix, such as `britons` or `britons-left`.
+
+    Returns:
+        The civilization's name, such as `Britons`.
+    """
+
+    return stem.split("-", maxsplit = 1)[0].replace("_", " ").title()
+
+
 def display_name(stem: str, variant: Variant) -> str:
     """
     Name an icon from its emblem's file name and its variant, as the Icon Library shows it.
@@ -148,7 +188,7 @@ def display_name(stem: str, variant: Variant) -> str:
         The icon's name, such as `Britons (big - color)` or `Britons (big - grayscale warm)`.
     """
 
-    return f"{stem.replace('_', ' ').title()} ({variant.size} - {variant.color.replace('-', ' ')})"
+    return f"{civilization_name(stem = stem)} ({variant.size} - {variant.color.replace('-', ' ')})"
 
 
 def build_civ_emblems(emblems: Path, pack: Path, variants: tuple[Variant, ...]) -> None:
@@ -187,9 +227,252 @@ def build_civ_emblems(emblems: Path, pack: Path, variants: tuple[Variant, ...]) 
         fit(image = image.convert("RGBA"), size = PACK_ICON_SIZE, canvas = PACK_ICON_SIZE).save(pack / "icon.png")
 
 
+def read_frames(animation: Path) -> tuple[list[Image.Image], list[float]]:
+    """
+    Read every frame of an animation, and how long each one shows.
+
+    Args:
+        animation: The animation's file, such as an APNG.
+
+    Returns:
+        The frames, each as RGBA, and their durations, in ms.
+    """
+
+    frames: list[Image.Image] = []
+    durations: list[float] = []
+    with Image.open(animation) as image:
+        for index in range(getattr(image, "n_frames", 1)):
+            image.seek(index)
+            frames.append(image.convert("RGBA"))
+            durations.append(float(image.info.get("duration", 0)))
+    return frames, durations
+
+
+def drop_shadow(frame: Image.Image) -> Image.Image:
+    """
+    Make the unit's shadow transparent: every pixel darker than `SHADOW_BRIGHTNESS` that isn't fully opaque.
+
+    Args:
+        frame: The frame, as RGBA.
+
+    Returns:
+        The frame without the shadow.
+    """
+
+    dark: Image.Image = frame.convert("L").point(lambda level: 255 if level < SHADOW_BRIGHTNESS else 0)
+    alpha: Image.Image = frame.getchannel("A")
+    soft: Image.Image = alpha.point(lambda level: 255 if level < OPAQUE else 0)
+    result: Image.Image = frame.copy()
+    result.putalpha(ImageChops.subtract(alpha, ImageChops.multiply(dark, soft)))
+    return result
+
+
+def visible(frame: Image.Image) -> Image.Image:
+    """
+    Find the pixels of a frame a GIF keeps: those at least `VISIBLE_ALPHA` opaque.
+
+    Args:
+        frame: The frame, as RGBA.
+
+    Returns:
+        A mask, 255 where a pixel is kept and 0 where it's dropped.
+    """
+
+    return frame.getchannel("A").point(lambda level: 255 if level >= VISIBLE_ALPHA else 0)
+
+
+def outline(frames: list[Image.Image]) -> tuple[int, int, int, int] | None:
+    """
+    Find the outline of an animation: the box around every frame's visible pixels.
+
+    Args:
+        frames: The frames, as RGBA.
+
+    Returns:
+        The box, as left, top, right and bottom, or `None` if no frame has a visible pixel.
+    """
+
+    boxes: list[tuple[int, int, int, int]] = [
+        box for box in (visible(frame = frame).getbbox() for frame in frames) if box is not None
+    ]
+    if not boxes:
+        return None
+    return (
+        min(box[0] for box in boxes),
+        min(box[1] for box in boxes),
+        max(box[2] for box in boxes),
+        max(box[3] for box in boxes),
+    )
+
+
+def place(frames: list[Image.Image], size: int | None, canvas: int) -> list[Image.Image]:
+    """
+    Crop every frame of an animation to its outline, scale it so that the outline's longer side takes `size` px, and
+    center it on a canvas. Every frame is cropped and placed alike, so the unit doesn't move from one to the next.
+
+    Args:
+        frames: The frames, as RGBA.
+        size: The length of the outline's longer side once scaled, in px, or `None` to leave the frames unscaled.
+        canvas: The length of the transparent square canvas's side, in px.
+
+    Returns:
+        The frames on their canvas.
+    """
+
+    box: tuple[int, int, int, int] = outline(frames = frames) or (0, 0, *frames[0].size)
+    width, height = box[2] - box[0], box[3] - box[1]
+    scale: float = 1 if size is None else size / max(width, height)
+    scaled: tuple[int, int] = (round(width * scale), round(height * scale))
+    placed: list[Image.Image] = []
+    for frame in frames:
+        unit: Image.Image = frame.crop(box)
+        if size is not None:
+            unit = unit.resize(size = scaled, resample = Image.Resampling.LANCZOS)
+        result: Image.Image = Image.new(mode = "RGBA", size = (canvas, canvas), color = (0, 0, 0, 0))
+        result.alpha_composite(unit, dest = ((canvas - scaled[0]) // 2, (canvas - scaled[1]) // 2))
+        placed.append(result)
+    return placed
+
+
+def in_hundredths(durations: list[float]) -> list[int]:
+    """
+    Turn an animation's frame durations into a GIF's, which counts them in hundredths of a second.
+
+    Each frame ends at its end in the animation, rounded to 10 ms, so the delays alternate where a duration falls
+    between two, such as 30 and 40 ms for the game's 33.3, and every loop lasts as long as the animation's.
+
+    Args:
+        durations: How long each frame shows, in ms.
+
+    Returns:
+        The delays, in ms, each a multiple of 10.
+    """
+
+    delays: list[int] = []
+    shown: int = 0
+    end: float = 0
+    for duration in durations:
+        end += duration
+        delays.append(round(end / 10) * 10 - shown)
+        shown += delays[-1]
+    return delays
+
+
+def to_palette(frames: list[Image.Image]) -> list[Image.Image]:
+    """
+    Turn an animation's frames into a GIF's: one palette of `GIF_COLORS` colors, chosen from every frame, with
+    `TRANSPARENT_INDEX` kept transparent, and no dithering.
+
+    One palette keeps a color from changing between frames, the index kept for transparency keeps a frame with many
+    colors from losing it, as a palette chosen for each frame would, and its background from flashing on the key, and
+    without dithering, the unit doesn't shimmer.
+
+    Args:
+        frames: The frames, as RGBA, all of one size.
+
+    Returns:
+        The frames, in palette mode.
+    """
+
+    width, height = frames[0].size
+    strip: Image.Image = Image.new(mode = "RGB", size = (width, height * len(frames)))
+    for index, frame in enumerate(frames):
+        strip.paste(frame.convert("RGB"), box = (0, index * height), mask = visible(frame = frame))
+    palette: Image.Image = strip.quantize(
+        colors = GIF_COLORS,
+        method = Image.Quantize.MEDIANCUT,
+        dither = Image.Dither.NONE,
+    )
+    colors: list[int] = (palette.getpalette() or [])[: GIF_COLORS * 3]
+    palette.putpalette(colors + [0] * (256 * 3 - len(colors)))
+
+    result: list[Image.Image] = []
+    for frame in frames:
+        indexed: Image.Image = frame.convert("RGB").quantize(palette = palette, dither = Image.Dither.NONE)
+        indexed.paste(TRANSPARENT_INDEX, box = (0, 0, width, height), mask = ImageChops.invert(visible(frame = frame)))
+        result.append(indexed)
+    return result
+
+
+def write_gif(frames: list[Image.Image], delays: list[int], file: Path) -> None:
+    """
+    Write an animation as a GIF that loops forever, and its first frame as the PNG of the same name next to it, which
+    Stream Deck shows until the GIF plays.
+
+    Args:
+        frames: The frames, in palette mode, with `TRANSPARENT_INDEX` transparent.
+        delays: How long each frame shows, in ms, each a multiple of 10.
+        file: The GIF's file.
+    """
+
+    frames[0].save(
+        file,
+        save_all = True,
+        append_images = frames[1:],
+        duration = delays,
+        loop = 0,
+        disposal = 2,
+        transparency = TRANSPARENT_INDEX,
+        optimize = False,
+    )
+    still: Image.Image = frames[0].copy()
+    still.info["transparency"] = TRANSPARENT_INDEX
+    still.convert("RGBA").save(file.with_suffix(".png"))
+
+
+def build_unique_units(
+    units: Path,
+    pack: Path,
+    orientations: tuple[str, ...],
+    sizes: tuple[tuple[str, int | None], ...],
+) -> None:
+    """
+    Build the pack of the civilizations' unique units: an animated icon per unit, orientation and size, listed by
+    civilization, alphabetically, then by orientation, in the order of `orientations`, then by size, in the order of
+    `sizes`.
+
+    Each icon is a GIF, with its first frame as a PNG of the same name next to it, which `icons.json` doesn't list. The
+    pack's `icons/` folder is replaced, so an icon whose unit is gone goes too.
+
+    Args:
+        units: The folder of the animations taken from aoe2cm2, named after their civilization and orientation.
+        pack: The pack's folder.
+        orientations: The orientations of every unit.
+        sizes: The sizes of every unit, each with the longer side of the unit's outline on the icon, if it's scaled.
+    """
+
+    icons: Path = pack / "icons"
+    if icons.exists():
+        shutil.rmtree(icons)
+    icons.mkdir(parents = True)
+
+    civilizations: list[str] = sorted(
+        {animation.stem.rsplit("-", maxsplit = 1)[0] for animation in units.glob("*.apng")},
+    )
+    entries: list[dict[str, object]] = []
+    for civilization in civilizations:
+        for orientation in orientations:
+            frames, durations = read_frames(animation = units / f"{civilization}-{orientation}.apng")
+            unit: list[Image.Image] = [drop_shadow(frame = frame) for frame in frames]
+            delays: list[int] = in_hundredths(durations = durations)
+            for size, longer_side in sizes:
+                path: str = f"{civilization}-{orientation}-{size}.gif"
+                placed: list[Image.Image] = place(frames = unit, size = longer_side, canvas = ICON_SIZE)
+                write_gif(frames = to_palette(frames = placed), delays = delays, file = icons / path)
+                name: str = f"{civilization_name(stem = civilization)} ({orientation} - {size})"
+                entries.append({"path": path, "name": name, "tags": list(UNIT_TAGS)})
+
+    (pack / "icons.json").write_text(json.dumps(entries, indent = 2) + "\n", encoding = "utf-8")
+
+    frames, _durations = read_frames(animation = units / f"{PACK_ICON_UNIT}.apng")
+    first: Image.Image = drop_shadow(frame = frames[0])
+    place(frames = [first], size = PACK_ICON_SIZE, canvas = PACK_ICON_SIZE)[0].save(pack / "icon.png")
+
+
 def compare_icons(built: Path, committed: Path) -> str | None:
     """
-    Compare an icon as built with the one committed, by their pixels.
+    Compare an icon as built with the one committed, by their pixels: every frame of an animated icon, and how long
+    each one shows.
 
     Args:
         built: The icon as built.
@@ -202,11 +485,25 @@ def compare_icons(built: Path, committed: Path) -> str | None:
     with Image.open(built) as new, Image.open(committed) as old:
         if (new.mode, new.size) != (old.mode, old.size):
             return f"{old.mode} {old.size[0]} x {old.size[1]} px, not {new.mode} {new.size[0]} x {new.size[1]} px"
-        if new.tobytes() == old.tobytes():
-            return None
-        difference: Image.Image = ImageChops.difference(new, old)
-        largest: int = max(difference.tobytes())
-        return f"pixels differ, by up to {largest} levels of a channel, within {difference.getbbox()}"
+        new_frames: int = getattr(new, "n_frames", 1)
+        old_frames: int = getattr(old, "n_frames", 1)
+        if new_frames != old_frames:
+            return f"{old_frames} frames, not {new_frames}"
+        for index in range(new_frames):
+            new.seek(index)
+            old.seek(index)
+            where: str = f"frame {index}: " if new_frames > 1 else ""
+            if new.info.get("duration") != old.info.get("duration"):
+                return f"{where}shows for {old.info.get('duration')} ms, not {new.info.get('duration')}"
+            # An animation's frames are compared as they show, since their palettes can differ.
+            new_frame: Image.Image = new.convert("RGBA") if new_frames > 1 else new
+            old_frame: Image.Image = old.convert("RGBA") if new_frames > 1 else old
+            if new_frame.tobytes() == old_frame.tobytes():
+                continue
+            difference: Image.Image = ImageChops.difference(new_frame, old_frame)
+            largest: int = max(difference.tobytes())
+            return f"{where}pixels differ, by up to {largest} levels of a channel, within {difference.getbbox()}"
+        return None
 
 
 def compare_packs(built: Path, committed: Path) -> list[str]:
@@ -245,6 +542,27 @@ def compare_packs(built: Path, committed: Path) -> list[str]:
     return problems
 
 
+def build_packs(root: Path) -> list[str]:
+    """
+    Build every pack into a folder: the repository's root, or a temporary folder to check the committed packs against.
+
+    Args:
+        root: The folder each pack's folder is built in.
+
+    Returns:
+        The packs' folders' names.
+    """
+
+    build_civ_emblems(emblems = IMAGES / "civ-emblems", pack = root / CIV_EMBLEMS.name, variants = VARIANTS)
+    build_unique_units(
+        units = IMAGES / "units-animated",
+        pack = root / UNIQUE_UNITS.name,
+        orientations = ORIENTATIONS,
+        sizes = UNIT_SIZES,
+    )
+    return [CIV_EMBLEMS.name, UNIQUE_UNITS.name]
+
+
 def main(argv: list[str] | None = None) -> int:
     """
     Build every pack, or check that the committed packs are what the build makes.
@@ -261,20 +579,22 @@ def main(argv: list[str] | None = None) -> int:
     arguments: argparse.Namespace = parser.parse_args(argv)
 
     if not arguments.check:
-        build_civ_emblems(emblems = IMAGES / "civ-emblems", pack = CIV_EMBLEMS, variants = VARIANTS)
-        sys.stdout.write(f"Built {CIV_EMBLEMS.name}\n")
+        for name in build_packs(root = REPOSITORY):
+            sys.stdout.write(f"Built {name}\n")
         return 0
 
+    problems: list[str] = []
     with tempfile.TemporaryDirectory() as folder:
-        built: Path = Path(folder) / CIV_EMBLEMS.name
-        build_civ_emblems(emblems = IMAGES / "civ-emblems", pack = built, variants = VARIANTS)
-        problems: list[str] = compare_packs(built = built, committed = CIV_EMBLEMS)
+        names: list[str] = build_packs(root = Path(folder))
+        for name in names:
+            problems.extend(compare_packs(built = Path(folder) / name, committed = REPOSITORY / name))
     for problem in problems:
         sys.stderr.write(f"{problem}\n")
     if problems:
         return 1
 
-    sys.stdout.write(f"{CIV_EMBLEMS.name} matches its build\n")
+    for name in names:
+        sys.stdout.write(f"{name} matches its build\n")
     return 0
 
 
