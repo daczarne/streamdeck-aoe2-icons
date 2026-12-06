@@ -1,3 +1,13 @@
+build:
+  - changed-files:
+      - any-glob-to-any-file:
+          - aoe2_icons/**
+          - images/sources.json
+civ-emblems:
+  - changed-files:
+      - any-glob-to-any-file:
+          - com.daczarne.aoe2-civ-emblems.sdIconPack/**
+          - images/civ-emblems/**
 dependencies:
   - changed-files:
       - any-glob-to-any-file:
@@ -30,6 +40,11 @@ tools:
           - .vscode/**
           - .yamlignore
           - .yamllint.yaml
+unique-units:
+  - changed-files:
+      - any-glob-to-any-file:
+          - com.daczarne.aoe2-unique-units.sdIconPack/**
+          - images/units-animated/**
 workflows:
   - changed-files:
       - any-glob-to-any-file:
