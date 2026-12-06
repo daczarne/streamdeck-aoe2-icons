@@ -40,6 +40,7 @@ The packs are made and checked on macOS, with a Stream Deck + XL running Stream 
 ```shell
 uv python install                                     # install the Python in .python-version, once
 uv sync --locked                                      # install the environment from the lockfile
+uv run yamllint -c .yamllint.yaml .                   # lint the YAML
 uv run ruff check .                                   # lint the Python, its docstrings and type hints included
 uv run ty check                                       # check the Python's types
 uv run pytest                                         # run the tests

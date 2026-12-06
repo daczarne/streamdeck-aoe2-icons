@@ -31,6 +31,7 @@ uv sync --locked
 The environment holds the development tools, at the versions the lockfile pins, and every command runs in it through `uv run`:
 
 ```shell
+uv run yamllint -c .yamllint.yaml .       # lint the YAML
 uv run ruff check .                       # lint the Python
 uv run ty check                           # check the Python's types
 uv run python -m aoe2_icons.check         # check the game's images against their record
