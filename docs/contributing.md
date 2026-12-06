@@ -60,6 +60,8 @@ It reads them from the commit the clone is on, not from its files, so a change i
 
 The packs are built from `images/` by `uv run python -m aoe2_icons.build`, which writes each pack's icons, its `icons.json` and its own icon. These are committed with the change that alters them, which CI checks by building them again. A pack's `manifest.json`, and its `LICENSE.txt`, which carries the notice of the Game Content Usage Rules, are written by hand.
 
+Each pack has its own label, `civ-emblems` and `unique-units`, so the pull requests that change it can be found by it. `.github/labeler.yaml` gives it to every pull request that changes the pack's folder or the images it's built from. A change to the build that changes how a pack looks rebuilds its icons, so it changes the pack's folder and gets the label too. A new pack gets its own label the same way, with its folder's glob ending in `/**`, since the labeler matches the paths of the changed files, which a folder's bare name doesn't.
+
 Every release holds every pack, each as a file of its own, at the version in `pyproject.toml`, which each pack's manifest repeats. How a release is made is in [`releases.md`][releases].
 
 The emblems pack holds each civilization's emblem:
