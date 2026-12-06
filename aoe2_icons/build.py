@@ -259,9 +259,9 @@ def drop_shadow(frame: Image.Image) -> Image.Image:
         The frame without the shadow.
     """
 
-    dark: Image.Image = frame.convert("L").point(lambda level: 255 if level < SHADOW_BRIGHTNESS else 0)
+    dark: Image.Image = frame.convert("L").point([255 if level < SHADOW_BRIGHTNESS else 0 for level in range(256)])
     alpha: Image.Image = frame.getchannel("A")
-    soft: Image.Image = alpha.point(lambda level: 255 if level < OPAQUE else 0)
+    soft: Image.Image = alpha.point([255 if level < OPAQUE else 0 for level in range(256)])
     result: Image.Image = frame.copy()
     result.putalpha(ImageChops.subtract(alpha, ImageChops.multiply(dark, soft)))
     return result
@@ -278,7 +278,7 @@ def visible(frame: Image.Image) -> Image.Image:
         A mask, 255 where a pixel is kept and 0 where it's dropped.
     """
 
-    return frame.getchannel("A").point(lambda level: 255 if level >= VISIBLE_ALPHA else 0)
+    return frame.getchannel("A").point([255 if level >= VISIBLE_ALPHA else 0 for level in range(256)])
 
 
 def outline(frames: list[Image.Image]) -> tuple[int, int, int, int] | None:
