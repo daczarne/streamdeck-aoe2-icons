@@ -15,7 +15,7 @@ A pack is a folder named by its ID in reverse-DNS form, with a `.sdIconPack` ext
 
 - **`manifest.json`.** `Name`, `Author`, `Version` and `Icon` (the path to the pack's own icon, best at 56 × 56 px) are required. `Version` has three numbers, such as `1.1.0` in Elgato's Legion pack, not the four of a plugin's, though packs with two, such as `1.0`, load too. `Description`, `URL` and `License` (the path to a `.txt` file) are optional, though this repository's packs all set `License`, which carries the notice of the Game Content Usage Rules, and the packs' check requires it.
 - **`icons.json`.** One entry per icon, in the order the library shows them: `path` (relative to `icons/`), `name` (the display name) and `tags` (a list of strings). Elgato marks all three as required, though a pack whose icons have no tags still loads.
-- **`icons/`.** The icons, at 144 × 144 px, as SVG, PNG or JPEG, with file names of at most 80 characters. Stream Deck scales them itself, so unlike a plugin's images they come in one size. Animated icons are GIF or WEBP, each with a PNG of the same name next to it, which `icons.json` doesn't list.
+- **`icons/`.** The icons, at 144 × 144 px, as SVG, PNG or JPEG, with file names of at most 80 characters. Stream Deck scales them itself, so unlike a plugin's images they come in one size. Animated icons are GIFs, each with a PNG of the same name next to it, which `icons.json` doesn't list. Elgato's documentation lists WebP for them too, but on the Deck a WebP icon stays still on a key, showing its first frame, where a GIF plays.
 
 ## The installable file
 
@@ -41,7 +41,7 @@ Stream Deck loads every folder in `~/Library/Application Support/com.elgato.Stre
 ## What the Icon Library shows
 
 - **The pack.** Its icon, its `Name` and how many icons it has. The pack list capitalizes the name ("Emblems (Test)" for "Emblems (test)"), while search results show it as written. The `Author` doesn't show anywhere.
-- **An icon.** Hovering over it shows its `name` and the pack's name.
+- **An icon.** Hovering over it shows its `name` and the pack's name. An animated icon plays only while hovered, as in other packs, and once assigned to a key, plays on the Deck.
 - **Opaque icons.** The library draws each icon slightly inset on its own grey key, so an icon that fills its canvas, such as a tile, shows a ring of that grey around it, as icons from the Marketplace do. On the Deck, the icon fills the key, with no ring.
 - **Search.** It matches an icon's `name` and its `tags`, ignoring case, and groups the results by pack, next to matching icons from every other pack.
 
@@ -55,7 +55,7 @@ Checked on Stream Deck 7.6, on macOS, against:
 
 - Elgato's [API glossary for icon packs][api], [icon pack overview][overview] and [icon guidelines][guidelines].
 - The packs installed in `IconPacks/`, including Elgato's Legion pack.
-- A test pack linked into `IconPacks/` on the Deck, and test packs installed from `.streamDeckIconPack` files.
+- Test packs linked into `IconPacks/` on the Deck, animated ones included, and test packs installed from `.streamDeckIconPack` files.
 - The document types Stream Deck's app registers.
 
 [api]: https://docs.elgato.com/stream-deck/icons/api
