@@ -56,9 +56,11 @@ How a release is made, from the version to publishing it, is in [`docs/releases.
 
 ## License
 
-The code and the documentation are MIT licensed: see [`LICENSE`][license], which covers nothing else.
+The code, the documentation, and the packs' files that hold none of the game's images, such as their manifests, are MIT licensed: see [`LICENSE`][license], which covers nothing else.
 
 The images of the game in this repository, and the icons the packs make from them, are Microsoft's, used under its [Game Content Usage Rules][rules], as the notice above says. Those rules keep them free: they aren't sold, and nothing is charged for them. Microsoft can revoke that permission at any time. The images come from [`aoe2cm2`][aoe2cm2], the Captains Mode drafting tool, which takes them from the game.
+
+Each pack carries both in its `LICENSE.txt`: the MIT license, for what's made here, then the notice of the Game Content Usage Rules, for the game's images.
 
 [aoe2cm2]: https://github.com/SiegeEngineers/aoe2cm2
 [contributing]: docs/contributing.md

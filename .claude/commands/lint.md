@@ -23,7 +23,7 @@ Formatting findings are fixed directly, without asking. Everything else is repor
 - Ruff's findings report problems in the code: report them. The Ruff formatter isn't used (see `docs/code_style_guides/python.md`), and `ruff check --fix` changes code, so neither is run. A missing docstring or type hint is reported too, not written on the spot: what it should say is a decision about the code.
 - ty reports errors in the code: report them.
 - The images check reports images that differ from their record: report them. An image is never edited by hand, and the record never rewritten to match it: both come from `aoe2cm2`, through the import.
-- The packs' check reports a pack that Stream Deck would load wrong, or a manifest behind the version: report it. A pack's icons and `icons.json` are never edited by hand: they come from the build.
+- The packs' check reports a pack that Stream Deck would load wrong, or a manifest behind the version: report it. A pack's icons, `icons.json` and `LICENSE.txt` are never edited by hand: they come from the build.
 
 Rules for the fixes:
 
