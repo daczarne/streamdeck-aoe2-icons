@@ -61,7 +61,7 @@ jobs:
         with:
           # The uv pyproject.toml requires, checked against the SHA-256 of its release's Linux build, which this
           # version of the action doesn't know yet.
-          version: "0.13.7"
+          version: 0.13.7
           checksum: c5221ff41b7892bfc223543883600125f6a47fe845093e0f5bdff4f359196d83
           download-from-astral-mirror: false
           enable-cache: false
@@ -72,11 +72,9 @@ jobs:
       - name: Set up the environment 🌴
         id: setup_environment
         run: uv sync --locked --dev
-      # yamllint is out of the dev dependencies until PyYAML's wheels for Python 3.15 are two weeks old (see
-      # pyproject.toml). It runs through uv, which installs it in the project's environment.
-      # - name: Lint YAML files 🧪
-      #   id: lint_yaml_files
-      #   run: uv run yamllint -c .yamllint.yaml .
+      - name: Lint YAML files 🧪
+        id: lint_yaml_files
+        run: uv run yamllint -c .yamllint.yaml .
       - name: Lint Markdown files 🧪
         id: lint_markdown_files
         uses: DavidAnson/markdownlint-cli2-action@696eb3f2509270d7b882d2aa68347bc676e7af34 # v25.0.0
@@ -135,7 +133,7 @@ jobs:
         uses: astral-sh/setup-uv@68559e99cc807c1eb7e9238fd43a15bba460eec2 # v10.3.3
         with:
           # As in the Lint job.
-          version: "0.13.7"
+          version: 0.13.7
           checksum: c5221ff41b7892bfc223543883600125f6a47fe845093e0f5bdff4f359196d83
           download-from-astral-mirror: false
           enable-cache: false
@@ -167,7 +165,7 @@ jobs:
         uses: astral-sh/setup-uv@68559e99cc807c1eb7e9238fd43a15bba460eec2 # v10.3.3
         with:
           # As in the Lint job.
-          version: "0.13.7"
+          version: 0.13.7
           checksum: c5221ff41b7892bfc223543883600125f6a47fe845093e0f5bdff4f359196d83
           download-from-astral-mirror: false
           enable-cache: false
@@ -248,7 +246,7 @@ jobs:
         uses: astral-sh/setup-uv@68559e99cc807c1eb7e9238fd43a15bba460eec2 # v10.3.3
         with:
           # As in the Lint job.
-          version: "0.13.7"
+          version: 0.13.7
           checksum: c5221ff41b7892bfc223543883600125f6a47fe845093e0f5bdff4f359196d83
           download-from-astral-mirror: false
           enable-cache: false
