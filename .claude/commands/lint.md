@@ -11,7 +11,7 @@ Run the linters from CI, from the repository root, in this order: those of the `
 1. `uv run ruff check .`, which lints the Python: its rules, its docstrings and its type hints.
 1. `uv run ty check`, which checks the Python's types.
 1. `uv run python -m aoe2_icons.check`, which checks the game's images against the record of where each one came from.
-1. `uv run python -m aoe2_icons.check_packs`, which checks every pack: its manifest, and that every icon is listed, present and sized.
+1. `uv run python -m aoe2_icons.check_packs`, which checks every pack: its manifest, and that every icon is listed, present and sized, an animated one with its still.
 1. `cspell lint --config ".cspell.json" --dot --no-progress .`
 
 Then check the length of Markdown headings, which no linter covers (see `docs/code_style_guides/markdown.md`). `git grep -n -P '^(?=.{81})#{1,6} ' -- '*.md'` lists every heading over 80 characters. Skip matches inside code blocks, where `#` starts a comment, and shorten the rest without changing their meaning. When a shortened heading is linked from a table of contents or another document, update those links too.

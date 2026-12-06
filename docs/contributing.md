@@ -53,7 +53,7 @@ The import copies the images, with the clone's path as its argument:
 uv run python -m aoe2_icons.import_images ~/aoe2cm2
 ```
 
-It reads them from the commit the clone is on, not from its files, so a change in the clone that isn't committed never reaches them. Each set of images, defined in `aoe2_icons/images.py`, names the folder of `aoe2cm2` it's copied from, the images it leaves out, such as the drafts' random pick, and how many it takes. The import stops before writing anything when the folder holds another number of images, or no longer holds one the set leaves out: a new civilization is taken by raising the count, in the same change as its images. It then replaces each set's folder in `images/`, and writes the record, `images/sources.json`: the commit, and each image's path in `aoe2cm2` and SHA-256. The images check holds `images/` to that record.
+It reads them from the commit the clone is on, not from its files, so a change in the clone that isn't committed never reaches them. Each set of images, defined in `aoe2_icons/images.py`, names the folder of `aoe2cm2` it's copied from, the images it leaves out, such as the drafts' random pick, and how many it takes. The import stops before writing anything when the folder holds another number of images, or no longer holds one the set leaves out: a new civilization is taken by raising each set's count, by one for its emblem and by two for its unit, facing left and right, in the same change as its images. It then replaces each set's folder in `images/`, and writes the record, `images/sources.json`: the commit, and each image's path in `aoe2cm2` and SHA-256. The images check holds `images/` to that record.
 
 ## The packs
 

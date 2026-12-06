@@ -4,7 +4,7 @@
 - [Setup](#setup)
 - [Checks](#checks)
 
-`uv run python -m aoe2_icons.check_packs` checks that every pack is complete: every icon listed in `icons.json`, present and sized as Elgato asks, and the manifest's required members set, at the repository's version. CI also rebuilds the packs, to check that the committed icons are what the code draws from the game's images. The checks below cover what they take for granted: that Stream Deck loads a pack from the repository, and that its Icon Library shows and finds the icons, and that they read well on a key. How Stream Deck loads and shows a pack is described in [`icon_packs.md`][icon-packs].
+`uv run python -m aoe2_icons.check_packs` checks that every pack is complete: every icon listed in `icons.json`, present and sized as Elgato asks, an animated one with its still next to it, and the manifest's required members set, at the repository's version. CI also rebuilds the packs, to check that the committed icons are what the code draws from the game's images. The checks below cover what they take for granted: that Stream Deck loads a pack from the repository, and that its Icon Library shows and finds the icons, and that they read well on a key. How Stream Deck loads and shows a pack is described in [`icon_packs.md`][icon-packs].
 
 ## When to run these checks
 
