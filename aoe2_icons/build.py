@@ -1,11 +1,12 @@
 """
-Build the icon packs from the game's images: each pack's icons, its `icons.json` and its own icon.
+Build the icon packs from the game's images: each pack's icons, its `icons.json`, its own icon and its `LICENSE.txt`.
 
-`manifest.json` and `LICENSE.txt` are written by hand, and the build leaves them alone.
+`manifest.json` is written by hand, and the build leaves it alone, but reads the pack's name, author and address from
+it for the license.
 
 With `--check`, it builds every pack into a temporary folder instead, and checks that each committed pack holds the
-same icons: the same files, the same `icons.json`, and the same pixels in every frame of every icon, shown for as long.
-Pixels, not bytes, since the same pixels are compressed into different bytes on different systems.
+same icons: the same files, the same `icons.json` and `LICENSE.txt`, and the same pixels in every frame of every icon,
+shown for as long. Pixels, not bytes, since the same pixels are compressed into different bytes on different systems.
 
 Usage:
     uv run python -m aoe2_icons.build
@@ -17,6 +18,7 @@ import json
 import shutil
 import sys
 import tempfile
+import textwrap
 from dataclasses import dataclass
 from pathlib import Path
 
@@ -35,6 +37,36 @@ TAGS: tuple[str, ...] = ("aoe2", "civilization", "emblem")
 UNIT_TAGS: tuple[str, ...] = ("aoe2", "civilization", "unit", "animated")
 # The pack's own icon is the Britons' unit, facing left, as the emblems pack's is the Britons' emblem.
 PACK_ICON_UNIT: str = "britons-left"
+# The repository's license, which covers the code that builds the packs, and the packs' files that hold none of the
+# game's images. Each pack's license repeats it, next to the notice the Game Content Usage Rules require.
+CODE_LICENSE: Path = REPOSITORY / "LICENSE"
+# The files the build writes as text, which the check compares byte for byte.
+TEXT_FILES: tuple[str, ...] = ("icons.json", "LICENSE.txt")
+# A license's paragraphs are wrapped at the width of the MIT license's lines.
+LICENSE_WIDTH: int = 80
+# The paragraphs of a pack's license before the MIT license, and after it, filled in with the pack's manifest.
+LICENSE_BEFORE: tuple[str, ...] = (
+    "This pack holds work under two sets of terms.",
+    "== The pack ==",
+    (
+        "{author} made this pack, building its icons from the game's images with code published at the address "
+        "above. That code, and the files of the pack that hold none of the game's images, such as its manifest, are "
+        "MIT licensed, as follows. This license covers none of the game's images, nor the icons made from them."
+    ),
+)
+LICENSE_AFTER: tuple[str, ...] = (
+    "== The icons ==",
+    (
+        "Age of Empires II: Definitive Edition © Microsoft Corporation. {name} was created under Microsoft's \"Game "
+        "Content Usage Rules\" using assets from Age of Empires II: Definitive Edition, and it is not endorsed by or "
+        "affiliated with Microsoft."
+    ),
+    "Game Content Usage Rules: https://www.xbox.com/en-us/developers/rules",
+    (
+        "The {artwork} are Microsoft's, used under those rules, which keep this pack free: it isn't sold, and nothing "
+        "is charged for it. Microsoft can revoke that permission at any time."
+    ),
+)
 
 
 @dataclass(frozen = True)
@@ -469,6 +501,53 @@ def build_unique_units(
     place(frames = [first], size = PACK_ICON_SIZE, canvas = PACK_ICON_SIZE)[0].save(pack / "icon.png")
 
 
+def write_license(manifest: Path, code_license: Path, pack: Path, artwork: str) -> None:
+    """
+    Write a pack's `LICENSE.txt`: the repository's MIT license, for the code that builds the pack and the pack's files
+    that hold none of the game's images, then the notice of the Game Content Usage Rules, for the game's images in its
+    icons.
+
+    Args:
+        manifest: The pack's `manifest.json`, which names the pack, its author and its address.
+        code_license: The repository's license.
+        pack: The pack's folder.
+        artwork: What the pack's icons show of the game, such as `emblems`.
+    """
+
+    members: dict[str, str] = json.loads(manifest.read_text(encoding = "utf-8"))
+
+    def paragraphs(texts: tuple[str, ...]) -> str:
+        """
+        Fill in the paragraphs with the pack's manifest, and wrap each one.
+
+        Args:
+            texts: The paragraphs.
+
+        Returns:
+            The paragraphs, each followed by a blank line.
+        """
+
+        return "".join(
+            textwrap.fill(
+                text.format(name = members["Name"], author = members["Author"], artwork = artwork),
+                width = LICENSE_WIDTH,
+                break_long_words = False,
+                break_on_hyphens = False,
+            ) + "\n\n"
+            for text in texts
+        )
+
+    text: str = (
+        f"{members['Name']}\n{members['URL']}\n\n"
+        + paragraphs(texts = LICENSE_BEFORE)
+        + code_license.read_text(encoding = "utf-8")
+        + "\n"
+        + paragraphs(texts = LICENSE_AFTER).removesuffix("\n")
+    )
+    pack.mkdir(parents = True, exist_ok = True)
+    (pack / "LICENSE.txt").write_text(text, encoding = "utf-8")
+
+
 def compare_icons(built: Path, committed: Path) -> str | None:
     """
     Compare an icon as built with the one committed, by their pixels: every frame of an animated icon, and how long
@@ -508,7 +587,8 @@ def compare_icons(built: Path, committed: Path) -> str | None:
 
 def compare_packs(built: Path, committed: Path) -> list[str]:
     """
-    Compare a pack as built with the one committed: its icons' files, its `icons.json`, and every icon's pixels.
+    Compare a pack as built with the one committed: its icons' files, the text files the build wrote, such as its
+    `icons.json`, and every icon's pixels.
 
     Args:
         built: The pack's folder as built.
@@ -519,10 +599,13 @@ def compare_packs(built: Path, committed: Path) -> list[str]:
     """
 
     problems: list[str] = []
-    if not (committed / "icons.json").is_file():
-        problems.append(f"{committed.name}/icons.json: missing")
-    elif (built / "icons.json").read_bytes() != (committed / "icons.json").read_bytes():
-        problems.append(f"{committed.name}/icons.json: differs from the build")
+    for name in TEXT_FILES:
+        if not (built / name).is_file():
+            continue
+        if not (committed / name).is_file():
+            problems.append(f"{committed.name}/{name}: missing")
+        elif (built / name).read_bytes() != (committed / name).read_bytes():
+            problems.append(f"{committed.name}/{name}: differs from the build")
 
     built_icons: set[str] = {path.name for path in (built / "icons").iterdir()}
     committed_folder: Path = committed / "icons"
@@ -560,6 +643,13 @@ def build_packs(root: Path) -> list[str]:
         orientations = ORIENTATIONS,
         sizes = UNIT_SIZES,
     )
+    for pack, artwork in ((CIV_EMBLEMS, "emblems"), (UNIQUE_UNITS, "units")):
+        write_license(
+            manifest = pack / "manifest.json",
+            code_license = CODE_LICENSE,
+            pack = root / pack.name,
+            artwork = artwork,
+        )
     return [CIV_EMBLEMS.name, UNIQUE_UNITS.name]
 
 

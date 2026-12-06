@@ -11,7 +11,8 @@ from PIL import Image, UnidentifiedImageError
 
 
 # From Elgato's API glossary for icon packs and its icon guidelines (see `docs/icon_packs.md`). `License` is optional
-# there, and required here: it carries the notice of the Game Content Usage Rules, which every pack ships.
+# there, and required here: it holds the repository's MIT license and the notice of the Game Content Usage Rules,
+# which every pack ships.
 REQUIRED_MANIFEST_MEMBERS: tuple[str, ...] = ("Name", "Author", "Version", "Icon", "License")
 ICON_SIZE: int = 144
 MAX_FILE_NAME_LENGTH: int = 80

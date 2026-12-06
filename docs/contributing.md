@@ -58,7 +58,9 @@ It reads them from the commit the clone is on, not from its files, so a change i
 
 ## The packs
 
-The packs are built from `images/` by `uv run python -m aoe2_icons.build`, which writes each pack's icons, its `icons.json` and its own icon. These are committed with the change that alters them, which CI checks by building them again. A pack's `manifest.json`, and its `LICENSE.txt`, which carries the notice of the Game Content Usage Rules, are written by hand.
+The packs are built from `images/` by `uv run python -m aoe2_icons.build`, which writes each pack's icons, its `icons.json`, its own icon and its `LICENSE.txt`. These are committed with the change that alters them, which CI checks by building them again. A pack's `manifest.json` is written by hand.
+
+A pack's `LICENSE.txt` says what each part of the pack is under. The code that builds it, and its files that hold none of the game's images, such as its manifest, are under the repository's MIT license, which it repeats. The game's images in its icons are Microsoft's, under the Game Content Usage Rules, whose notice follows. The build writes it from `LICENSE` and the pack's manifest, which give it the pack's name, its author and its address, so a change to either reaches every pack's license in the next build.
 
 Each pack has its own label, `civ-emblems` and `unique-units`, so the pull requests that change it can be found by it. `.github/labeler.yaml` gives it to every pull request that changes the pack's folder or the images it's built from. A change to the build that changes how a pack looks rebuilds its icons, so it changes the pack's folder and gets the label too. A new pack gets its own label the same way, with its folder's glob ending in `/**`, since the labeler matches the paths of the changed files, which a folder's bare name doesn't.
 

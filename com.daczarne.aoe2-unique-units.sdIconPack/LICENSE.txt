@@ -1,5 +1,47 @@
-Age of Empires II: Definitive Edition © Microsoft Corporation. AoE2 Civ Emblems was created under Microsoft's "Game Content Usage Rules" using assets from Age of Empires II: Definitive Edition, and it is not endorsed by or affiliated with Microsoft.
+AoE2 Unique Units
+https://github.com/daczarne/streamdeck-aoe2-icons
+
+This pack holds work under two sets of terms.
+
+== The pack ==
+
+Daniel Czarnievicz made this pack, building its icons from the game's images
+with code published at the address above. That code, and the files of the pack
+that hold none of the game's images, such as its manifest, are MIT licensed, as
+follows. This license covers none of the game's images, nor the icons made from
+them.
+
+MIT License
+
+Copyright (c) 2026 Daniel Czarnievicz
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+== The icons ==
+
+Age of Empires II: Definitive Edition © Microsoft Corporation. AoE2 Unique Units
+was created under Microsoft's "Game Content Usage Rules" using assets from Age
+of Empires II: Definitive Edition, and it is not endorsed by or affiliated with
+Microsoft.
 
 Game Content Usage Rules: https://www.xbox.com/en-us/developers/rules
 
-The emblems are Microsoft's, used under those rules, which keep this pack free: it isn't sold, and nothing is charged for it. Microsoft can revoke that permission at any time.
+The units are Microsoft's, used under those rules, which keep this pack free: it
+isn't sold, and nothing is charged for it. Microsoft can revoke that permission
+at any time.

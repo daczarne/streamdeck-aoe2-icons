@@ -3,7 +3,17 @@ lazy from pathlib import Path
 
 from PIL import Image
 
-from aoe2_icons.build import VARIANTS, Variant, build_civ_emblems, compare_packs, display_name, fit, grayscale
+from aoe2_icons.build import (
+    LICENSE_WIDTH,
+    VARIANTS,
+    Variant,
+    build_civ_emblems,
+    compare_packs,
+    display_name,
+    fit,
+    grayscale,
+    write_license,
+)
 
 import pytest
 
@@ -257,3 +267,67 @@ def test_reports_icons_missing_or_not_built_and_a_different_list(builds: tuple[P
         "pack/icons/britons-big-color.png: missing",
         "pack/icons/indians-big-color.png: not built",
     ]
+
+
+@pytest.fixture
+def manifest(tmp_path: Path) -> Path:
+    """
+    Write a pack's manifest, which names the pack, its author and its address.
+
+    Args:
+        tmp_path: The test's temporary folder.
+
+    Returns:
+        The manifest's file.
+    """
+
+    manifest: Path = tmp_path / "manifest.json"
+    members: dict[str, str] = {"Name": "AoE2 Civ Emblems", "Author": "Someone", "URL": "https://example.com/emblems"}
+    manifest.write_text(json.dumps(members), encoding = "utf-8")
+    return manifest
+
+
+@pytest.fixture
+def code_license(tmp_path: Path) -> Path:
+    """
+    Write the repository's license.
+
+    Args:
+        tmp_path: The test's temporary folder.
+
+    Returns:
+        The license's file.
+    """
+
+    code_license: Path = tmp_path / "LICENSE"
+    code_license.write_text("MIT License\n\nCopyright (c) 2026 Someone\n", encoding = "utf-8")
+    return code_license
+
+
+def test_writes_a_packs_license_with_the_code_license_then_the_games_notice(
+    manifest: Path,
+    code_license: Path,
+    tmp_path: Path,
+) -> None:
+    write_license(manifest = manifest, code_license = code_license, pack = tmp_path / "pack", artwork = "emblems")
+
+    text: str = (tmp_path / "pack" / "LICENSE.txt").read_text(encoding = "utf-8")
+    assert text.startswith("AoE2 Civ Emblems\nhttps://example.com/emblems\n\n")
+    assert "\n\nSomeone made this pack," in text
+    assert "\n\nMIT License\n\nCopyright (c) 2026 Someone\n\n== The icons ==\n\n" in text
+    assert "AoE2 Civ Emblems was created under Microsoft's" in " ".join(text.split())
+    assert "The emblems are Microsoft's" in text
+    assert text.endswith("at any time.\n")
+    assert all(len(line) <= LICENSE_WIDTH for line in text.splitlines())
+
+
+def test_reports_a_license_that_differs_from_the_build(
+    builds: tuple[Path, Path],
+    manifest: Path,
+    code_license: Path,
+) -> None:
+    built, committed = builds
+    write_license(manifest = manifest, code_license = code_license, pack = built, artwork = "emblems")
+    write_license(manifest = manifest, code_license = code_license, pack = committed, artwork = "units")
+
+    assert compare_packs(built = built, committed = committed) == ["pack/LICENSE.txt: differs from the build"]
