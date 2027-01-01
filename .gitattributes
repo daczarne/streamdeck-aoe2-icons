@@ -31,7 +31,7 @@
 
 *.cfg linguist-detectable
 *.ini linguist-detectable
-*.json linguist-detectable
+# *.json linguist-detectable
 *.mako linguist-detectable
 *.md linguist-detectable
 *.md linguist-documentation=false
